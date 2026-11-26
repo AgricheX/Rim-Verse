@@ -123,7 +123,6 @@ namespace Rimverse
             { "sarg.smartspeed", CompatGroup.Speed },
             { "thegoosebehindtheslaughter.noforcedslowdown", CompatGroup.Speed },
             { "co.uk.epicguru.meleeanimation", CompatGroup.MeleeAnimation },
-            { "lke.applypressure", CompatGroup.Rooms },
             { "lucifer.realisticrooms", CompatGroup.Rooms },
             { "vanillaexpanded.vpsycastse", CompatGroup.Psycasts },
             { "vanillaexpanded.vpe.puppeteer", CompatGroup.Psycasts },

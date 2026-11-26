@@ -180,6 +180,10 @@ While the siege lasts, no orbital trader can reach you, trade routes through the
   <Rimverse_MapFilterDanger>Danger</Rimverse_MapFilterDanger>
   <Rimverse_MapFilterResources>Resources</Rimverse_MapFilterResources>
   <Rimverse_MapFilterTrade>Trade routes</Rimverse_MapFilterTrade>
+  <Rimverse_MapPreviewButton>Landing sketch</Rimverse_MapPreviewButton>
+  <Rimverse_MapPreviewInfo>{0}, {1}. Stone: {2}. Sketch from the tile data, not the final map.</Rimverse_MapPreviewInfo>
+  <Rimverse_MapPreviewNone>Select a land tile on the planet.</Rimverse_MapPreviewNone>
+  <Rimverse_MapPreviewTitle>Landing sketch</Rimverse_MapPreviewTitle>
   <Rimverse_MarketShortage>In short supply here: {0}</Rimverse_MarketShortage>
   <Rimverse_MeterCargo>Cargo</Rimverse_MeterCargo>
   <Rimverse_Mission_Siege>orbital siege</Rimverse_Mission_Siege>

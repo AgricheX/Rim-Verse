@@ -159,4 +159,26 @@
     <category>Interface</category>
   </Rimverse.QolFeatureDef>
 
+  <Rimverse.QolFeatureDef>
+    <defName>Rimverse_Qol_CleanPaths</defName>
+    <label>clean paths</label>
+    <description>Inside the home area, colonists prefer floors and avoid bare soil, mud and sand, so they track in less dirt.</description>
+    <category>Work</category>
+  </Rimverse.QolFeatureDef>
+
+  <Rimverse.QolFeatureDef>
+    <defName>Rimverse_Qol_MapPreview</defName>
+    <label>landing sketch</label>
+    <description>The starting site screen gets a sketch of the selected tile: mountains from the terrain, coast, river, road and forest, plus the biome and stone types. It is a sketch built from the tile data, not the final generated map.</description>
+    <category>Interface</category>
+  </Rimverse.QolFeatureDef>
+
+  <Rimverse.QolFeatureDef>
+    <defName>Rimverse_Qol_LightAlerts</defName>
+    <label>lighter alerts</label>
+    <description>Alerts are checked on every other frame. It saves a little time on big colonies; alerts can show up a moment later.</description>
+    <category>Performance</category>
+    <enabledByDefault>false</enabledByDefault>
+  </Rimverse.QolFeatureDef>
+
 </Defs>

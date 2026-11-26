@@ -6,6 +6,8 @@
   <Rimverse_Qol_BuildFromInventory.description>Clique com o botão direito numa planta de construção ou estrutura com um colono que carrega o material, e ele deixa tudo ali para os construtores.</Rimverse_Qol_BuildFromInventory.description>
   <Rimverse_Qol_CallTrader.label>chamar comerciante</Rimverse_Qol_CallTrader.label>
   <Rimverse_Qol_CallTrader.description>O console de comunicação ganha um botão para chamar um mercador orbital por 300 de prata, uma vez a cada 10 dias. Não dá durante um cerco orbital.</Rimverse_Qol_CallTrader.description>
+  <Rimverse_Qol_CleanPaths.label>caminhos limpos</Rimverse_Qol_CleanPaths.label>
+  <Rimverse_Qol_CleanPaths.description>Dentro da área de casa, os colonos preferem pisos e evitam terra, lama e areia, então trazem menos sujeira.</Rimverse_Qol_CleanPaths.description>
   <Rimverse_Qol_CleaningPriority.label>prioridade de limpeza</Rimverse_Qol_CleaningPriority.label>
   <Rimverse_Qol_CleaningPriority.description>Quem limpa começa pela cozinha e pela enfermaria, depois refeitório e sala de lazer, e só então o resto da nave.</Rimverse_Qol_CleaningPriority.description>
   <Rimverse_Qol_CommonSense.label>limpar antes de cozinhar</Rimverse_Qol_CommonSense.label>
@@ -38,8 +40,12 @@
   <Rimverse_Qol_ItemPicker.description>Estoques e prateleiras ganham um botão que abre uma lista pesquisável de itens. Marque itens um a um, permita ou bloqueie tudo o que aparece, ou fique só com o que escolheu. Pode mostrar só os itens deste mapa.</Rimverse_Qol_ItemPicker.description>
   <Rimverse_Qol_LandingFilter.label>filtros de pouso</Rimverse_Qol_LandingFilter.label>
   <Rimverse_Qol_LandingFilter.description>A tela de escolha do local inicial ganha uma janela de filtros: bioma, relevo, temperatura, litoral, rio e estrada. Ela acha todos os locais que servem e pula de um em um.</Rimverse_Qol_LandingFilter.description>
+  <Rimverse_Qol_LightAlerts.label>alertas mais leves</Rimverse_Qol_LightAlerts.label>
+  <Rimverse_Qol_LightAlerts.description>Os alertas são checados a cada dois quadros. Economiza um pouco em colônias grandes; um alerta pode aparecer um instante depois.</Rimverse_Qol_LightAlerts.description>
   <Rimverse_Qol_LinkedPlanters.label>canteiros ligados</Rimverse_Qol_LinkedPlanters.label>
   <Rimverse_Qol_LinkedPlanters.description>Um botão na hidroponia e nos canteiros copia a planta escolhida para todos os canteiros ligados do mesmo tipo.</Rimverse_Qol_LinkedPlanters.description>
+  <Rimverse_Qol_MapPreview.label>esboço do local</Rimverse_Qol_MapPreview.label>
+  <Rimverse_Qol_MapPreview.description>A tela de escolha do local inicial ganha um esboço do local selecionado: montanhas pelo relevo, litoral, rio, estrada e floresta, além do bioma e dos tipos de pedra. É um esboço feito com os dados do local, não o mapa gerado de verdade.</Rimverse_Qol_MapPreview.description>
   <Rimverse_Qol_MoodColors.label>cores do humor</Rimverse_Qol_MoodColors.label>
   <Rimverse_Qol_MoodColors.description>A palavra do humor fica vermelha perto de um colapso, amarela quando está baixa e verde quando está feliz.</Rimverse_Qol_MoodColors.description>
   <Rimverse_Qol_MovePatient.label>mover paciente</Rimverse_Qol_MovePatient.label>

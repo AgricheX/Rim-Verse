@@ -180,6 +180,10 @@ Enquanto o cerco durar, nenhum mercador orbital chega até você, as rotas de co
   <Rimverse_MapFilterDanger>Perigo</Rimverse_MapFilterDanger>
   <Rimverse_MapFilterResources>Recursos</Rimverse_MapFilterResources>
   <Rimverse_MapFilterTrade>Rotas comerciais</Rimverse_MapFilterTrade>
+  <Rimverse_MapPreviewButton>Esboço do local</Rimverse_MapPreviewButton>
+  <Rimverse_MapPreviewInfo>{0}, {1}. Pedra: {2}. Esboço feito com os dados do local, não o mapa final.</Rimverse_MapPreviewInfo>
+  <Rimverse_MapPreviewNone>Selecione um local em terra no planeta.</Rimverse_MapPreviewNone>
+  <Rimverse_MapPreviewTitle>Esboço do local</Rimverse_MapPreviewTitle>
   <Rimverse_MarketShortage>Em falta neste mercado: {0}</Rimverse_MarketShortage>
   <Rimverse_MeterCargo>Carga</Rimverse_MeterCargo>
   <Rimverse_Mission_Siege>cerco orbital</Rimverse_Mission_Siege>
