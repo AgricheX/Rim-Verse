@@ -50,6 +50,9 @@
     <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
     <inspectorTabs>
       <li>Rimverse.ITab_RimverseShip</li>
+      <li>Rimverse.ITab_ShipTravel</li>
+      <li>Rimverse.ITab_ShipSensors</li>
+      <li>Rimverse.ITab_ShipCombat</li>
     </inspectorTabs>
     <comps>
       <li Class="Rimverse.CompProperties_ShipPart">
@@ -92,6 +95,9 @@
     <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
     <inspectorTabs>
       <li>Rimverse.ITab_RimverseShip</li>
+      <li>Rimverse.ITab_ShipTravel</li>
+      <li>Rimverse.ITab_ShipSensors</li>
+      <li>Rimverse.ITab_ShipCombat</li>
     </inspectorTabs>
     <comps>
       <li Class="Rimverse.CompProperties_ShipPart">
@@ -134,6 +140,9 @@
     <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
     <inspectorTabs>
       <li>Rimverse.ITab_RimverseShip</li>
+      <li>Rimverse.ITab_ShipTravel</li>
+      <li>Rimverse.ITab_ShipSensors</li>
+      <li>Rimverse.ITab_ShipCombat</li>
     </inspectorTabs>
     <comps>
       <li Class="Rimverse.CompProperties_ShipPart">

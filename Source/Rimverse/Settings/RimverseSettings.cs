@@ -23,6 +23,7 @@ namespace Rimverse
         public float fuelConsumptionMultiplier = 1f;
         public float breachDrainMultiplier = 1f;
         public bool shipCombatEnabled = true;
+        public bool raidVehicles = true;
         public bool lineagesEnabled = true;
         public bool lifeAboardEnabled = true;
         public bool hudOnlyShip;
@@ -97,6 +98,7 @@ namespace Rimverse
             fuelConsumptionMultiplier = 1f;
             breachDrainMultiplier = 1f;
             shipCombatEnabled = true;
+            raidVehicles = true;
             lineagesEnabled = true;
             lifeAboardEnabled = true;
             fluxoEnabled = true;
@@ -142,6 +144,7 @@ namespace Rimverse
             Scribe_Values.Look(ref fuelConsumptionMultiplier, "fuelConsumptionMultiplier", 1f);
             Scribe_Values.Look(ref breachDrainMultiplier, "breachDrainMultiplier", 1f);
             Scribe_Values.Look(ref shipCombatEnabled, "shipCombatEnabled", true);
+            Scribe_Values.Look(ref raidVehicles, "raidVehicles", true);
             Scribe_Values.Look(ref lineagesEnabled, "lineagesEnabled", true);
             Scribe_Values.Look(ref lifeAboardEnabled, "lifeAboardEnabled", true);
             Scribe_Values.Look(ref hudOnlyShip, "hudOnlyShip", false);

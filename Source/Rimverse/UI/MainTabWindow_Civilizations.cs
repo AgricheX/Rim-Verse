@@ -128,6 +128,18 @@ namespace Rimverse
                 {
                     l.Label("Rimverse_CivIdeologySupport".Translate() + " " + string.Join(", ", c.ideologySupport.OrderByDescending(kv => kv.Value).Select(kv => (DefDatabase<PolicyDef>.GetNamedSilentFail(kv.Key)?.label ?? kv.Key) + " " + kv.Value.ToString("0") + "%")));
                 }
+                CivSociety.Ensure(gc, c);
+                if (c.society.Count > 0)
+                {
+                    l.Label("Rimverse_CivSociety".Translate());
+                    foreach (string line in CivSociety.Lines(c, 6)) l.Label("  " + line);
+                }
+                if (CivOfficials.Imperial(c))
+                {
+                    CivOfficials.Ensure(c);
+                    l.Label("Rimverse_CivOfficials".Translate());
+                    foreach (string line in CivOfficials.Lines(c, 5)) l.Label("  " + line);
+                }
                 l.Label("Rimverse_CivGroups".Translate() + " " + string.Join(", ", c.groupMood.Select(kv => ("Rimverse_Group_" + kv.Key).Translate().ToString() + " " + kv.Value.ToString("0"))));
             }
             if (!detailed)
@@ -146,6 +158,11 @@ namespace Rimverse
                 if (trade.Accepted)
                 {
                     if (l.ButtonText("Rimverse_CivHail".Translate())) CivDiplomacy.Hail(c, map);
+                    if (GameComponent_Companies.Allows(c) || GameComponent_Companies.Instance?.In(c).Any() == true)
+                    {
+                        if (l.ButtonText("Rimverse_CompaniesButton".Translate())) Find.WindowStack.Add(new Window_Companies(c));
+                    }
+                    if (CivVehicleSale.Sells(c) && map != null && l.ButtonText("Rimverse_VehicleSaleButton".Translate(Currencies.Preferred(c).label))) CivVehicleSale.OpenMenu(c, map);
                     AcceptanceReport tech = CivTechTrade.CanBuy(c, map);
                     if (tech.Accepted)
                     {

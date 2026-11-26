@@ -96,7 +96,7 @@ namespace Rimverse
                 if (ship != null && (ship.HasRole(ShipPartRole.Garden) || ship.HasRole(ShipPartRole.Hydroponics) || ship.HasRole(ShipPartRole.Window))) rate *= 0.5f;
                 if (EndlessRoomsCompat.IsBackrooms(map) && ModsConfig.IsActive("vanillaexpanded.vanomalyeinsanity")) rate = 0f;
                 if (rate > 0f) HealthUtility.AdjustSeverity(p, LifeDefOf.Rimverse_CabinFever, rate);
-                if (!CatalogTraits.Has(p, CatalogDefOf.Rimverse_VoidBorn)) HealthUtility.AdjustSeverity(p, CatalogDefOf.Rimverse_SkyLonging, SkyLongingPerHour * (CatalogTraits.Has(p, CatalogDefOf.Rimverse_Grounded) ? 3f : 1f));
+                if (!CatalogTraits.Has(p, CatalogDefOf.Rimverse_VoidBorn) && !CatalogTraits.HasHediff(p, CatalogDefOf.Rimverse_ShipBorn)) HealthUtility.AdjustSeverity(p, CatalogDefOf.Rimverse_SkyLonging, SkyLongingPerHour * (CatalogTraits.Has(p, CatalogDefOf.Rimverse_Grounded) ? 3f : 1f));
             }
             else
             {

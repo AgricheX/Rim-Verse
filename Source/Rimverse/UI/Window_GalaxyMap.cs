@@ -38,6 +38,7 @@ namespace Rimverse
         private Vector2 infoScroll;
         private float infoHeight = 600f;
         private List<Civilization> starOwners;
+        private List<bool> playerCover = new List<bool>();
         private static bool showCivs = true;
         private static bool showDanger;
         private static bool showResources;
@@ -538,7 +539,13 @@ namespace Rimverse
             if (gc == null || !gc.generated) return null;
             if (starOwners != null && Time.frameCount - ownersFrame < 600) return starOwners;
             starOwners = new List<Civilization>(list.Count);
-            foreach (StarEntry e in list) starOwners.Add(gc.OwnerOf(e.id));
+            playerCover = new List<bool>(list.Count);
+            foreach (StarEntry e in list)
+            {
+                Civilization o = gc.OwnerOf(e.id);
+                starOwners.Add(o);
+                playerCover.Add(o == null && PlayerBorders.Covers(e.id));
+            }
             ownersFrame = Time.frameCount;
             return starOwners;
         }
@@ -640,6 +647,11 @@ namespace Rimverse
                 else if (scan == ScanLevel.Word) col.a = 0.65f;
                 Rect dot = new Rect(pos.x - size / 2f, pos.y - size / 2f, size, size);
                 Civilization owner = owners != null && i < owners.Count ? owners[i] : null;
+                if (showCivs && owner == null && i < playerCover.Count && playerCover[i])
+                {
+                    GUI.color = new Color(0.35f, 0.9f, 0.45f, 0.3f);
+                    GUI.DrawTexture(dot.ExpandedBy(4f), BaseContent.WhiteTex);
+                }
                 if (showCivs && owner != null && owner.known)
                 {
                     Color oc = owner.color;

@@ -68,14 +68,15 @@ namespace Rimverse
             if (gc?.civilizations == null) return;
             Civilization civ = gc.civilizations.FirstOrDefault(c => c.faction == pawn.Faction);
             if (civ == null) return;
-            if (civ.lineage.NullOrEmpty())
+            string lin = CivSociety.PickLineage(civ);
+            if (lin.NullOrEmpty())
             {
-                CivXenotypes.TryApply(pawn, civ);
+                if (civ.lineage.NullOrEmpty()) CivXenotypes.TryApply(pawn, civ);
                 return;
             }
-            if (!Rand.Chance(0.7f)) return;
-            HediffDef def = DefDatabase<HediffDef>.GetNamedSilentFail(civ.lineage);
-            if (BiotechCompat.TryXenotype(pawn, civ.lineage))
+            HediffDef def = DefDatabase<HediffDef>.GetNamedSilentFail(lin);
+            if (def == null) return;
+            if (BiotechCompat.TryXenotype(pawn, lin))
             {
                 ApplyLooks(pawn, def);
             }

@@ -25,8 +25,10 @@ namespace Rimverse
         {
             float pop = Mathf.Max(0.01f, c.Population);
             float techFactor = c.tech >= TechLevel.Ultra ? 2f : c.tech >= TechLevel.Spacer ? 1f : 0.3f;
-            return Mathf.Sqrt(pop) * 10f * Mod(c, CivStat.Military) * techFactor * (0.7f + 0.6f * c.sizeClass / 100f);
+            return Mathf.Sqrt(pop) * 10f * Mod(c, CivStat.Military) * techFactor * (0.7f + 0.6f * c.sizeClass / 100f) * StageFleetFactor(c);
         }
+
+        public static float StageFleetFactor(Civilization c) => Mathf.Clamp(0.6f + 0.08f * (c.stage - 6), 0.4f, 1.5f);
 
         public static float FleetPower(GameComponent_Civilizations gc, Civilization c)
         {
@@ -40,7 +42,7 @@ namespace Rimverse
             float pop = 0f;
             foreach (CivPlanet p in c.planets) if (p.systemKey == systemKey) pop += p.population;
             if (systemKey == c.capitalKey) pop += c.frontierPopulation * 0.1f;
-            return Mathf.Sqrt(Mathf.Max(0f, pop)) * 5f * Mod(c, CivStat.Military);
+            return Mathf.Sqrt(Mathf.Max(0f, pop)) * 5f * Mod(c, CivStat.Military) * CivOfficials.DefenseFactor(c, systemKey);
         }
 
         private static bool AtWar(Civilization c)
@@ -60,6 +62,8 @@ namespace Rimverse
             UpdateMoods(c, years);
             UpdateStability(c, years);
             UpdateIdeologies(c, years, r);
+            CivSociety.Step(gc, c, years, r);
+            CivOfficials.Step(c, years);
             UpdateLoyalty(gc, c);
             UpdateRelations(gc, c, years);
             ChooseGoal(c, r);
@@ -68,6 +72,23 @@ namespace Rimverse
             CivPreSpace.TechRevolution(gc, c, r, years);
             CivLegitimacy.Tick(gc, c, r, years);
             CivColonyReactions.Tick(gc, c, r, years);
+            StageChange(gc, c, years);
+        }
+
+        public static void CoarseStep(GameComponent_Civilizations gc, Civilization c, float years)
+        {
+            if (years <= 0f) return;
+            UniverseRand r = new UniverseRand(UniverseRand.Hash(GameComponent_Universe.Instance.universeSeed, c.id, c.lastSimTick, 901));
+            Grow(c, years);
+            Produce(c, years);
+            UpdateStability(c, years);
+            UpdateIdeologies(c, years, r);
+            CivSociety.Step(gc, c, years, r);
+            if (c.goal == CivGoal.Expand && c.stage >= 9 && r.Range(0f, 1f) < 0.1f * years)
+            {
+                CivPlanet cap = c.planets.FirstOrDefault();
+                if (cap != null) cap.capacity *= 1.05f;
+            }
             StageChange(gc, c, years);
         }
 

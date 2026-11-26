@@ -137,6 +137,7 @@ namespace Rimverse
             Slider(l, "Rimverse_BreachDrain", ref s.breachDrainMultiplier, 0.1f, 3f);
             l.GapLine();
             Check(l, "Rimverse_ShipCombat", ref s.shipCombatEnabled);
+            Check(l, "Rimverse_RaidVehicles", ref s.raidVehicles);
             Check(l, "Rimverse_LifeAboard", ref s.lifeAboardEnabled);
             Check(l, "Rimverse_Lineages", ref s.lineagesEnabled);
             l.GapLine();

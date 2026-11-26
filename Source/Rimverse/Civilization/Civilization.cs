@@ -65,6 +65,8 @@ namespace Rimverse
         public float population;
         public float capacity;
         public float loyalty = 50f;
+        public string consul;
+        public int consulTrait;
 
         public void ExposeData()
         {
@@ -73,6 +75,8 @@ namespace Rimverse
             Scribe_Values.Look(ref population, "population");
             Scribe_Values.Look(ref capacity, "capacity");
             Scribe_Values.Look(ref loyalty, "loyalty", 50f);
+            Scribe_Values.Look(ref consul, "consul");
+            Scribe_Values.Look(ref consulTrait, "consulTrait");
         }
     }
 
@@ -140,6 +144,8 @@ namespace Rimverse
         public bool dead;
         public int leaderAge = 40;
         public int lastPlayerProposalTick = -9999999;
+        public List<PopGroup> society = new List<PopGroup>();
+        public Dictionary<string, string> stellarchs = new Dictionary<string, string>();
 
         public bool Hostile => lore == LoreKind.Mechanoids || HasCivic("Rimverse_Policy_CivicPirates");
 
@@ -313,6 +319,8 @@ namespace Rimverse
             Scribe_Values.Look(ref dead, "dead");
             Scribe_Values.Look(ref leaderAge, "leaderAge", 40);
             Scribe_Values.Look(ref lastPlayerProposalTick, "lastPlayerProposalTick", -9999999);
+            Scribe_Collections.Look(ref society, "society", LookMode.Deep);
+            Scribe_Collections.Look(ref stellarchs, "stellarchs", LookMode.Value, LookMode.Value);
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
                 if (civics == null) civics = new List<PolicyDef>();
@@ -322,6 +330,8 @@ namespace Rimverse
                 if (ideologySupport == null) ideologySupport = new Dictionary<string, float>();
                 if (groupMood == null) groupMood = new Dictionary<InterestGroup, float>();
                 if (relations == null) relations = new List<CivRelation>();
+                if (society == null) society = new List<PopGroup>();
+                if (stellarchs == null) stellarchs = new Dictionary<string, string>();
             }
         }
     }

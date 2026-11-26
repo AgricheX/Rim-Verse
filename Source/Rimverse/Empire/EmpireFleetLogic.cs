@@ -58,12 +58,20 @@ namespace Rimverse
         public static AcceptanceReport CanBuild(PlayerFleet f, FleetHullDef d, int n)
         {
             if (d.research != null && !d.research.IsFinished) return "Rimverse_ColonyNeedResearch".Translate(d.research.LabelCap);
+            if (d.mechanitor && !AnyMechanitor()) return "Rimverse_FleetNeedMechanitor".Translate();
             if (f.Moving) return "Rimverse_FleetMoving".Translate();
             if (!HasShipyard(f.systemKey)) return "Rimverse_FleetNoShipyard".Translate();
             GameComponent_PlayerColonies pc = GameComponent_PlayerColonies.Instance;
             if (pc == null || pc.treasury < d.costSilver * n) return "Rimverse_NotEnoughTreasury".Translate(d.costSilver * n);
             if (f.orders.Count >= ShipyardBuildSlots) return "Rimverse_FleetQueueFull".Translate();
             return true;
+        }
+
+        public static bool AnyMechanitor()
+        {
+            if (!ModsConfig.BiotechActive) return false;
+            foreach (Pawn p in PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_FreeColonists) if (MechanitorUtility.IsMechanitor(p)) return true;
+            return false;
         }
 
         public static bool BuildUnits(PlayerFleet f, FleetHullDef d, int n)

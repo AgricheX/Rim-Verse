@@ -184,6 +184,7 @@ namespace Rimverse
             if (SpaceMapUtility.IsSpace(map)) parms.raidArrivalMode = PawnsArrivalModeDefOf.CenterDrop;
             IncidentDef def = IncidentDefOf.RaidEnemy;
             if (!def.Worker.TryExecute(parms)) return;
+            RaidVehicles.Send(c, faction, map, parms, f.power);
             f.power *= 0.6f;
         }
     }

@@ -280,6 +280,7 @@ namespace Rimverse
             }
             if (state.warping) ship.heatGeneration *= WarpTravel.HeatFactor;
             sigAdd += VehicleSignature(ship);
+            sigAdd += ItemSignature.ForShip(map, ship);
             if (sigAdd > 0f) ship.signature *= 1f + sigAdd;
             HashSet<Room> seen = new HashSet<Room>();
             foreach (IntVec3 c in ship.cells)

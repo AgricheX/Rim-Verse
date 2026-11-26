@@ -103,6 +103,7 @@ namespace Rimverse
             Civilization best = null;
             double bestScore = 0;
             Vec3d pos = GameComponent_Universe.Instance.PositionOf(id);
+            bool playerBorder = PlayerBorders.Covers(id);
             foreach (Civilization c in civilizations)
             {
                 if (c.dead || c.galaxy != id.galaxy) continue;
@@ -120,6 +121,7 @@ namespace Rimverse
                         break;
                     }
                 }
+                if (playerBorder && !planetHere) continue;
                 double d = Vec3d.Distance(CapitalPosition(c), pos);
                 float r = c.InfluenceRadiusLy;
                 if (!planetHere && d > r)
@@ -392,14 +394,16 @@ namespace Rimverse
             {
                 Civilization c = civilizations[i];
                 if (c.dead) continue;
-                int step = !playerGalaxies.Contains(c.galaxy) ? RimverseUnits.TicksPerYear * CoarseYears : IsNearPlayer(c) ? RimverseUnits.TicksPerQuadrum : RimverseUnits.TicksPerYear;
+                bool coarse = !playerGalaxies.Contains(c.galaxy);
+                int step = coarse ? RimverseUnits.TicksPerYear * CoarseYears : IsNearPlayer(c) ? RimverseUnits.TicksPerQuadrum : RimverseUnits.TicksPerYear;
                 int elapsed = tick - c.lastSimTick;
                 if (elapsed < step) continue;
                 int guard = 0;
                 while (elapsed >= step && guard++ < 50)
                 {
                     float years = Mathf.Min(elapsed, step) / (float)RimverseUnits.TicksPerYear;
-                    CivSimulation.Step(this, c, years);
+                    if (coarse) CivSimulation.CoarseStep(this, c, years);
+                    else CivSimulation.Step(this, c, years);
                     int used = Mathf.Min(elapsed, RimverseUnits.TicksPerYear);
                     c.lastSimTick += used;
                     elapsed -= used;

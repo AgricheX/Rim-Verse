@@ -119,6 +119,7 @@ namespace Rimverse
                 action = () => Find.WindowStack.Add(new Window_GalaxyMap(parent.Map))
             };
             foreach (Gizmo g in ShipCombatUtility.Gizmos(ship)) yield return g;
+            foreach (Gizmo g in WatchShifts.Gizmos(ship)) yield return g;
             foreach (Gizmo g in GateUtility.Gizmos(ship)) yield return g;
             foreach (Gizmo g in MegaSectionUtility.Gizmos(ship)) yield return g;
             foreach (Gizmo g in AnomalyContent.BridgeGizmos(ship)) yield return g;

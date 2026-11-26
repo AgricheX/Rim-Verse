@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <Rimverse.FleetHullDef>
+    <defName>Rimverse_Hull_MechSwarm</defName>
+    <label>mechanoid swarm</label>
+    <description>A carrier hull packed with war mechanoids under a mechanitor's command. Cheap to keep, since the mechs need no crew, but it can only be raised while a mechanitor serves the colony.</description>
+    <power>34</power>
+    <ground>8</ground>
+    <costSilver>4200</costSilver>
+    <upkeep>12</upkeep>
+    <days>14</days>
+    <speedLyPerDay>4</speedLyPerDay>
+    <research>StandardMechtech</research>
+    <mechanitor>true</mechanitor>
+    <order>11</order>
+  </Rimverse.FleetHullDef>
+
+  <Rimverse.FleetHullDef>
+    <defName>Rimverse_Hull_MechCommandShip</defName>
+    <label>mech command ship</label>
+    <description>A heavy hull built around a mechanitor relay. Its centipedes and diabolus drop onto enemy worlds in waves.</description>
+    <power>80</power>
+    <ground>24</ground>
+    <costSilver>12500</costSilver>
+    <upkeep>35</upkeep>
+    <days>28</days>
+    <speedLyPerDay>3</speedLyPerDay>
+    <research>HighMechtech</research>
+    <mechanitor>true</mechanitor>
+    <order>12</order>
+  </Rimverse.FleetHullDef>
+
+</Defs>
