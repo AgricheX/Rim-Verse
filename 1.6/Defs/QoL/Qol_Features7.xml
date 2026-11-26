@@ -103,4 +103,60 @@
     <category>Trade</category>
   </Rimverse.QolFeatureDef>
 
+  <Rimverse.QolFeatureDef>
+    <defName>Rimverse_Qol_ItemPicker</defName>
+    <label>item picker</label>
+    <description>Stockpiles and shelves get a button that opens a searchable list of items. Tick items one by one, allow or block everything shown, or keep only what you picked. It can show just the items on this map.</description>
+    <category>Search</category>
+  </Rimverse.QolFeatureDef>
+
+  <Rimverse.QolFeatureDef>
+    <defName>Rimverse_Qol_StockpileRank</defName>
+    <label>stockpile ranking</label>
+    <description>Stockpiles and shelves get a rank from 1 to 5. When two places have the same priority, haulers fill the lower rank first.</description>
+    <category>Storage</category>
+  </Rimverse.QolFeatureDef>
+
+  <Rimverse.QolFeatureDef>
+    <defName>Rimverse_Qol_EvenStorage</defName>
+    <label>even storage</label>
+    <description>Stockpiles and shelves get a toggle to spread items evenly: haulers put each item on the cell that holds the least of it.</description>
+    <category>Storage</category>
+  </Rimverse.QolFeatureDef>
+
+  <Rimverse.QolFeatureDef>
+    <defName>Rimverse_Qol_RunAndGun</defName>
+    <label>run and gun</label>
+    <description>Drafted colonists with a ranged weapon get a toggle to shoot while moving, with 75% accuracy. Weapons with big explosions are left out.</description>
+    <category>Combat</category>
+    <disableIfModActive>
+      <li>roolo.runandgun</li>
+      <li>memegoddess.runandgun</li>
+    </disableIfModActive>
+  </Rimverse.QolFeatureDef>
+
+  <Rimverse.QolFeatureDef>
+    <defName>Rimverse_Qol_ReplaceStuff</defName>
+    <label>replace material</label>
+    <description>Buildings made of a material get a button to rebuild them in another material: colonists take the old one down and a blueprint in the new material goes in its place. Hull, walls and doors on a ship in space are left alone so you do not open the ship to vacuum.</description>
+    <category>Work</category>
+    <disableIfModActive>
+      <li>memegoddess.replacestuff</li>
+    </disableIfModActive>
+  </Rimverse.QolFeatureDef>
+
+  <Rimverse.QolFeatureDef>
+    <defName>Rimverse_Qol_LandingFilter</defName>
+    <label>landing filters</label>
+    <description>The starting site screen gets a filter window: biome, hills, temperature, coast, river and road. It finds every tile that fits and jumps to them one at a time.</description>
+    <category>Interface</category>
+  </Rimverse.QolFeatureDef>
+
+  <Rimverse.QolFeatureDef>
+    <defName>Rimverse_Qol_FastScroll</defName>
+    <label>faster scrolling</label>
+    <description>The mouse wheel scrolls lists twice as fast.</description>
+    <category>Interface</category>
+  </Rimverse.QolFeatureDef>
+
 </Defs>

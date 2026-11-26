@@ -16,12 +16,16 @@
   <Rimverse_Qol_DeconstructFirst.description>Os construtores derrubam e desinstalam o que está marcado antes de construir algo novo. Precisa reiniciar.</Rimverse_Qol_DeconstructFirst.description>
   <Rimverse_Qol_DetailedDate.label>data detalhada e dias até estragar</Rimverse_Qol_DetailedDate.label>
   <Rimverse_Qol_DetailedDate.description>Passar o mouse na data mostra a data completa com a hora, o dia do ano e os dias desde o pouso. Itens que estragam mostram quantos dias faltam no cartão de informações.</Rimverse_Qol_DetailedDate.description>
+  <Rimverse_Qol_EvenStorage.label>estoque por igual</Rimverse_Qol_EvenStorage.label>
+  <Rimverse_Qol_EvenStorage.description>Estoques e prateleiras ganham uma opção para espalhar itens por igual: cada item vai para a célula que tem menos dele.</Rimverse_Qol_EvenStorage.description>
   <Rimverse_Qol_ExportSettings.label>exportar e importar opções</Rimverse_Qol_ExportSettings.label>
   <Rimverse_Qol_ExportSettings.description>Botões nas opções gerais salvam estas opções em um arquivo e carregam de volta, para levar a outro save ou computador.</Rimverse_Qol_ExportSettings.description>
   <Rimverse_Qol_ExtraSpeed.label>velocidade extra</Rimverse_Qol_ExtraSpeed.label>
   <Rimverse_Qol_ExtraSpeed.description>Uma tecla (Shift+4 por padrão) liga uma quarta velocidade, mais rápida, para viagens longas entre estrelas.</Rimverse_Qol_ExtraSpeed.description>
   <Rimverse_Qol_FairFriendlyFire.label>fogo amigo mais justo</Rimverse_Qol_FairFriendlyFire.label>
   <Rimverse_Qol_FairFriendlyFire.description>Tiros que passam por aliados de quem atira costumam errá-los, e erram mais quanto melhor o atirador. O alvo escolhido não muda.</Rimverse_Qol_FairFriendlyFire.description>
+  <Rimverse_Qol_FastScroll.label>rolagem mais rápida</Rimverse_Qol_FastScroll.label>
+  <Rimverse_Qol_FastScroll.description>A roda do mouse rola as listas duas vezes mais rápido.</Rimverse_Qol_FastScroll.description>
   <Rimverse_Qol_FollowPawn.label>seguir um colono</Rimverse_Qol_FollowPawn.label>
   <Rimverse_Qol_FollowPawn.description>Um botão nos colonos faz a câmera segui-los pelo mapa até você desligar.</Rimverse_Qol_FollowPawn.description>
   <Rimverse_Qol_GoodwillPreview.label>prévia de boa vontade</Rimverse_Qol_GoodwillPreview.label>
@@ -30,6 +34,10 @@
   <Rimverse_Qol_HaulOnTheWay.description>Os colonos levam itens próximos para o estoque no caminho de mais tipos de trabalho: fabricar, construir, pesquisar, limpar, plantar, minerar e consertar. Precisa reiniciar.</Rimverse_Qol_HaulOnTheWay.description>
   <Rimverse_Qol_InstantCaravan.label>caravana instantânea quando é seguro</Rimverse_Qol_InstantCaravan.label>
   <Rimverse_Qol_InstantCaravan.description>Quando nenhum inimigo ameaça o mapa, um botão na janela de caravana forma e envia a caravana na hora.</Rimverse_Qol_InstantCaravan.description>
+  <Rimverse_Qol_ItemPicker.label>seletor de itens</Rimverse_Qol_ItemPicker.label>
+  <Rimverse_Qol_ItemPicker.description>Estoques e prateleiras ganham um botão que abre uma lista pesquisável de itens. Marque itens um a um, permita ou bloqueie tudo o que aparece, ou fique só com o que escolheu. Pode mostrar só os itens deste mapa.</Rimverse_Qol_ItemPicker.description>
+  <Rimverse_Qol_LandingFilter.label>filtros de pouso</Rimverse_Qol_LandingFilter.label>
+  <Rimverse_Qol_LandingFilter.description>A tela de escolha do local inicial ganha uma janela de filtros: bioma, relevo, temperatura, litoral, rio e estrada. Ela acha todos os locais que servem e pula de um em um.</Rimverse_Qol_LandingFilter.description>
   <Rimverse_Qol_LinkedPlanters.label>canteiros ligados</Rimverse_Qol_LinkedPlanters.label>
   <Rimverse_Qol_LinkedPlanters.description>Um botão na hidroponia e nos canteiros copia a planta escolhida para todos os canteiros ligados do mesmo tipo.</Rimverse_Qol_LinkedPlanters.description>
   <Rimverse_Qol_MoodColors.label>cores do humor</Rimverse_Qol_MoodColors.label>
@@ -52,10 +60,16 @@
   <Rimverse_Qol_RemoteStock.description>Um botão nos povoados do mapa-múndi mostra o que os comerciantes vendem antes de você viajar.</Rimverse_Qol_RemoteStock.description>
   <Rimverse_Qol_Rename.label>renomear construções</Rimverse_Qol_Rename.label>
   <Rimverse_Qol_Rename.description>Um botão nas suas construções permite dar o nome que você quiser.</Rimverse_Qol_Rename.description>
+  <Rimverse_Qol_ReplaceStuff.label>trocar material</Rimverse_Qol_ReplaceStuff.label>
+  <Rimverse_Qol_ReplaceStuff.description>Construções feitas de algum material ganham um botão para refazê-las em outro: os colonos desmontam a antiga e uma planta no material novo fica no lugar. Casco, paredes e portas de uma nave no espaço ficam de fora para não abrir a nave ao vácuo.</Rimverse_Qol_ReplaceStuff.description>
+  <Rimverse_Qol_RunAndGun.label>atirar andando</Rimverse_Qol_RunAndGun.label>
+  <Rimverse_Qol_RunAndGun.description>Colonos convocados com arma de longo alcance ganham uma opção para atirar enquanto andam, com 75% da precisão. Armas de grande explosão ficam de fora.</Rimverse_Qol_RunAndGun.description>
   <Rimverse_Qol_Sidearms.label>armas secundárias</Rimverse_Qol_Sidearms.label>
   <Rimverse_Qol_Sidearms.description>Colonos com uma arma branca no inventário trocam para ela quando um inimigo fica ao lado, e voltam para a arma de fogo quando a luta acaba.</Rimverse_Qol_Sidearms.description>
   <Rimverse_Qol_SmartConstruction.label>alisar paredes antes do piso</Rimverse_Qol_SmartConstruction.label>
   <Rimverse_Qol_SmartConstruction.description>O trabalho de alisar faz as paredes antes do piso, para ninguém ficar parado em piso que vai ser refeito.</Rimverse_Qol_SmartConstruction.description>
+  <Rimverse_Qol_StockpileRank.label>ranking de estoques</Rimverse_Qol_StockpileRank.label>
+  <Rimverse_Qol_StockpileRank.description>Estoques e prateleiras ganham um ranking de 1 a 5. Quando dois lugares têm a mesma prioridade, os carregadores enchem primeiro o de ranking menor.</Rimverse_Qol_StockpileRank.description>
   <Rimverse_Qol_SuitUpOnBreach.label>vestir traje na brecha</Rimverse_Qol_SuitUpOnBreach.label>
   <Rimverse_Qol_SuitUpOnBreach.description>Quando o casco é rompido, os colonos que não estão convocados vestem na hora o traje de vácuo e o capacete livres mais próximos.</Rimverse_Qol_SuitUpOnBreach.description>
   <Rimverse_Qol_TargetPriority.label>prioridade de alvo das torres</Rimverse_Qol_TargetPriority.label>

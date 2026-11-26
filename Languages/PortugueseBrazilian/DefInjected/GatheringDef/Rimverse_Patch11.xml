@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Rimverse_BladeForgeRitual.label>ritual de forja da lâmina</Rimverse_BladeForgeRitual.label>
+  <Rimverse_BladeForgeRitual.letterTitle>Ritual de forja da lâmina</Rimverse_BladeForgeRitual.letterTitle>
+  <Rimverse_BladeForgeRitual.letterText>{ORGANIZER_labelShort} está afinando um fragmento de ressonância numa lâmina de feixe enquanto os outros mantêm o Fluxo firme.</Rimverse_BladeForgeRitual.letterText>
+  <Rimverse_BladeForgeRitual.calledOffMessage>O ritual de forja da lâmina foi interrompido.</Rimverse_BladeForgeRitual.calledOffMessage>
+  <Rimverse_BladeForgeRitual.finishedMessage>O ritual de forja da lâmina acabou.</Rimverse_BladeForgeRitual.finishedMessage>
+  <Rimverse_FlowAwakeningRitual.label>ritual de despertar</Rimverse_FlowAwakeningRitual.label>
+  <Rimverse_FlowAwakeningRitual.letterTitle>Ritual de despertar</Rimverse_FlowAwakeningRitual.letterTitle>
+  <Rimverse_FlowAwakeningRitual.letterText>{ORGANIZER_labelShort} está reunindo todos para ouvir o Grande Fluxo. Mentes latentes podem despertar, e quem já despertou fica mais forte.</Rimverse_FlowAwakeningRitual.letterText>
+  <Rimverse_FlowAwakeningRitual.calledOffMessage>O ritual de despertar foi interrompido.</Rimverse_FlowAwakeningRitual.calledOffMessage>
+  <Rimverse_FlowAwakeningRitual.finishedMessage>O ritual de despertar acabou.</Rimverse_FlowAwakeningRitual.finishedMessage>
+</LanguageData>

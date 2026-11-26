@@ -58,7 +58,7 @@ namespace Rimverse
             if (!ColonyUtility.Consume(map, x => x == currency, price)) return;
             VehiclePawn v = VehicleSpawner.SpawnVehicleRandomized(d, cell, map, Faction.OfPlayer, Rot4.North, false);
             GameComponent_Civilizations.Instance?.ChangePlayerOpinion(c, 1f);
-            GameComponent_RimverseBank.Instance?.Shift(c, "Rimverse_Vehicles", -0.05f);
+            GameComponent_RimverseBank.Instance?.Shift(c, "Vehicles", -0.05f);
             Messages.Message("Rimverse_VehicleSaleDone".Translate(d.LabelCap, c.ShownName), v, MessageTypeDefOf.PositiveEvent, false);
         }
     }
