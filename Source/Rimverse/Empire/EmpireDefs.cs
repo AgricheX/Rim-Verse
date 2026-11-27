@@ -139,6 +139,7 @@ namespace Rimverse
         public int days = 5;
         public float speedLyPerDay = 4f;
         public bool squad;
+        public bool mechanitor;
         public ResearchProjectDef research;
         public int order;
     }

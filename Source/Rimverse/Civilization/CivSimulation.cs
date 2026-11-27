@@ -25,8 +25,10 @@ namespace Rimverse
         {
             float pop = Mathf.Max(0.01f, c.Population);
             float techFactor = c.tech >= TechLevel.Ultra ? 2f : c.tech >= TechLevel.Spacer ? 1f : 0.3f;
-            return Mathf.Sqrt(pop) * 10f * Mod(c, CivStat.Military) * techFactor;
+            return Mathf.Sqrt(pop) * 10f * Mod(c, CivStat.Military) * techFactor * (0.7f + 0.6f * c.sizeClass / 100f) * StageFleetFactor(c);
         }
+
+        public static float StageFleetFactor(Civilization c) => Mathf.Clamp(0.6f + 0.08f * (c.stage - 6), 0.4f, 1.5f);
 
         public static float FleetPower(GameComponent_Civilizations gc, Civilization c)
         {
@@ -40,7 +42,7 @@ namespace Rimverse
             float pop = 0f;
             foreach (CivPlanet p in c.planets) if (p.systemKey == systemKey) pop += p.population;
             if (systemKey == c.capitalKey) pop += c.frontierPopulation * 0.1f;
-            return Mathf.Sqrt(Mathf.Max(0f, pop)) * 5f * Mod(c, CivStat.Military);
+            return Mathf.Sqrt(Mathf.Max(0f, pop)) * 5f * Mod(c, CivStat.Military) * CivOfficials.DefenseFactor(c, systemKey);
         }
 
         private static bool AtWar(Civilization c)
@@ -60,11 +62,33 @@ namespace Rimverse
             UpdateMoods(c, years);
             UpdateStability(c, years);
             UpdateIdeologies(c, years, r);
+            CivSociety.Step(gc, c, years, r);
+            CivOfficials.Step(c, years);
             UpdateLoyalty(gc, c);
             UpdateRelations(gc, c, years);
             ChooseGoal(c, r);
             Act(gc, c, r, years);
             PoliticalEvents(gc, c, r, years);
+            CivPreSpace.TechRevolution(gc, c, r, years);
+            CivLegitimacy.Tick(gc, c, r, years);
+            CivColonyReactions.Tick(gc, c, r, years);
+            StageChange(gc, c, years);
+        }
+
+        public static void CoarseStep(GameComponent_Civilizations gc, Civilization c, float years)
+        {
+            if (years <= 0f) return;
+            UniverseRand r = new UniverseRand(UniverseRand.Hash(GameComponent_Universe.Instance.universeSeed, c.id, c.lastSimTick, 901));
+            Grow(c, years);
+            Produce(c, years);
+            UpdateStability(c, years);
+            UpdateIdeologies(c, years, r);
+            CivSociety.Step(gc, c, years, r);
+            if (c.goal == CivGoal.Expand && c.stage >= 9 && r.Range(0f, 1f) < 0.1f * years)
+            {
+                CivPlanet cap = c.planets.FirstOrDefault();
+                if (cap != null) cap.capacity *= 1.05f;
+            }
             StageChange(gc, c, years);
         }
 
@@ -73,6 +97,7 @@ namespace Rimverse
             float rate = 0.02f * years * (c.stability / 50f) * Mod(c, CivStat.Growth);
             bool famine = c.Stock(CivResource.Food) <= 0f;
             if (famine) rate = -0.03f * years;
+            else if (c.stage >= 9 && c.Stock(CivResource.Water) <= 0f) rate = Mathf.Min(rate, -0.01f * years);
             foreach (CivPlanet p in c.planets) p.population = Mathf.Clamp(p.population * (1f + rate), 0.01f, Mathf.Max(p.capacity, 0.01f));
             float cap = CivilizationGenerator.StagePopMin[Mathf.Clamp(c.stage + 1, 1, 14)] * 1.5f;
             c.frontierPopulation = Mathf.Clamp(c.frontierPopulation * (1f + rate), 0f, Mathf.Max(cap, c.frontierPopulation));
@@ -90,7 +115,22 @@ namespace Rimverse
             c.AddStock(CivResource.Components, prod * 0.1f * Mod(c, CivStat.Research));
             float luxury = c.origin != null && c.origin.defName == "Rimverse_Policy_OriginGlitterworld" ? 0.15f : 0.05f;
             c.AddStock(CivResource.Luxury, prod * luxury);
+            c.AddStock(CivResource.Water, WaterBalance(c, years));
             c.treasury += pop * years * 40f * Mod(c, CivStat.Trade) * (c.stability / 50f);
+        }
+
+        public static float WaterBalance(Civilization c, float years)
+        {
+            GameComponent_Universe u = GameComponent_Universe.Instance;
+            float total = 0f;
+            foreach (CivPlanet p in c.planets)
+            {
+                BodyData b = p.systemKey.NullOrEmpty() ? null : u?.GetSystem(StarSystemId.FromKey(p.systemKey))?.Body(p.body);
+                float water = b == null ? 0.5f : Mathf.Clamp01(b.water) + (b.type.ToString().Contains("Ice") ? 0.5f : 0f);
+                total += p.population * years * (0.6f + water - 1f);
+            }
+            total += c.frontierPopulation * years * 0.1f;
+            return total;
         }
 
         private static void UpdateMoods(Civilization c, float years)
@@ -121,6 +161,7 @@ namespace Rimverse
             }
             if (AtWar(c)) target -= 10f;
             if (c.Stock(CivResource.Food) <= 0f) target -= 20f;
+            if (c.stage >= 9 && c.Stock(CivResource.Water) <= 0f) target -= 10f;
             target -= c.warWeariness * 0.1f;
             c.stability = Mathf.Clamp(Mathf.MoveTowards(c.stability, Mathf.Clamp(target, 0f, 100f), 10f * years), 0f, 100f);
             if (c.stability > 40f) c.stableYears++;
@@ -228,6 +269,8 @@ namespace Rimverse
             if (c.goal == CivGoal.Expand || c.goal == CivGoal.Arm) ConsiderWar(gc, c, r);
             ConsiderPeace(gc, c, r);
             ConsiderPlayerRaid(gc, c, r, years);
+            CivTrade.Launch(gc, c, r, years);
+            CivTrade.Competition(gc, c, r, years);
         }
 
         private static void MergeOrAdd(GameComponent_Civilizations gc, Fleet f)
@@ -519,7 +562,7 @@ namespace Rimverse
                     return;
                 }
             }
-            if (c.stage > 8 && c.Population < CivilizationGenerator.StagePopMin[c.stage] * 0.3f)
+            if (c.stage > 1 && c.Population < CivilizationGenerator.StagePopMin[c.stage] * 0.3f)
             {
                 c.stage--;
                 gc.InvalidateTerritory();

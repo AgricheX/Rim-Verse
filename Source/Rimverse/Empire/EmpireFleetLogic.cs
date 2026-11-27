@@ -58,12 +58,20 @@ namespace Rimverse
         public static AcceptanceReport CanBuild(PlayerFleet f, FleetHullDef d, int n)
         {
             if (d.research != null && !d.research.IsFinished) return "Rimverse_ColonyNeedResearch".Translate(d.research.LabelCap);
+            if (d.mechanitor && !AnyMechanitor()) return "Rimverse_FleetNeedMechanitor".Translate();
             if (f.Moving) return "Rimverse_FleetMoving".Translate();
             if (!HasShipyard(f.systemKey)) return "Rimverse_FleetNoShipyard".Translate();
             GameComponent_PlayerColonies pc = GameComponent_PlayerColonies.Instance;
             if (pc == null || pc.treasury < d.costSilver * n) return "Rimverse_NotEnoughTreasury".Translate(d.costSilver * n);
             if (f.orders.Count >= ShipyardBuildSlots) return "Rimverse_FleetQueueFull".Translate();
             return true;
+        }
+
+        public static bool AnyMechanitor()
+        {
+            if (!ModsConfig.BiotechActive) return false;
+            foreach (Pawn p in PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_FreeColonists) if (MechanitorUtility.IsMechanitor(p)) return true;
+            return false;
         }
 
         public static bool BuildUnits(PlayerFleet f, FleetHullDef d, int n)
@@ -317,6 +325,7 @@ namespace Rimverse
                 f.mission = PlayerFleetMission.Defend;
                 return;
             }
+            if (GameComponent_Civilizations.Instance != null) CivTrade.Disrupt(GameComponent_Civilizations.Instance, f.systemKey, 0.5f);
             target.treasury = Mathf.Max(0f, target.treasury * 0.99f);
             foreach (CivPlanet p in target.planets) if (p.systemKey == f.systemKey) p.loyalty = Mathf.Max(0f, p.loyalty - 0.5f);
             target.AddStock(CivResource.Food, -1f);

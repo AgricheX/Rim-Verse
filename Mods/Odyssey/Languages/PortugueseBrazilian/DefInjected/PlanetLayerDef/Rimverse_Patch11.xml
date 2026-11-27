@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Rimverse_BeltLayer.gerundLabel>em</Rimverse_BeltLayer.gerundLabel>
+  <Rimverse_BeltLayer.elevationString>400.000 km</Rimverse_BeltLayer.elevationString>
+  <Rimverse_MoonLayer.gerundLabel>em</Rimverse_MoonLayer.gerundLabel>
+  <Rimverse_MoonLayer.elevationString>200.000 km</Rimverse_MoonLayer.elevationString>
+  <Rimverse_RingLayer.gerundLabel>em</Rimverse_RingLayer.gerundLabel>
+  <Rimverse_RingLayer.elevationString>80.000 km</Rimverse_RingLayer.elevationString>
+  <Rimverse_StationLayer.gerundLabel>em</Rimverse_StationLayer.gerundLabel>
+  <Rimverse_StationLayer.elevationString>36.000 km</Rimverse_StationLayer.elevationString>
+</LanguageData>

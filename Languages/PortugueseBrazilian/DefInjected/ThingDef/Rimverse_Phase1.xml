@@ -70,7 +70,7 @@
   <Rimverse_LaserLance.description>Laser concentrado para média distância. 150 de dano a cada 15 segundos, o dobro contra escudos.</Rimverse_LaserLance.description>
   <Rimverse_PlasmaCannon.label>canhão de plasma</Rimverse_PlasmaCannon.label>
   <Rimverse_PlasmaCannon.description>Dispara um jato de plasma que explode sobre uma área do casco inimigo. 200 de dano a cada 15 segundos.</Rimverse_PlasmaCannon.description>
-  <Rimverse_Railgun.label>canhão de ferrovia</Rimverse_Railgun.label>
+  <Rimverse_Railgun.label>canhão de trilho</Rimverse_Railgun.label>
   <Rimverse_Railgun.description>Canhão magnético para longa distância. Um projétil de plasteel de 300 de dano a cada 20 segundos. Gasta 10 de plasteel por tiro.</Rimverse_Railgun.description>
   <Rimverse_MissileLauncher.label>lançador de mísseis</Rimverse_MissileLauncher.label>
   <Rimverse_MissileLauncher.description>Lança mísseis guiados de nave a longa distância. 100 de dano a cada 10 segundos. Defesa de ponto pode derrubar os mísseis. Carrega mísseis de nave.</Rimverse_MissileLauncher.description>
@@ -86,7 +86,7 @@
   <Rimverse_Proj_HullCannon.label>projétil de canhão de casco</Rimverse_Proj_HullCannon.label>
   <Rimverse_Proj_LaserLance.label>raio de lança laser</Rimverse_Proj_LaserLance.label>
   <Rimverse_Proj_Plasma.label>jato de plasma</Rimverse_Proj_Plasma.label>
-  <Rimverse_Proj_Railgun.label>projétil de ferrovia</Rimverse_Proj_Railgun.label>
+  <Rimverse_Proj_Railgun.label>projétil de trilho</Rimverse_Proj_Railgun.label>
   <Rimverse_Proj_Missile.label>míssil de nave</Rimverse_Proj_Missile.label>
   <Rimverse_Proj_Ion.label>jato de íons</Rimverse_Proj_Ion.label>
   <Rimverse_Fauna_Lopehorn.label>chifre-saltador</Rimverse_Fauna_Lopehorn.label>

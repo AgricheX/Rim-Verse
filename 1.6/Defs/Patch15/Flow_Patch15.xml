@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <GatheringDef>
+    <defName>Rimverse_FlowAwakeningRitual</defName>
+    <label>awakening ritual</label>
+    <workerClass>Rimverse.GatheringWorker_FlowRitual</workerClass>
+    <duty>Party</duty>
+    <randomSelectionWeight>0</randomSelectionWeight>
+    <respectTimetable>false</respectTimetable>
+    <letterTitle>Awakening ritual</letterTitle>
+    <letterText>{ORGANIZER_labelShort} is gathering everyone to listen to the Great Flow. Latent minds may wake, and those already awake grow stronger.</letterText>
+    <calledOffMessage>The awakening ritual was broken off.</calledOffMessage>
+    <finishedMessage>The awakening ritual is over.</finishedMessage>
+  </GatheringDef>
+
+  <GatheringDef>
+    <defName>Rimverse_BladeForgeRitual</defName>
+    <label>blade forging ritual</label>
+    <workerClass>Rimverse.GatheringWorker_FlowRitual</workerClass>
+    <duty>Party</duty>
+    <randomSelectionWeight>0</randomSelectionWeight>
+    <respectTimetable>false</respectTimetable>
+    <letterTitle>Blade forging ritual</letterTitle>
+    <letterText>{ORGANIZER_labelShort} is tuning a resonance shard into a beam blade while the others hold the Flow steady.</letterText>
+    <calledOffMessage>The blade forging ritual was broken off.</calledOffMessage>
+    <finishedMessage>The blade forging ritual is over.</finishedMessage>
+  </GatheringDef>
+
+  <ThoughtDef>
+    <defName>Rimverse_FlowRitualAttended</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>6</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>felt the Great Flow</label>
+        <description>We sat together and the Flow moved through all of us.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>Rimverse_FlowRitualLed</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>8</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>led a Flow ritual</label>
+        <description>I guided the others through the Great Flow.</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

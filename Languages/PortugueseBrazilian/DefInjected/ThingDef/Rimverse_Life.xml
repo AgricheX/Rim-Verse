@@ -42,8 +42,8 @@
   <Rimverse_BoardingTorpedo.description>Um torpedo com uma cabine pressurizada para quatro invasores.</Rimverse_BoardingTorpedo.description>
   <Rimverse_SpaceMine.label>mina espacial</Rimverse_SpaceMine.label>
   <Rimverse_SpaceMine.description>Uma mina de proximidade lançada atrás de uma nave em retirada.</Rimverse_SpaceMine.description>
-  <Rimverse_RailSlug.label>projétil de ferrovia</Rimverse_RailSlug.label>
-  <Rimverse_RailSlug.description>Um projétil denso de plasteel para canhões de ferrovia.</Rimverse_RailSlug.description>
+  <Rimverse_RailSlug.label>projétil de trilho</Rimverse_RailSlug.label>
+  <Rimverse_RailSlug.description>Um projétil denso de plasteel para canhões de trilho.</Rimverse_RailSlug.description>
   <Rimverse_SpinalSlug.label>projétil espinhal</Rimverse_SpinalSlug.label>
   <Rimverse_SpinalSlug.description>Um projétil enorme para um canhão espinhal.</Rimverse_SpinalSlug.description>
   <Rimverse_Probe.label>sonda</Rimverse_Probe.label>

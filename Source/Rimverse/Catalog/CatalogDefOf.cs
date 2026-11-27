@@ -15,6 +15,7 @@ namespace Rimverse
         public static HediffDef Rimverse_BoneStabilized;
         public static HediffDef Rimverse_MuscleAtrophy;
         public static HediffDef Rimverse_SkyLonging;
+        public static HediffDef Rimverse_ShipBorn;
 
         static CatalogDefOf()
         {
@@ -27,7 +28,7 @@ namespace Rimverse
         public static bool Has(Pawn p, TraitDef t) => t != null && p.story?.traits != null && p.story.traits.HasTrait(t);
         public static bool HasHediff(Pawn p, HediffDef h) => h != null && p.health.hediffSet.HasHediff(h);
 
-        public static bool IgnoresZeroGSickness(Pawn p) => Has(p, CatalogDefOf.Rimverse_VoidBorn) || HasHediff(p, CatalogDefOf.Rimverse_BalanceEar);
+        public static bool IgnoresZeroGSickness(Pawn p) => Has(p, CatalogDefOf.Rimverse_VoidBorn) || HasHediff(p, CatalogDefOf.Rimverse_BalanceEar) || HasHediff(p, CatalogDefOf.Rimverse_ShipBorn);
         public static bool IgnoresWarpSickness(Pawn p) => HasHediff(p, CatalogDefOf.Rimverse_BalanceEar);
 
         public static float BoneLossFactor(Pawn p)
@@ -45,6 +46,7 @@ namespace Rimverse
             if (Has(p, CatalogDefOf.Rimverse_Grounded)) f *= 2f;
             if (Has(p, CatalogDefOf.Rimverse_Claustrophobic)) f *= 1.5f;
             if (Has(p, CatalogDefOf.Rimverse_SpaceLoner)) f *= 0.5f;
+            if (HasHediff(p, CatalogDefOf.Rimverse_ShipBorn)) f *= 0.4f;
             return f;
         }
     }
@@ -69,7 +71,10 @@ namespace Rimverse
         public static float HypoxiaFactor(Pawn p)
         {
             Init();
-            return lung != null && p.health.hediffSet.HasHediff(lung) ? 0.4f : 1f;
+            float f = lung != null && p.health.hediffSet.HasHediff(lung) ? 0.4f : 1f;
+            foreach (Hediff h in p.health.hediffSet.hediffs)
+                if (h is Hediff_AddedPart && h.Part?.def == BodyPartDefOf.Lung && h.def.addedPartProps != null && h.def.addedPartProps.betterThanNatural && h.def != lung) f *= 0.75f;
+            return f;
         }
 
         public static void VacuumExposure(Pawn p, float seconds)

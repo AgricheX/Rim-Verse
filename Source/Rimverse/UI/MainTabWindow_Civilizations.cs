@@ -88,8 +88,10 @@ namespace Rimverse
                 Widgets.EndScrollView();
                 return;
             }
+            Rect flag = l.GetRect(36f);
+            CivFlag.Draw(new Rect(flag.x, flag.y, 54f, 36f), c);
             GUI.color = c.color;
-            l.Label(c.Name);
+            Widgets.Label(new Rect(flag.x + 62f, flag.y + 4f, flag.width - 62f, 32f), c.Name);
             GUI.color = Color.white;
             Text.Font = GameFont.Small;
             bool known = c.Reveals(CivKnowledge.Known);
@@ -98,6 +100,8 @@ namespace Rimverse
             l.Label("Rimverse_CivStageLine".Translate(("Rimverse_Stage_" + c.stage).Translate(), known ? c.sizeClass.ToString() : "?", known ? c.tech.ToStringHuman() : "?"));
             l.Label("Rimverse_CivPopulation".Translate(known ? PopText(c.Population) : "?", known ? c.planets.Count.ToString() : "?"));
             if (detailed) l.Label("Rimverse_CivStability".Translate(c.stability.ToString("0"), c.warWeariness.ToString("0")));
+            if (detailed) l.Label("Rimverse_CivLegitimacy".Translate(c.legitimacy.ToString("0")));
+            if (known && CivPreSpace.IsPreSpace(c)) l.Label("Rimverse_CivPreSpace".Translate());
             l.Label("Rimverse_CivFleetPower".Translate(detailed ? CivSimulation.FleetPower(gc, c).ToString("0") : known ? FleetGuess(CivSimulation.FleetPower(gc, c)) : "?"));
             StarSystemData cap = GameComponent_Universe.Instance.GetSystem(c.Capital);
             l.Label("Rimverse_CivCapital".Translate(cap?.name ?? "?", gc.DistanceToPlayer(c, out _).ToString("0")));
@@ -124,6 +128,18 @@ namespace Rimverse
                 {
                     l.Label("Rimverse_CivIdeologySupport".Translate() + " " + string.Join(", ", c.ideologySupport.OrderByDescending(kv => kv.Value).Select(kv => (DefDatabase<PolicyDef>.GetNamedSilentFail(kv.Key)?.label ?? kv.Key) + " " + kv.Value.ToString("0") + "%")));
                 }
+                CivSociety.Ensure(gc, c);
+                if (c.society.Count > 0)
+                {
+                    l.Label("Rimverse_CivSociety".Translate());
+                    foreach (string line in CivSociety.Lines(c, 6)) l.Label("  " + line);
+                }
+                if (CivOfficials.Imperial(c))
+                {
+                    CivOfficials.Ensure(c);
+                    l.Label("Rimverse_CivOfficials".Translate());
+                    foreach (string line in CivOfficials.Lines(c, 5)) l.Label("  " + line);
+                }
                 l.Label("Rimverse_CivGroups".Translate() + " " + string.Join(", ", c.groupMood.Select(kv => ("Rimverse_Group_" + kv.Key).Translate().ToString() + " " + kv.Value.ToString("0"))));
             }
             if (!detailed)
@@ -142,6 +158,22 @@ namespace Rimverse
                 if (trade.Accepted)
                 {
                     if (l.ButtonText("Rimverse_CivHail".Translate())) CivDiplomacy.Hail(c, map);
+                    if (GameComponent_Companies.Allows(c) || GameComponent_Companies.Instance?.In(c).Any() == true)
+                    {
+                        if (l.ButtonText("Rimverse_CompaniesButton".Translate())) Find.WindowStack.Add(new Window_Companies(c));
+                    }
+                    if (CivVehicleSale.Sells(c) && map != null && l.ButtonText("Rimverse_VehicleSaleButton".Translate(Currencies.Preferred(c).label))) CivVehicleSale.OpenMenu(c, map);
+                    AcceptanceReport tech = CivTechTrade.CanBuy(c, map);
+                    if (tech.Accepted)
+                    {
+                        if (l.ButtonText("Rimverse_TechSaleButton".Translate())) CivTechTrade.OpenMenu(c, map);
+                    }
+                    else if (!tech.Reason.NullOrEmpty())
+                    {
+                        GUI.color = Color.gray;
+                        l.Label("Rimverse_TechSaleBlocked".Translate(tech.Reason));
+                        GUI.color = Color.white;
+                    }
                 }
                 else
                 {

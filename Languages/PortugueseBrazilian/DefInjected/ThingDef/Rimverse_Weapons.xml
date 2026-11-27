@@ -62,16 +62,16 @@
   <Rimverse_Gun_PortablePlasmaCannon.description>Uma arma pesada levada por exoesqueletos e soldados fortes.</Rimverse_Gun_PortablePlasmaCannon.description>
   <Rimverse_Bullet_NeedlePistol.label>pistola de agulha</Rimverse_Bullet_NeedlePistol.label>
   <Rimverse_Gun_NeedlePistol.label>pistola de agulha</Rimverse_Gun_NeedlePistol.label>
-  <Rimverse_Gun_NeedlePistol.description>Uma pistola de ferrovia silenciosa que fura armadura.</Rimverse_Gun_NeedlePistol.description>
-  <Rimverse_Bullet_RailRifle.label>fuzil de ferrovia</Rimverse_Bullet_RailRifle.label>
-  <Rimverse_Gun_RailRifle.label>fuzil de ferrovia</Rimverse_Gun_RailRifle.label>
+  <Rimverse_Gun_NeedlePistol.description>Uma pistola de trilho silenciosa que fura armadura.</Rimverse_Gun_NeedlePistol.description>
+  <Rimverse_Bullet_RailRifle.label>fuzil de trilho</Rimverse_Bullet_RailRifle.label>
+  <Rimverse_Gun_RailRifle.label>fuzil de trilho</Rimverse_Gun_RailRifle.label>
   <Rimverse_Gun_RailRifle.description>Atira projéteis que atravessam paredes finas.</Rimverse_Gun_RailRifle.description>
   <Rimverse_Bullet_DartThrower.label>lança-dardos</Rimverse_Bullet_DartThrower.label>
   <Rimverse_Gun_DartThrower.label>lança-dardos</Rimverse_Gun_DartThrower.label>
   <Rimverse_Gun_DartThrower.description>Atira dardos com veneno ou sedativo.</Rimverse_Gun_DartThrower.description>
-  <Rimverse_Bullet_HeavyRailRifle.label>fuzil de ferrovia pesado</Rimverse_Bullet_HeavyRailRifle.label>
-  <Rimverse_Gun_HeavyRailRifle.label>fuzil de ferrovia pesado</Rimverse_Gun_HeavyRailRifle.label>
-  <Rimverse_Gun_HeavyRailRifle.description>Um fuzil de ferrovia antiblindagem.</Rimverse_Gun_HeavyRailRifle.description>
+  <Rimverse_Bullet_HeavyRailRifle.label>fuzil de trilho pesado</Rimverse_Bullet_HeavyRailRifle.label>
+  <Rimverse_Gun_HeavyRailRifle.label>fuzil de trilho pesado</Rimverse_Gun_HeavyRailRifle.label>
+  <Rimverse_Gun_HeavyRailRifle.description>Um fuzil de trilho antiblindagem.</Rimverse_Gun_HeavyRailRifle.description>
   <Rimverse_Bullet_ShipGrenadeLauncher.label>lança-granadas de bordo</Rimverse_Bullet_ShipGrenadeLauncher.label>
   <Rimverse_Gun_ShipGrenadeLauncher.label>lança-granadas de bordo</Rimverse_Gun_ShipGrenadeLauncher.label>
   <Rimverse_Gun_ShipGrenadeLauncher.description>Dispara granadas de baixa potência.</Rimverse_Gun_ShipGrenadeLauncher.description>

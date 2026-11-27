@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Rimverse_VT_Autocannon.fireModes.0.label>canhão automático</Rimverse_VT_Autocannon.fireModes.0.label>
+  <Rimverse_VT_Harpoon.fireModes.0.label>arpão</Rimverse_VT_Harpoon.fireModes.0.label>
+  <Rimverse_VT_HeavyCannon.fireModes.0.label>canhão pesado</Rimverse_VT_HeavyCannon.fireModes.0.label>
+  <Rimverse_VT_HeavyPair.fireModes.0.label>armas pesadas duplas</Rimverse_VT_HeavyPair.fireModes.0.label>
+  <Rimverse_VT_Laser.fireModes.0.label>carabina laser montada</Rimverse_VT_Laser.fireModes.0.label>
+  <Rimverse_VT_LightCannon.fireModes.0.label>canhão leve</Rimverse_VT_LightCannon.fireModes.0.label>
+  <Rimverse_VT_MG.fireModes.0.label>metralhadora montada</Rimverse_VT_MG.fireModes.0.label>
+  <Rimverse_VT_MiningLaser.fireModes.0.label>cortador laser</Rimverse_VT_MiningLaser.fireModes.0.label>
+  <Rimverse_VT_Plasma.fireModes.0.label>canhão de plasma</Rimverse_VT_Plasma.fireModes.0.label>
+  <Rimverse_VT_PointLaser.fireModes.0.label>laser de ponto</Rimverse_VT_PointLaser.fireModes.0.label>
+  <Rimverse_VT_Rocket.fireModes.0.label>lançador de foguetes</Rimverse_VT_Rocket.fireModes.0.label>
+  <Rimverse_VT_Torpedo.fireModes.0.label>lançador de torpedo</Rimverse_VT_Torpedo.fireModes.0.label>
+</LanguageData>

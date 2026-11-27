@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Rimverse_AlgaeTank.label>tanque de algas</Rimverse_AlgaeTank.label>
+  <Rimverse_AlgaeTank.description>Um tanque selado de água verde sob lâmpadas fracas. Só cultiva alga de tanque, planta e cuida dela sozinho e gasta pouca energia. Um colono ainda precisa colher.</Rimverse_AlgaeTank.description>
+  <Rimverse_AlienExtract.ingestible.ingestCommandString>Tomar {0}</Rimverse_AlienExtract.ingestible.ingestCommandString>
+  <Rimverse_AlienExtract.ingestible.ingestReportString>Tomando {0}.</Rimverse_AlienExtract.ingestible.ingestReportString>
+  <Rimverse_AntiNausea.ingestible.ingestCommandString>Tomar {0}</Rimverse_AntiNausea.ingestible.ingestCommandString>
+  <Rimverse_AntiNausea.ingestible.ingestReportString>Tomando {0}.</Rimverse_AntiNausea.ingestible.ingestReportString>
+  <Rimverse_AntiRad.ingestible.ingestCommandString>Tomar {0}</Rimverse_AntiRad.ingestible.ingestCommandString>
+  <Rimverse_AntiRad.ingestible.ingestReportString>Tomando {0}.</Rimverse_AntiRad.ingestible.ingestReportString>
+  <Rimverse_BeamBladeDouble.label>lâmina de feixe dupla</Rimverse_BeamBladeDouble.label>
+  <Rimverse_BeamBladeDouble.description>Um cabo com uma lâmina de luz em cada ponta. Só um usuário do Fluxo de nível 4 ou mais consegue empunhá-la.</Rimverse_BeamBladeDouble.description>
+  <Rimverse_BeamBladeDouble.tools.0.label>feixe</Rimverse_BeamBladeDouble.tools.0.label>
+  <Rimverse_BeamBladeDouble.tools.1.label>segundo feixe</Rimverse_BeamBladeDouble.tools.1.label>
+  <Rimverse_BeamBladeShort.label>lâmina de feixe curta</Rimverse_BeamBladeShort.label>
+  <Rimverse_BeamBladeShort.description>Uma lâmina de feixe curta e rápida para combate próximo. Só um usuário do Fluxo de nível 4 ou mais consegue empunhá-la.</Rimverse_BeamBladeShort.description>
+  <Rimverse_BeamBladeShort.tools.0.label>feixe</Rimverse_BeamBladeShort.tools.0.label>
+  <Rimverse_BeamBladeShort.tools.1.label>ponta</Rimverse_BeamBladeShort.tools.1.label>
+  <Rimverse_BoardingTorpedoTube.comps.4.fuelLabel>torpedos de abordagem</Rimverse_BoardingTorpedoTube.comps.4.fuelLabel>
+  <Rimverse_BoneStabilizer.ingestible.ingestCommandString>Tomar {0}</Rimverse_BoneStabilizer.ingestible.ingestCommandString>
+  <Rimverse_BoneStabilizer.ingestible.ingestReportString>Tomando {0}.</Rimverse_BoneStabilizer.ingestible.ingestReportString>
+  <Rimverse_BreedingStall.label>baia de criação</Rimverse_BreedingStall.label>
+  <Rimverse_BreedingStall.description>Uma baia acolchoada para animais de criação pequenos a bordo. Animais com tamanho de corpo 0,6 ou menor na mesma sala, a até 3 células, botam ovos e produzem leite e lã 30% mais rápido. Animais grandes não ganham nada, então criação pequena rende mais em pouco espaço.</Rimverse_BreedingStall.description>
+  <Rimverse_CabinCalm.ingestible.ingestCommandString>Tomar {0}</Rimverse_CabinCalm.ingestible.ingestCommandString>
+  <Rimverse_CabinCalm.ingestible.ingestReportString>Tomando {0}.</Rimverse_CabinCalm.ingestible.ingestReportString>
+  <Rimverse_ColdBlood.ingestible.ingestCommandString>Tomar {0}</Rimverse_ColdBlood.ingestible.ingestCommandString>
+  <Rimverse_ColdBlood.ingestible.ingestReportString>Tomando {0}.</Rimverse_ColdBlood.ingestible.ingestReportString>
+  <Rimverse_ContactVaccine.ingestible.ingestCommandString>Tomar {0}</Rimverse_ContactVaccine.ingestible.ingestCommandString>
+  <Rimverse_ContactVaccine.ingestible.ingestReportString>Tomando {0}.</Rimverse_ContactVaccine.ingestible.ingestReportString>
+  <Rimverse_ContractChip.label>chip de contrato</Rimverse_ContractChip.label>
+  <Rimverse_ContractChip.description>Um chip de dados lacrado de um corretor de contratos. Leia pra receber um contrato aleatório: entrega, escolta, levantamento, caçada e mais, cada um com prazo e recompensa.</Rimverse_ContractChip.description>
+  <Rimverse_ContractChip.comps.1.useLabel>Ler contrato</Rimverse_ContractChip.comps.1.useLabel>
+  <Rimverse_EmergencyHeatSink.comps.1.fuelLabel>gelo</Rimverse_EmergencyHeatSink.comps.1.fuelLabel>
+  <Rimverse_ExoticReactor.comps.2.fuelLabel>matéria exótica</Rimverse_ExoticReactor.comps.2.fuelLabel>
+  <Rimverse_Fauna_AsteroidWorm.race.meatLabel>carne de verme de asteroide</Rimverse_Fauna_AsteroidWorm.race.meatLabel>
+  <Rimverse_Fauna_AsteroidWorm.tools.0.label>garra da cabeça</Rimverse_Fauna_AsteroidWorm.tools.0.label>
+  <Rimverse_Fauna_AsteroidWorm.tools.1.label>cabeça</Rimverse_Fauna_AsteroidWorm.tools.1.label>
+  <Rimverse_Fauna_CrystalBack.label>dorso-de-cristal</Rimverse_Fauna_CrystalBack.label>
+  <Rimverse_Fauna_CrystalBack.description>Um pastador enorme cujas costas formam treliças de cristal vivo. Suas placas desviam lâminas e balas.</Rimverse_Fauna_CrystalBack.description>
+  <Rimverse_Fauna_CrystalBack.tools.0.label>garra esquerda</Rimverse_Fauna_CrystalBack.tools.0.label>
+  <Rimverse_Fauna_CrystalBack.tools.1.label>garra direita</Rimverse_Fauna_CrystalBack.tools.1.label>
+  <Rimverse_Fauna_CrystalBack.tools.3.label>cabeça</Rimverse_Fauna_CrystalBack.tools.3.label>
+  <Rimverse_Fauna_CrystalBack.tools.0.labelNoLocation>garra</Rimverse_Fauna_CrystalBack.tools.0.labelNoLocation>
+  <Rimverse_Fauna_CrystalBack.tools.1.labelNoLocation>garra</Rimverse_Fauna_CrystalBack.tools.1.labelNoLocation>
+  <Rimverse_Fauna_Dunewalker.tools.0.labelNoLocation>garra</Rimverse_Fauna_Dunewalker.tools.0.labelNoLocation>
+  <Rimverse_Fauna_Dunewalker.tools.1.labelNoLocation>garra</Rimverse_Fauna_Dunewalker.tools.1.labelNoLocation>
+  <Rimverse_Fauna_Glassfang.tools.0.label>garra esquerda</Rimverse_Fauna_Glassfang.tools.0.label>
+  <Rimverse_Fauna_Glassfang.tools.0.labelNoLocation>garra</Rimverse_Fauna_Glassfang.tools.0.labelNoLocation>
+  <Rimverse_Fauna_Glassfang.tools.1.label>garra direita</Rimverse_Fauna_Glassfang.tools.1.label>
+  <Rimverse_Fauna_Glassfang.tools.1.labelNoLocation>garra</Rimverse_Fauna_Glassfang.tools.1.labelNoLocation>
+  <Rimverse_Fauna_Glassfang.tools.3.label>cabeça</Rimverse_Fauna_Glassfang.tools.3.label>
+  <Rimverse_Fauna_HoldRat.tools.0.label>garra esquerda</Rimverse_Fauna_HoldRat.tools.0.label>
+  <Rimverse_Fauna_HoldRat.tools.0.labelNoLocation>garra</Rimverse_Fauna_HoldRat.tools.0.labelNoLocation>
+  <Rimverse_Fauna_HoldRat.tools.1.label>garra direita</Rimverse_Fauna_HoldRat.tools.1.label>
+  <Rimverse_Fauna_HoldRat.tools.1.labelNoLocation>garra</Rimverse_Fauna_HoldRat.tools.1.labelNoLocation>
+  <Rimverse_Fauna_HoldRat.tools.3.label>cabeça</Rimverse_Fauna_HoldRat.tools.3.label>
+  <Rimverse_Fauna_Howlback.tools.0.label>garra esquerda</Rimverse_Fauna_Howlback.tools.0.label>
+  <Rimverse_Fauna_Howlback.tools.0.labelNoLocation>garra</Rimverse_Fauna_Howlback.tools.0.labelNoLocation>
+  <Rimverse_Fauna_Howlback.tools.1.label>garra direita</Rimverse_Fauna_Howlback.tools.1.label>
+  <Rimverse_Fauna_Howlback.tools.1.labelNoLocation>garra</Rimverse_Fauna_Howlback.tools.1.labelNoLocation>
+  <Rimverse_Fauna_Howlback.tools.3.label>cabeça</Rimverse_Fauna_Howlback.tools.3.label>
+  <Rimverse_Fauna_Lopehorn.tools.0.labelNoLocation>casco</Rimverse_Fauna_Lopehorn.tools.0.labelNoLocation>
+  <Rimverse_Fauna_Lopehorn.tools.1.labelNoLocation>casco</Rimverse_Fauna_Lopehorn.tools.1.labelNoLocation>
+  <Rimverse_Fauna_MagmaCrawler.label>rastejante de magma</Rimverse_Fauna_MagmaCrawler.label>
+  <Rimverse_Fauna_MagmaCrawler.description>Um rastejante blindado que se banha em poças de lava. Sua carapaça brilha com o calor que carrega.</Rimverse_Fauna_MagmaCrawler.description>
+  <Rimverse_Fauna_MagmaCrawler.tools.0.label>bico</Rimverse_Fauna_MagmaCrawler.tools.0.label>
+  <Rimverse_Fauna_MagmaCrawler.tools.1.label>cabeça</Rimverse_Fauna_MagmaCrawler.tools.1.label>
+  <Rimverse_Fauna_MessengerBird.tools.0.label>garras</Rimverse_Fauna_MessengerBird.tools.0.label>
+  <Rimverse_Fauna_MessengerBird.tools.1.label>bico</Rimverse_Fauna_MessengerBird.tools.1.label>
+  <Rimverse_Fauna_MessengerBird.tools.2.label>cabeça</Rimverse_Fauna_MessengerBird.tools.2.label>
+  <Rimverse_Fauna_Mindmote.label>mentecisco</Rimverse_Fauna_Mindmote.label>
+  <Rimverse_Fauna_Mindmote.description>Um minúsculo simbionte que procura criaturas maiores e vive do calor delas. Domesticado, viaja com seu tratador e acalma os nervos.</Rimverse_Fauna_Mindmote.description>
+  <Rimverse_Fauna_Mindmote.tools.0.label>garra esquerda</Rimverse_Fauna_Mindmote.tools.0.label>
+  <Rimverse_Fauna_Mindmote.tools.0.labelNoLocation>garra</Rimverse_Fauna_Mindmote.tools.0.labelNoLocation>
+  <Rimverse_Fauna_Mindmote.tools.1.label>garra direita</Rimverse_Fauna_Mindmote.tools.1.label>
+  <Rimverse_Fauna_Mindmote.tools.1.labelNoLocation>garra</Rimverse_Fauna_Mindmote.tools.1.labelNoLocation>
+  <Rimverse_Fauna_Mindmote.tools.3.label>cabeça</Rimverse_Fauna_Mindmote.tools.3.label>
+  <Rimverse_Fauna_Mossback.tools.0.labelNoLocation>casco</Rimverse_Fauna_Mossback.tools.0.labelNoLocation>
+  <Rimverse_Fauna_Mossback.tools.1.labelNoLocation>casco</Rimverse_Fauna_Mossback.tools.1.labelNoLocation>
+  <Rimverse_Fauna_NebulaJelly.tools.0.label>casco esquerdo</Rimverse_Fauna_NebulaJelly.tools.0.label>
+  <Rimverse_Fauna_NebulaJelly.tools.0.labelNoLocation>casco</Rimverse_Fauna_NebulaJelly.tools.0.labelNoLocation>
+  <Rimverse_Fauna_NebulaJelly.tools.1.label>casco direito</Rimverse_Fauna_NebulaJelly.tools.1.label>
+  <Rimverse_Fauna_NebulaJelly.tools.1.labelNoLocation>casco</Rimverse_Fauna_NebulaJelly.tools.1.labelNoLocation>
+  <Rimverse_Fauna_NebulaJelly.tools.3.label>cabeça</Rimverse_Fauna_NebulaJelly.tools.3.label>
+  <Rimverse_Fauna_PrecursorBeast.tools.0.label>garra esquerda</Rimverse_Fauna_PrecursorBeast.tools.0.label>
+  <Rimverse_Fauna_PrecursorBeast.tools.0.labelNoLocation>garra</Rimverse_Fauna_PrecursorBeast.tools.0.labelNoLocation>
+  <Rimverse_Fauna_PrecursorBeast.tools.1.label>garra direita</Rimverse_Fauna_PrecursorBeast.tools.1.label>
+  <Rimverse_Fauna_PrecursorBeast.tools.1.labelNoLocation>garra</Rimverse_Fauna_PrecursorBeast.tools.1.labelNoLocation>
+  <Rimverse_Fauna_PrecursorBeast.tools.3.label>cabeça</Rimverse_Fauna_PrecursorBeast.tools.3.label>
+  <Rimverse_Fauna_Ridgeclaw.tools.0.label>garra esquerda</Rimverse_Fauna_Ridgeclaw.tools.0.label>
+  <Rimverse_Fauna_Ridgeclaw.tools.0.labelNoLocation>garra</Rimverse_Fauna_Ridgeclaw.tools.0.labelNoLocation>
+  <Rimverse_Fauna_Ridgeclaw.tools.1.label>garra direita</Rimverse_Fauna_Ridgeclaw.tools.1.label>
+  <Rimverse_Fauna_Ridgeclaw.tools.1.labelNoLocation>garra</Rimverse_Fauna_Ridgeclaw.tools.1.labelNoLocation>
+  <Rimverse_Fauna_Ridgeclaw.tools.3.label>cabeça</Rimverse_Fauna_Ridgeclaw.tools.3.label>
+  <Rimverse_Fauna_Shadecat.tools.0.label>garra esquerda</Rimverse_Fauna_Shadecat.tools.0.label>
+  <Rimverse_Fauna_Shadecat.tools.0.labelNoLocation>garra</Rimverse_Fauna_Shadecat.tools.0.labelNoLocation>
+  <Rimverse_Fauna_Shadecat.tools.1.label>garra direita</Rimverse_Fauna_Shadecat.tools.1.label>
+  <Rimverse_Fauna_Shadecat.tools.1.labelNoLocation>garra</Rimverse_Fauna_Shadecat.tools.1.labelNoLocation>
+  <Rimverse_Fauna_Shadecat.tools.3.label>cabeça</Rimverse_Fauna_Shadecat.tools.3.label>
+  <Rimverse_Fauna_ShipCat.tools.0.label>garra esquerda</Rimverse_Fauna_ShipCat.tools.0.label>
+  <Rimverse_Fauna_ShipCat.tools.0.labelNoLocation>garra</Rimverse_Fauna_ShipCat.tools.0.labelNoLocation>
+  <Rimverse_Fauna_ShipCat.tools.1.label>garra direita</Rimverse_Fauna_ShipCat.tools.1.label>
+  <Rimverse_Fauna_ShipCat.tools.1.labelNoLocation>garra</Rimverse_Fauna_ShipCat.tools.1.labelNoLocation>
+  <Rimverse_Fauna_ShipCat.tools.3.label>cabeça</Rimverse_Fauna_ShipCat.tools.3.label>
+  <Rimverse_Fauna_SolarLizard.tools.0.label>garra esquerda</Rimverse_Fauna_SolarLizard.tools.0.label>
+  <Rimverse_Fauna_SolarLizard.tools.0.labelNoLocation>garra</Rimverse_Fauna_SolarLizard.tools.0.labelNoLocation>
+  <Rimverse_Fauna_SolarLizard.tools.1.label>garra direita</Rimverse_Fauna_SolarLizard.tools.1.label>
+  <Rimverse_Fauna_SolarLizard.tools.1.labelNoLocation>garra</Rimverse_Fauna_SolarLizard.tools.1.labelNoLocation>
+  <Rimverse_Fauna_SolarLizard.tools.3.label>cabeça</Rimverse_Fauna_SolarLizard.tools.3.label>
+  <Rimverse_Fauna_SporeStalker.label>andarilho de esporos</Rimverse_Fauna_SporeStalker.label>
+  <Rimverse_Fauna_SporeStalker.description>Uma colônia de fungos que anda na forma de um pastador. Alimenta-se de matéria podre e deixa rastros de esporos.</Rimverse_Fauna_SporeStalker.description>
+  <Rimverse_Fauna_SporeStalker.tools.0.label>casco esquerdo</Rimverse_Fauna_SporeStalker.tools.0.label>
+  <Rimverse_Fauna_SporeStalker.tools.1.label>casco direito</Rimverse_Fauna_SporeStalker.tools.1.label>
+  <Rimverse_Fauna_SporeStalker.tools.3.label>cabeça</Rimverse_Fauna_SporeStalker.tools.3.label>
+  <Rimverse_Fauna_SporeStalker.tools.0.labelNoLocation>casco</Rimverse_Fauna_SporeStalker.tools.0.labelNoLocation>
+  <Rimverse_Fauna_SporeStalker.tools.1.labelNoLocation>casco</Rimverse_Fauna_SporeStalker.tools.1.labelNoLocation>
+  <Rimverse_Fauna_StarThrumbo.tools.0.label>chifre</Rimverse_Fauna_StarThrumbo.tools.0.label>
+  <Rimverse_Fauna_StarThrumbo.tools.2.label>pé esquerdo</Rimverse_Fauna_StarThrumbo.tools.2.label>
+  <Rimverse_Fauna_StarThrumbo.tools.2.labelNoLocation>pé</Rimverse_Fauna_StarThrumbo.tools.2.labelNoLocation>
+  <Rimverse_Fauna_StarThrumbo.tools.3.label>pé direito</Rimverse_Fauna_StarThrumbo.tools.3.label>
+  <Rimverse_Fauna_StarThrumbo.tools.3.labelNoLocation>pé</Rimverse_Fauna_StarThrumbo.tools.3.labelNoLocation>
+  <Rimverse_Fauna_StarThrumbo.tools.4.label>cabeça</Rimverse_Fauna_StarThrumbo.tools.4.label>
+  <Rimverse_Fauna_TideSkimmer.label>deslizador das marés</Rimverse_Fauna_TideSkimmer.label>
+  <Rimverse_Fauna_TideSkimmer.description>Um pastador alienígena anfíbio de casco hidrodinâmico. Alimenta-se nas águas rasas de mundos oceânicos e se arrasta até a praia para descansar.</Rimverse_Fauna_TideSkimmer.description>
+  <Rimverse_Fauna_TideSkimmer.tools.0.label>bico</Rimverse_Fauna_TideSkimmer.tools.0.label>
+  <Rimverse_Fauna_TideSkimmer.tools.1.label>cabeça</Rimverse_Fauna_TideSkimmer.tools.1.label>
+  <Rimverse_Fauna_Titanhide.tools.0.labelNoLocation>garra</Rimverse_Fauna_Titanhide.tools.0.labelNoLocation>
+  <Rimverse_Fauna_Titanhide.tools.1.labelNoLocation>garra</Rimverse_Fauna_Titanhide.tools.1.labelNoLocation>
+  <Rimverse_Fauna_TrailHound.tools.0.label>garra esquerda</Rimverse_Fauna_TrailHound.tools.0.label>
+  <Rimverse_Fauna_TrailHound.tools.0.labelNoLocation>garra</Rimverse_Fauna_TrailHound.tools.0.labelNoLocation>
+  <Rimverse_Fauna_TrailHound.tools.1.label>garra direita</Rimverse_Fauna_TrailHound.tools.1.label>
+  <Rimverse_Fauna_TrailHound.tools.1.labelNoLocation>garra</Rimverse_Fauna_TrailHound.tools.1.labelNoLocation>
+  <Rimverse_Fauna_TrailHound.tools.3.label>cabeça</Rimverse_Fauna_TrailHound.tools.3.label>
+  <Rimverse_Fauna_VoidSwarm.tools.0.label>mandíbulas</Rimverse_Fauna_VoidSwarm.tools.0.label>
+  <Rimverse_Fauna_VoidSwarm.tools.1.label>cabeça</Rimverse_Fauna_VoidSwarm.tools.1.label>
+  <Rimverse_Fauna_VoidWhale.tools.0.label>garra esquerda</Rimverse_Fauna_VoidWhale.tools.0.label>
+  <Rimverse_Fauna_VoidWhale.tools.0.labelNoLocation>garra</Rimverse_Fauna_VoidWhale.tools.0.labelNoLocation>
+  <Rimverse_Fauna_VoidWhale.tools.1.label>garra direita</Rimverse_Fauna_VoidWhale.tools.1.label>
+  <Rimverse_Fauna_VoidWhale.tools.1.labelNoLocation>garra</Rimverse_Fauna_VoidWhale.tools.1.labelNoLocation>
+  <Rimverse_Fauna_VoidWhale.tools.3.label>cabeça</Rimverse_Fauna_VoidWhale.tools.3.label>
+  <Rimverse_Fauna_WarBeast.tools.0.label>presa</Rimverse_Fauna_WarBeast.tools.0.label>
+  <Rimverse_Fauna_WarBeast.tools.1.label>pé esquerdo</Rimverse_Fauna_WarBeast.tools.1.label>
+  <Rimverse_Fauna_WarBeast.tools.1.labelNoLocation>pé</Rimverse_Fauna_WarBeast.tools.1.labelNoLocation>
+  <Rimverse_Fauna_WarBeast.tools.2.label>pé direito</Rimverse_Fauna_WarBeast.tools.2.label>
+  <Rimverse_Fauna_WarBeast.tools.2.labelNoLocation>pé</Rimverse_Fauna_WarBeast.tools.2.labelNoLocation>
+  <Rimverse_Fauna_WarBeast.tools.3.label>cabeça</Rimverse_Fauna_WarBeast.tools.3.label>
+  <Rimverse_FissionReactor.comps.2.fuelLabel>isótopo</Rimverse_FissionReactor.comps.2.fuelLabel>
+  <Rimverse_FlakBattery.comps.4.fuelLabel>aço</Rimverse_FlakBattery.comps.4.fuelLabel>
+  <Rimverse_FlowArchive.label>arquivo do Fluxo</Rimverse_FlowArchive.label>
+  <Rimverse_FlowArchive.description>Uma placa de cristal com os ensinamentos de uma ordem antiga. Um leitor sensível ao Fluxo aprende muito com ela, e um adormecido pode despertar.</Rimverse_FlowArchive.description>
+  <Rimverse_FlowArchive.comps.1.useLabel>Estudar o arquivo</Rimverse_FlowArchive.comps.1.useLabel>
+  <Rimverse_FlowShrine.label>santuário do Fluxo</Rimverse_FlowShrine.label>
+  <Rimverse_FlowShrine.description>Um monólito antigo deixado por uma ordem perdida do Fluxo. Meditar ao lado dele dobra o que uma mente sensível aprende, e mentes adormecidas podem despertar.</Rimverse_FlowShrine.description>
+  <Rimverse_FuneralTube.label>tubo funerário</Rimverse_FuneralTube.label>
+  <Rimverse_FuneralTube.description>Um pequeno tubo de lançamento selado. A tripulação pode dar um funeral espacial a quem caiu, mandando o corpo pro vácuo ou pra uma estrela. Funciona sem nenhuma ideologia.</Rimverse_FuneralTube.description>
+  <Rimverse_FusionReactor.comps.2.fuelLabel>gás leve</Rimverse_FusionReactor.comps.2.fuelLabel>
+  <Rimverse_FusionThruster.comps.1.fuelLabel>gás leve</Rimverse_FusionThruster.comps.1.fuelLabel>
+  <Rimverse_GravitySerum.ingestible.ingestCommandString>Tomar {0}</Rimverse_GravitySerum.ingestible.ingestCommandString>
+  <Rimverse_GravitySerum.ingestible.ingestReportString>Tomando {0}.</Rimverse_GravitySerum.ingestible.ingestReportString>
+  <Rimverse_Grenade_DecompressionGrenade.verbs.0.label>arremessar</Rimverse_Grenade_DecompressionGrenade.verbs.0.label>
+  <Rimverse_Grenade_HullCharge.verbs.0.label>arremessar</Rimverse_Grenade_HullCharge.verbs.0.label>
+  <Rimverse_Grenade_PulseGrenade.verbs.0.label>arremessar</Rimverse_Grenade_PulseGrenade.verbs.0.label>
+  <Rimverse_Gun_BoardPistol.tools.0.label>empunhadura</Rimverse_Gun_BoardPistol.tools.0.label>
+  <Rimverse_Gun_BoardingShotgun.tools.0.label>empunhadura</Rimverse_Gun_BoardingShotgun.tools.0.label>
+  <Rimverse_Gun_CompactSMG.tools.0.label>empunhadura</Rimverse_Gun_CompactSMG.tools.0.label>
+  <Rimverse_Gun_CrewCarbine.tools.0.label>empunhadura</Rimverse_Gun_CrewCarbine.tools.0.label>
+  <Rimverse_Gun_DartThrower.tools.0.label>empunhadura</Rimverse_Gun_DartThrower.tools.0.label>
+  <Rimverse_Gun_FoamLauncher.tools.0.label>empunhadura</Rimverse_Gun_FoamLauncher.tools.0.label>
+  <Rimverse_Gun_FrangCarbine.tools.0.label>empunhadura</Rimverse_Gun_FrangCarbine.tools.0.label>
+  <Rimverse_Gun_FrangPistol.tools.0.label>empunhadura</Rimverse_Gun_FrangPistol.tools.0.label>
+  <Rimverse_Gun_HeavyRailRifle.tools.0.label>empunhadura</Rimverse_Gun_HeavyRailRifle.tools.0.label>
+  <Rimverse_Gun_LaserCarbine.tools.0.label>empunhadura</Rimverse_Gun_LaserCarbine.tools.0.label>
+  <Rimverse_Gun_LaserCutter.tools.0.label>empunhadura</Rimverse_Gun_LaserCutter.tools.0.label>
+  <Rimverse_Gun_LaserPistol.tools.0.label>empunhadura</Rimverse_Gun_LaserPistol.tools.0.label>
+  <Rimverse_Gun_LaserSniper.tools.0.label>empunhadura</Rimverse_Gun_LaserSniper.tools.0.label>
+  <Rimverse_Gun_LightMissileLauncher.tools.0.label>empunhadura</Rimverse_Gun_LightMissileLauncher.tools.0.label>
+  <Rimverse_Gun_NeedlePistol.tools.0.label>empunhadura</Rimverse_Gun_NeedlePistol.tools.0.label>
+  <Rimverse_Gun_NetLauncher.tools.0.label>empunhadura</Rimverse_Gun_NetLauncher.tools.0.label>
+  <Rimverse_Gun_PlasmaPistol.tools.0.label>empunhadura</Rimverse_Gun_PlasmaPistol.tools.0.label>
+  <Rimverse_Gun_PlasmaRifle.tools.0.label>empunhadura</Rimverse_Gun_PlasmaRifle.tools.0.label>
+  <Rimverse_Gun_PlasmaThrower.tools.0.label>empunhadura</Rimverse_Gun_PlasmaThrower.tools.0.label>
+  <Rimverse_Gun_PortablePlasmaCannon.tools.0.label>empunhadura</Rimverse_Gun_PortablePlasmaCannon.tools.0.label>
+  <Rimverse_Gun_PrecisionRifle.tools.0.label>empunhadura</Rimverse_Gun_PrecisionRifle.tools.0.label>
+  <Rimverse_Gun_PulseLaser.tools.0.label>empunhadura</Rimverse_Gun_PulseLaser.tools.0.label>
+  <Rimverse_Gun_RailRifle.tools.0.label>empunhadura</Rimverse_Gun_RailRifle.tools.0.label>
+  <Rimverse_Gun_ShipGrenadeLauncher.tools.0.label>empunhadura</Rimverse_Gun_ShipGrenadeLauncher.tools.0.label>
+  <Rimverse_Gun_Stunner.tools.0.label>empunhadura</Rimverse_Gun_Stunner.tools.0.label>
+  <Rimverse_Gun_SupportMG.tools.0.label>empunhadura</Rimverse_Gun_SupportMG.tools.0.label>
+  <Rimverse_Hiberna.ingestible.ingestCommandString>Tomar {0}</Rimverse_Hiberna.ingestible.ingestCommandString>
+  <Rimverse_Hiberna.ingestible.ingestReportString>Tomando {0}.</Rimverse_Hiberna.ingestible.ingestReportString>
+  <Rimverse_IceProcessor.comps.2.fuelLabel>gelo</Rimverse_IceProcessor.comps.2.fuelLabel>
+  <Rimverse_LineageGarb_Abyssal.label>casaco abissal</Rimverse_LineageGarb_Abyssal.label>
+  <Rimverse_LineageGarb_Abyssal.description>Um casaco denso e escuro dos povoados do fundo do mar e de pressão alta.</Rimverse_LineageGarb_Abyssal.description>
+  <Rimverse_LineageGarb_Boreal.label>parca boreal</Rimverse_LineageGarb_Boreal.label>
+  <Rimverse_LineageGarb_Boreal.description>Uma parca grossa das colônias geladas.</Rimverse_LineageGarb_Boreal.description>
+  <Rimverse_LineageGarb_Gravitated.label>arnês de gravidade</Rimverse_LineageGarb_Gravitated.label>
+  <Rimverse_LineageGarb_Gravitated.description>Uma roupa de trabalho reforçada dos mundos de gravidade alta, feita para carregar peso.</Rimverse_LineageGarb_Gravitated.description>
+  <Rimverse_LineageGarb_Horned.label>manto dos chifrudos</Rimverse_LineageGarb_Horned.label>
+  <Rimverse_LineageGarb_Horned.description>Um manto cerimonial cortado para deixar espaço aos chifres, usado como sinal da linhagem.</Rimverse_LineageGarb_Horned.description>
+  <Rimverse_LineageGarb_Rad.label>avental antirradiação</Rimverse_LineageGarb_Rad.label>
+  <Rimverse_LineageGarb_Rad.description>Um avental blindado dos mundos irradiados.</Rimverse_LineageGarb_Rad.description>
+  <Rimverse_LineageGarb_Slender.label>faixa esguia</Rimverse_LineageGarb_Slender.label>
+  <Rimverse_LineageGarb_Slender.description>Uma roupa leve e justa dos habitats de gravidade baixa.</Rimverse_LineageGarb_Slender.description>
+  <Rimverse_LineageGarb_Solar.label>véu solar</Rimverse_LineageGarb_Solar.label>
+  <Rimverse_LineageGarb_Solar.description>Um manto claro dos mundos escaldantes que reflete calor e luz.</Rimverse_LineageGarb_Solar.description>
+  <Rimverse_LineageGarb_VoidBorn.label>traje dos nascidos no vazio</Rimverse_LineageGarb_VoidBorn.label>
+  <Rimverse_LineageGarb_VoidBorn.description>Um traje de costuras vedadas usado por quem nasceu em estações.</Rimverse_LineageGarb_VoidBorn.description>
+  <Rimverse_Melee_EmergencyAxe.tools.0.label>gume</Rimverse_Melee_EmergencyAxe.tools.0.label>
+  <Rimverse_Melee_EmergencyAxe.tools.1.label>cabeça</Rimverse_Melee_EmergencyAxe.tools.1.label>
+  <Rimverse_Melee_MagFist.tools.0.label>cabeça</Rimverse_Melee_MagFist.tools.0.label>
+  <Rimverse_Melee_MonoBlade.tools.0.label>gume</Rimverse_Melee_MonoBlade.tools.0.label>
+  <Rimverse_Melee_MonoBlade.tools.1.label>ponta</Rimverse_Melee_MonoBlade.tools.1.label>
+  <Rimverse_Melee_ShipKnife.tools.0.label>gume</Rimverse_Melee_ShipKnife.tools.0.label>
+  <Rimverse_Melee_ShipKnife.tools.1.label>ponta</Rimverse_Melee_ShipKnife.tools.1.label>
+  <Rimverse_Melee_ShockBaton.tools.0.label>cabeça</Rimverse_Melee_ShockBaton.tools.0.label>
+  <Rimverse_Melee_VibroKnife.tools.0.label>gume</Rimverse_Melee_VibroKnife.tools.0.label>
+  <Rimverse_Melee_VibroKnife.tools.1.label>ponta</Rimverse_Melee_VibroKnife.tools.1.label>
+  <Rimverse_MineLayer.comps.4.fuelLabel>minas</Rimverse_MineLayer.comps.4.fuelLabel>
+  <Rimverse_NebulaNectar.ingestible.ingestCommandString>Tomar {0}</Rimverse_NebulaNectar.ingestible.ingestCommandString>
+  <Rimverse_NebulaNectar.ingestible.ingestReportString>Tomando {0}.</Rimverse_NebulaNectar.ingestible.ingestReportString>
+  <Rimverse_PilotFocus.ingestible.ingestCommandString>Tomar {0}</Rimverse_PilotFocus.ingestible.ingestCommandString>
+  <Rimverse_PilotFocus.ingestible.ingestReportString>Tomando {0}.</Rimverse_PilotFocus.ingestible.ingestReportString>
+  <Rimverse_ProbeLauncher.comps.2.fuelLabel>sondas</Rimverse_ProbeLauncher.comps.2.fuelLabel>
+  <Rimverse_PulseMissileLauncher.comps.4.fuelLabel>mísseis de pulso</Rimverse_PulseMissileLauncher.comps.4.fuelLabel>
+  <Rimverse_RailBattery.comps.4.fuelLabel>projéteis de trilho</Rimverse_RailBattery.comps.4.fuelLabel>
+  <Rimverse_ShipMorgue.label>necrotério de bordo</Rimverse_ShipMorgue.label>
+  <Rimverse_ShipMorgue.description>Um armário frio que impede os corpos de apodrecer enquanto tem energia, pra tripulação levar os mortos de volta ao planeta natal.</Rimverse_ShipMorgue.description>
+  <Rimverse_SpinalCannon.comps.4.fuelLabel>projéteis espinhais</Rimverse_SpinalCannon.comps.4.fuelLabel>
+  <Rimverse_Stardust.ingestible.ingestCommandString>Tomar {0}</Rimverse_Stardust.ingestible.ingestCommandString>
+  <Rimverse_Stardust.ingestible.ingestReportString>Tomando {0}.</Rimverse_Stardust.ingestible.ingestReportString>
+  <Rimverse_StellarData.label>registro de dados estelares</Rimverse_StellarData.label>
+  <Rimverse_StellarData.description>Um registro selado de um escaneamento exato: órbitas, massa, atmosfera e tudo de estranho que os sensores viram. Civilizações, cartógrafos e corretores de dados pagam por ele, e uma bancada de pesquisa pode transformá-lo em conhecimento.</Rimverse_StellarData.description>
+  <Rimverse_TemperatureGauge.label>medidor de temperatura</Rimverse_TemperatureGauge.label>
+  <Rimverse_TemperatureGauge.description>Um pequeno termômetro num poste. Mostra a temperatura do cômodo direto no mapa.</Rimverse_TemperatureGauge.description>
+  <Rimverse_TorpedoTube.comps.4.fuelLabel>torpedos</Rimverse_TorpedoTube.comps.4.fuelLabel>
+  <Rimverse_TugModule.comps.1.fuelLabel>combustível químico</Rimverse_TugModule.comps.1.fuelLabel>
+  <Rimverse_Turret_CorridorTurret.comps.4.fuelLabel>Disparos até recarregar</Rimverse_Turret_CorridorTurret.comps.4.fuelLabel>
+  <Rimverse_Turret_CorridorTurret.comps.4.fuelGizmoLabel>Munição</Rimverse_Turret_CorridorTurret.comps.4.fuelGizmoLabel>
+  <Rimverse_Turret_CorridorTurret.comps.4.outOfFuelMessage>Precisa de munição</Rimverse_Turret_CorridorTurret.comps.4.outOfFuelMessage>
+  <Rimverse_Vigil.ingestible.ingestCommandString>Tomar {0}</Rimverse_Vigil.ingestible.ingestCommandString>
+  <Rimverse_Vigil.ingestible.ingestReportString>Tomando {0}.</Rimverse_Vigil.ingestible.ingestReportString>
+  <Rimverse_Weapon_Precursor.tools.0.label>empunhadura</Rimverse_Weapon_Precursor.tools.0.label>
+</LanguageData>

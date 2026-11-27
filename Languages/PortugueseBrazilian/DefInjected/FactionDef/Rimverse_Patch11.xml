@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Rimverse_SpaceCiv.messageDefendersAttacking>{0} de {1} estão atacando {2}.</Rimverse_SpaceCiv.messageDefendersAttacking>
+  <Rimverse_SpacePirates.messageDefendersAttacking>{0} de {1} estão atacando {2}.</Rimverse_SpacePirates.messageDefendersAttacking>
+  <Rimverse_SpacePirates.pawnSingular>pirata</Rimverse_SpacePirates.pawnSingular>
+  <Rimverse_SpacePirates.pawnsPlural>piratas</Rimverse_SpacePirates.pawnsPlural>
+  <Rimverse_SpacePirates.leaderTitle>chefe</Rimverse_SpacePirates.leaderTitle>
+</LanguageData>

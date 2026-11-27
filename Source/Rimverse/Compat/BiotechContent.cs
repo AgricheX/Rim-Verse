@@ -59,9 +59,10 @@ namespace Rimverse
             {
                 if (Props.lessons)
                 {
-                    k.needs?.learning?.Learn(Props.learnPerInterval * factor);
+                    float f = CatalogTraits.HasHediff(k, CatalogDefOf.Rimverse_ShipBorn) ? factor * 1.25f : factor;
+                    k.needs?.learning?.Learn(Props.learnPerInterval * f);
                     SkillDef skill = PickSkill();
-                    if (skill != null && k.skills != null) k.skills.Learn(skill, Props.xpPerInterval * factor);
+                    if (skill != null && k.skills != null) k.skills.Learn(skill, Props.xpPerInterval * f);
                 }
                 if (Props.joyPerInterval > 0f) k.needs?.joy?.GainJoy(Props.joyPerInterval, JoyKindDefOf.Meditative);
                 if (Props.cabinFeverRelief > 0f)
