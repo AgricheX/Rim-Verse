@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Rimverse_V_Amphibian.properties.roles.0.label>motorista</Rimverse_V_Amphibian.properties.roles.0.label>
+  <Rimverse_V_Amphibian.properties.roles.1.label>passageiro</Rimverse_V_Amphibian.properties.roles.1.label>
+  <Rimverse_V_Amphibian.components.0.label>casco</Rimverse_V_Amphibian.components.0.label>
+  <Rimverse_V_Amphibian.components.1.label>motor</Rimverse_V_Amphibian.components.1.label>
+  <Rimverse_V_Amphibian.components.2.label>ventoinhas de sustentação</Rimverse_V_Amphibian.components.2.label>
+  <Rimverse_V_Amphibian.components.3.label>porão de carga</Rimverse_V_Amphibian.components.3.label>
+  <Rimverse_V_AssaultShuttle.properties.roles.0.label>piloto</Rimverse_V_AssaultShuttle.properties.roles.0.label>
+  <Rimverse_V_AssaultShuttle.properties.roles.1.label>artilheiro</Rimverse_V_AssaultShuttle.properties.roles.1.label>
+  <Rimverse_V_AssaultShuttle.properties.roles.2.label>passageiro</Rimverse_V_AssaultShuttle.properties.roles.2.label>
+  <Rimverse_V_AssaultShuttle.comps.2.turrets.0.gizmoLabel>canhão automático</Rimverse_V_AssaultShuttle.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_AssaultShuttle.components.0.label>casco</Rimverse_V_AssaultShuttle.components.0.label>
+  <Rimverse_V_AssaultShuttle.components.1.label>motor</Rimverse_V_AssaultShuttle.components.1.label>
+  <Rimverse_V_AssaultShuttle.components.2.label>propulsores</Rimverse_V_AssaultShuttle.components.2.label>
+  <Rimverse_V_AssaultShuttle.components.3.label>porão de carga</Rimverse_V_AssaultShuttle.components.3.label>
+  <Rimverse_V_AssaultShuttle.components.4.label>suporte da torreta</Rimverse_V_AssaultShuttle.components.4.label>
+  <Rimverse_V_AsteroidMiner.properties.roles.0.label>piloto</Rimverse_V_AsteroidMiner.properties.roles.0.label>
+  <Rimverse_V_AsteroidMiner.properties.roles.1.label>artilheiro</Rimverse_V_AsteroidMiner.properties.roles.1.label>
+  <Rimverse_V_AsteroidMiner.properties.roles.2.label>passageiro</Rimverse_V_AsteroidMiner.properties.roles.2.label>
+  <Rimverse_V_AsteroidMiner.comps.2.turrets.0.gizmoLabel>cortador laser</Rimverse_V_AsteroidMiner.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_AsteroidMiner.components.0.label>casco</Rimverse_V_AsteroidMiner.components.0.label>
+  <Rimverse_V_AsteroidMiner.components.1.label>motor</Rimverse_V_AsteroidMiner.components.1.label>
+  <Rimverse_V_AsteroidMiner.components.2.label>propulsores</Rimverse_V_AsteroidMiner.components.2.label>
+  <Rimverse_V_AsteroidMiner.components.3.label>porão de carga</Rimverse_V_AsteroidMiner.components.3.label>
+  <Rimverse_V_AsteroidMiner.components.4.label>suporte da torreta</Rimverse_V_AsteroidMiner.components.4.label>
+  <Rimverse_V_AtmoBomber.properties.roles.0.label>piloto</Rimverse_V_AtmoBomber.properties.roles.0.label>
+  <Rimverse_V_AtmoBomber.properties.roles.1.label>artilheiro</Rimverse_V_AtmoBomber.properties.roles.1.label>
+  <Rimverse_V_AtmoBomber.comps.2.turrets.0.gizmoLabel>lançador de foguetes</Rimverse_V_AtmoBomber.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_AtmoBomber.components.0.label>casco</Rimverse_V_AtmoBomber.components.0.label>
+  <Rimverse_V_AtmoBomber.components.1.label>motor</Rimverse_V_AtmoBomber.components.1.label>
+  <Rimverse_V_AtmoBomber.components.2.label>propulsores</Rimverse_V_AtmoBomber.components.2.label>
+  <Rimverse_V_AtmoBomber.components.3.label>porão de carga</Rimverse_V_AtmoBomber.components.3.label>
+  <Rimverse_V_AtmoBomber.components.4.label>suporte da torreta</Rimverse_V_AtmoBomber.components.4.label>
+  <Rimverse_V_AtmoFighter.properties.roles.0.label>piloto</Rimverse_V_AtmoFighter.properties.roles.0.label>
+  <Rimverse_V_AtmoFighter.properties.roles.1.label>artilheiro</Rimverse_V_AtmoFighter.properties.roles.1.label>
+  <Rimverse_V_AtmoFighter.comps.2.turrets.0.gizmoLabel>canhão automático</Rimverse_V_AtmoFighter.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_AtmoFighter.components.0.label>casco</Rimverse_V_AtmoFighter.components.0.label>
+  <Rimverse_V_AtmoFighter.components.1.label>motor</Rimverse_V_AtmoFighter.components.1.label>
+  <Rimverse_V_AtmoFighter.components.2.label>propulsores</Rimverse_V_AtmoFighter.components.2.label>
+  <Rimverse_V_AtmoFighter.components.3.label>porão de carga</Rimverse_V_AtmoFighter.components.3.label>
+  <Rimverse_V_AtmoFighter.components.4.label>suporte da torreta</Rimverse_V_AtmoFighter.components.4.label>
+  <Rimverse_V_CargoQuad.properties.roles.0.label>motorista</Rimverse_V_CargoQuad.properties.roles.0.label>
+  <Rimverse_V_CargoQuad.properties.roles.1.label>passageiro</Rimverse_V_CargoQuad.properties.roles.1.label>
+  <Rimverse_V_CargoQuad.components.0.label>casco</Rimverse_V_CargoQuad.components.0.label>
+  <Rimverse_V_CargoQuad.components.1.label>motor</Rimverse_V_CargoQuad.components.1.label>
+  <Rimverse_V_CargoQuad.components.2.label>rodas dianteiras</Rimverse_V_CargoQuad.components.2.label>
+  <Rimverse_V_CargoQuad.components.3.label>rodas traseiras</Rimverse_V_CargoQuad.components.3.label>
+  <Rimverse_V_CargoQuad.components.4.label>porão de carga</Rimverse_V_CargoQuad.components.4.label>
+  <Rimverse_V_CargoShuttle.properties.roles.0.label>piloto</Rimverse_V_CargoShuttle.properties.roles.0.label>
+  <Rimverse_V_CargoShuttle.properties.roles.1.label>passageiro</Rimverse_V_CargoShuttle.properties.roles.1.label>
+  <Rimverse_V_CargoShuttle.components.0.label>casco</Rimverse_V_CargoShuttle.components.0.label>
+  <Rimverse_V_CargoShuttle.components.1.label>motor</Rimverse_V_CargoShuttle.components.1.label>
+  <Rimverse_V_CargoShuttle.components.2.label>propulsores</Rimverse_V_CargoShuttle.components.2.label>
+  <Rimverse_V_CargoShuttle.components.3.label>porão de carga</Rimverse_V_CargoShuttle.components.3.label>
+  <Rimverse_V_CargoTruck.properties.roles.0.label>motorista</Rimverse_V_CargoTruck.properties.roles.0.label>
+  <Rimverse_V_CargoTruck.properties.roles.1.label>passageiro</Rimverse_V_CargoTruck.properties.roles.1.label>
+  <Rimverse_V_CargoTruck.components.0.label>casco</Rimverse_V_CargoTruck.components.0.label>
+  <Rimverse_V_CargoTruck.components.1.label>motor</Rimverse_V_CargoTruck.components.1.label>
+  <Rimverse_V_CargoTruck.components.2.label>rodas dianteiras</Rimverse_V_CargoTruck.components.2.label>
+  <Rimverse_V_CargoTruck.components.3.label>rodas traseiras</Rimverse_V_CargoTruck.components.3.label>
+  <Rimverse_V_CargoTruck.components.4.label>porão de carga</Rimverse_V_CargoTruck.components.4.label>
+  <Rimverse_V_CloudAirship.properties.roles.0.label>piloto</Rimverse_V_CloudAirship.properties.roles.0.label>
+  <Rimverse_V_CloudAirship.properties.roles.1.label>passageiro</Rimverse_V_CloudAirship.properties.roles.1.label>
+  <Rimverse_V_CloudAirship.components.0.label>casco</Rimverse_V_CloudAirship.components.0.label>
+  <Rimverse_V_CloudAirship.components.1.label>motor</Rimverse_V_CloudAirship.components.1.label>
+  <Rimverse_V_CloudAirship.components.2.label>propulsores</Rimverse_V_CloudAirship.components.2.label>
+  <Rimverse_V_CloudAirship.components.3.label>porão de carga</Rimverse_V_CloudAirship.components.3.label>
+  <Rimverse_V_ColonistBike.properties.roles.0.label>motorista</Rimverse_V_ColonistBike.properties.roles.0.label>
+  <Rimverse_V_ColonistBike.properties.roles.1.label>passageiro</Rimverse_V_ColonistBike.properties.roles.1.label>
+  <Rimverse_V_ColonistBike.components.0.label>casco</Rimverse_V_ColonistBike.components.0.label>
+  <Rimverse_V_ColonistBike.components.1.label>motor</Rimverse_V_ColonistBike.components.1.label>
+  <Rimverse_V_ColonistBike.components.2.label>rodas dianteiras</Rimverse_V_ColonistBike.components.2.label>
+  <Rimverse_V_ColonistBike.components.3.label>rodas traseiras</Rimverse_V_ColonistBike.components.3.label>
+  <Rimverse_V_ColonistBike.components.4.label>porão de carga</Rimverse_V_ColonistBike.components.4.label>
+  <Rimverse_V_CombatWalker.properties.roles.0.label>motorista</Rimverse_V_CombatWalker.properties.roles.0.label>
+  <Rimverse_V_CombatWalker.properties.roles.1.label>artilheiro</Rimverse_V_CombatWalker.properties.roles.1.label>
+  <Rimverse_V_CombatWalker.comps.2.turrets.0.gizmoLabel>armas pesadas duplas</Rimverse_V_CombatWalker.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_CombatWalker.components.0.label>casco</Rimverse_V_CombatWalker.components.0.label>
+  <Rimverse_V_CombatWalker.components.1.label>motor</Rimverse_V_CombatWalker.components.1.label>
+  <Rimverse_V_CombatWalker.components.2.label>perna esquerda</Rimverse_V_CombatWalker.components.2.label>
+  <Rimverse_V_CombatWalker.components.3.label>perna direita</Rimverse_V_CombatWalker.components.3.label>
+  <Rimverse_V_CombatWalker.components.4.label>porão de carga</Rimverse_V_CombatWalker.components.4.label>
+  <Rimverse_V_CombatWalker.components.5.label>suporte da torreta</Rimverse_V_CombatWalker.components.5.label>
+  <Rimverse_V_EscapePod.properties.roles.0.label>passageiro</Rimverse_V_EscapePod.properties.roles.0.label>
+  <Rimverse_V_EscapePod.components.0.label>casco</Rimverse_V_EscapePod.components.0.label>
+  <Rimverse_V_EscapePod.components.1.label>motor</Rimverse_V_EscapePod.components.1.label>
+  <Rimverse_V_EscapePod.components.2.label>propulsores</Rimverse_V_EscapePod.components.2.label>
+  <Rimverse_V_EscapePod.components.3.label>porão de carga</Rimverse_V_EscapePod.components.3.label>
+  <Rimverse_V_ExplorerRover.properties.roles.0.label>motorista</Rimverse_V_ExplorerRover.properties.roles.0.label>
+  <Rimverse_V_ExplorerRover.properties.roles.1.label>passageiro</Rimverse_V_ExplorerRover.properties.roles.1.label>
+  <Rimverse_V_ExplorerRover.components.0.label>casco</Rimverse_V_ExplorerRover.components.0.label>
+  <Rimverse_V_ExplorerRover.components.1.label>motor</Rimverse_V_ExplorerRover.components.1.label>
+  <Rimverse_V_ExplorerRover.components.2.label>rodas dianteiras</Rimverse_V_ExplorerRover.components.2.label>
+  <Rimverse_V_ExplorerRover.components.3.label>rodas traseiras</Rimverse_V_ExplorerRover.components.3.label>
+  <Rimverse_V_ExplorerRover.components.4.label>porão de carga</Rimverse_V_ExplorerRover.components.4.label>
+  <Rimverse_V_FarmTractor.properties.roles.0.label>motorista</Rimverse_V_FarmTractor.properties.roles.0.label>
+  <Rimverse_V_FarmTractor.components.0.label>casco</Rimverse_V_FarmTractor.components.0.label>
+  <Rimverse_V_FarmTractor.components.1.label>motor</Rimverse_V_FarmTractor.components.1.label>
+  <Rimverse_V_FarmTractor.components.2.label>esteira esquerda</Rimverse_V_FarmTractor.components.2.label>
+  <Rimverse_V_FarmTractor.components.3.label>esteira direita</Rimverse_V_FarmTractor.components.3.label>
+  <Rimverse_V_FarmTractor.components.4.label>porão de carga</Rimverse_V_FarmTractor.components.4.label>
+  <Rimverse_V_GravWalker.properties.roles.0.label>motorista</Rimverse_V_GravWalker.properties.roles.0.label>
+  <Rimverse_V_GravWalker.properties.roles.1.label>artilheiro</Rimverse_V_GravWalker.properties.roles.1.label>
+  <Rimverse_V_GravWalker.properties.roles.2.label>passageiro</Rimverse_V_GravWalker.properties.roles.2.label>
+  <Rimverse_V_GravWalker.comps.2.turrets.0.gizmoLabel>lançador de foguetes</Rimverse_V_GravWalker.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_GravWalker.components.0.label>casco</Rimverse_V_GravWalker.components.0.label>
+  <Rimverse_V_GravWalker.components.1.label>motor</Rimverse_V_GravWalker.components.1.label>
+  <Rimverse_V_GravWalker.components.2.label>perna esquerda</Rimverse_V_GravWalker.components.2.label>
+  <Rimverse_V_GravWalker.components.3.label>perna direita</Rimverse_V_GravWalker.components.3.label>
+  <Rimverse_V_GravWalker.components.4.label>porão de carga</Rimverse_V_GravWalker.components.4.label>
+  <Rimverse_V_GravWalker.components.5.label>suporte da torreta</Rimverse_V_GravWalker.components.5.label>
+  <Rimverse_V_Hovercraft.properties.roles.0.label>motorista</Rimverse_V_Hovercraft.properties.roles.0.label>
+  <Rimverse_V_Hovercraft.properties.roles.1.label>artilheiro</Rimverse_V_Hovercraft.properties.roles.1.label>
+  <Rimverse_V_Hovercraft.properties.roles.2.label>passageiro</Rimverse_V_Hovercraft.properties.roles.2.label>
+  <Rimverse_V_Hovercraft.comps.2.turrets.0.gizmoLabel>carabina laser montada</Rimverse_V_Hovercraft.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_Hovercraft.components.0.label>casco</Rimverse_V_Hovercraft.components.0.label>
+  <Rimverse_V_Hovercraft.components.1.label>motor</Rimverse_V_Hovercraft.components.1.label>
+  <Rimverse_V_Hovercraft.components.2.label>ventoinhas de sustentação</Rimverse_V_Hovercraft.components.2.label>
+  <Rimverse_V_Hovercraft.components.3.label>porão de carga</Rimverse_V_Hovercraft.components.3.label>
+  <Rimverse_V_Hovercraft.components.4.label>suporte da torreta</Rimverse_V_Hovercraft.components.4.label>
+  <Rimverse_V_LandingShuttle.properties.roles.0.label>piloto</Rimverse_V_LandingShuttle.properties.roles.0.label>
+  <Rimverse_V_LandingShuttle.properties.roles.1.label>passageiro</Rimverse_V_LandingShuttle.properties.roles.1.label>
+  <Rimverse_V_LandingShuttle.components.0.label>casco</Rimverse_V_LandingShuttle.components.0.label>
+  <Rimverse_V_LandingShuttle.components.1.label>motor</Rimverse_V_LandingShuttle.components.1.label>
+  <Rimverse_V_LandingShuttle.components.2.label>propulsores</Rimverse_V_LandingShuttle.components.2.label>
+  <Rimverse_V_LandingShuttle.components.3.label>porão de carga</Rimverse_V_LandingShuttle.components.3.label>
+  <Rimverse_V_LightTank.properties.roles.0.label>motorista</Rimverse_V_LightTank.properties.roles.0.label>
+  <Rimverse_V_LightTank.properties.roles.1.label>artilheiro</Rimverse_V_LightTank.properties.roles.1.label>
+  <Rimverse_V_LightTank.comps.2.turrets.0.gizmoLabel>canhão leve</Rimverse_V_LightTank.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_LightTank.components.0.label>casco</Rimverse_V_LightTank.components.0.label>
+  <Rimverse_V_LightTank.components.1.label>motor</Rimverse_V_LightTank.components.1.label>
+  <Rimverse_V_LightTank.components.2.label>esteira esquerda</Rimverse_V_LightTank.components.2.label>
+  <Rimverse_V_LightTank.components.3.label>esteira direita</Rimverse_V_LightTank.components.3.label>
+  <Rimverse_V_LightTank.components.4.label>porão de carga</Rimverse_V_LightTank.components.4.label>
+  <Rimverse_V_LightTank.components.5.label>suporte da torreta</Rimverse_V_LightTank.components.5.label>
+  <Rimverse_V_PlasmaTank.properties.roles.0.label>motorista</Rimverse_V_PlasmaTank.properties.roles.0.label>
+  <Rimverse_V_PlasmaTank.properties.roles.1.label>artilheiro</Rimverse_V_PlasmaTank.properties.roles.1.label>
+  <Rimverse_V_PlasmaTank.comps.2.turrets.0.gizmoLabel>canhão de plasma</Rimverse_V_PlasmaTank.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_PlasmaTank.components.0.label>casco</Rimverse_V_PlasmaTank.components.0.label>
+  <Rimverse_V_PlasmaTank.components.1.label>motor</Rimverse_V_PlasmaTank.components.1.label>
+  <Rimverse_V_PlasmaTank.components.2.label>esteira esquerda</Rimverse_V_PlasmaTank.components.2.label>
+  <Rimverse_V_PlasmaTank.components.3.label>esteira direita</Rimverse_V_PlasmaTank.components.3.label>
+  <Rimverse_V_PlasmaTank.components.4.label>porão de carga</Rimverse_V_PlasmaTank.components.4.label>
+  <Rimverse_V_PlasmaTank.components.5.label>suporte da torreta</Rimverse_V_PlasmaTank.components.5.label>
+  <Rimverse_V_Scout.properties.roles.0.label>piloto</Rimverse_V_Scout.properties.roles.0.label>
+  <Rimverse_V_Scout.properties.roles.1.label>passageiro</Rimverse_V_Scout.properties.roles.1.label>
+  <Rimverse_V_Scout.components.0.label>casco</Rimverse_V_Scout.components.0.label>
+  <Rimverse_V_Scout.components.1.label>motor</Rimverse_V_Scout.components.1.label>
+  <Rimverse_V_Scout.components.2.label>propulsores</Rimverse_V_Scout.components.2.label>
+  <Rimverse_V_Scout.components.3.label>porão de carga</Rimverse_V_Scout.components.3.label>
+  <Rimverse_V_SpaceBomber.properties.roles.0.label>piloto</Rimverse_V_SpaceBomber.properties.roles.0.label>
+  <Rimverse_V_SpaceBomber.properties.roles.1.label>artilheiro</Rimverse_V_SpaceBomber.properties.roles.1.label>
+  <Rimverse_V_SpaceBomber.comps.2.turrets.0.gizmoLabel>lançador de torpedo</Rimverse_V_SpaceBomber.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_SpaceBomber.components.0.label>casco</Rimverse_V_SpaceBomber.components.0.label>
+  <Rimverse_V_SpaceBomber.components.1.label>motor</Rimverse_V_SpaceBomber.components.1.label>
+  <Rimverse_V_SpaceBomber.components.2.label>propulsores</Rimverse_V_SpaceBomber.components.2.label>
+  <Rimverse_V_SpaceBomber.components.3.label>porão de carga</Rimverse_V_SpaceBomber.components.3.label>
+  <Rimverse_V_SpaceBomber.components.4.label>suporte da torreta</Rimverse_V_SpaceBomber.components.4.label>
+  <Rimverse_V_SpaceFighter.properties.roles.0.label>piloto</Rimverse_V_SpaceFighter.properties.roles.0.label>
+  <Rimverse_V_SpaceFighter.properties.roles.1.label>artilheiro</Rimverse_V_SpaceFighter.properties.roles.1.label>
+  <Rimverse_V_SpaceFighter.comps.2.turrets.0.gizmoLabel>laser de ponto</Rimverse_V_SpaceFighter.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_SpaceFighter.components.0.label>casco</Rimverse_V_SpaceFighter.components.0.label>
+  <Rimverse_V_SpaceFighter.components.1.label>motor</Rimverse_V_SpaceFighter.components.1.label>
+  <Rimverse_V_SpaceFighter.components.2.label>propulsores</Rimverse_V_SpaceFighter.components.2.label>
+  <Rimverse_V_SpaceFighter.components.3.label>porão de carga</Rimverse_V_SpaceFighter.components.3.label>
+  <Rimverse_V_SpaceFighter.components.4.label>suporte da torreta</Rimverse_V_SpaceFighter.components.4.label>
+  <Rimverse_V_TroopCarrier.properties.roles.0.label>motorista</Rimverse_V_TroopCarrier.properties.roles.0.label>
+  <Rimverse_V_TroopCarrier.properties.roles.1.label>artilheiro</Rimverse_V_TroopCarrier.properties.roles.1.label>
+  <Rimverse_V_TroopCarrier.properties.roles.2.label>passageiro</Rimverse_V_TroopCarrier.properties.roles.2.label>
+  <Rimverse_V_TroopCarrier.comps.2.turrets.0.gizmoLabel>metralhadora montada</Rimverse_V_TroopCarrier.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_TroopCarrier.components.0.label>casco</Rimverse_V_TroopCarrier.components.0.label>
+  <Rimverse_V_TroopCarrier.components.1.label>motor</Rimverse_V_TroopCarrier.components.1.label>
+  <Rimverse_V_TroopCarrier.components.2.label>rodas dianteiras</Rimverse_V_TroopCarrier.components.2.label>
+  <Rimverse_V_TroopCarrier.components.3.label>rodas traseiras</Rimverse_V_TroopCarrier.components.3.label>
+  <Rimverse_V_TroopCarrier.components.4.label>porão de carga</Rimverse_V_TroopCarrier.components.4.label>
+  <Rimverse_V_TroopCarrier.components.5.label>suporte da torreta</Rimverse_V_TroopCarrier.components.5.label>
+  <Rimverse_V_TroopTransport.properties.roles.0.label>piloto</Rimverse_V_TroopTransport.properties.roles.0.label>
+  <Rimverse_V_TroopTransport.properties.roles.1.label>passageiro</Rimverse_V_TroopTransport.properties.roles.1.label>
+  <Rimverse_V_TroopTransport.components.0.label>casco</Rimverse_V_TroopTransport.components.0.label>
+  <Rimverse_V_TroopTransport.components.1.label>motor</Rimverse_V_TroopTransport.components.1.label>
+  <Rimverse_V_TroopTransport.components.2.label>propulsores</Rimverse_V_TroopTransport.components.2.label>
+  <Rimverse_V_TroopTransport.components.3.label>porão de carga</Rimverse_V_TroopTransport.components.3.label>
+  <Rimverse_V_Tug.properties.roles.0.label>piloto</Rimverse_V_Tug.properties.roles.0.label>
+  <Rimverse_V_Tug.properties.roles.1.label>artilheiro</Rimverse_V_Tug.properties.roles.1.label>
+  <Rimverse_V_Tug.comps.2.turrets.0.gizmoLabel>arpão</Rimverse_V_Tug.comps.2.turrets.0.gizmoLabel>
+  <Rimverse_V_Tug.components.0.label>casco</Rimverse_V_Tug.components.0.label>
+  <Rimverse_V_Tug.components.1.label>motor</Rimverse_V_Tug.components.1.label>
+  <Rimverse_V_Tug.components.2.label>propulsores</Rimverse_V_Tug.components.2.label>
+  <Rimverse_V_Tug.components.3.label>porão de carga</Rimverse_V_Tug.components.3.label>
+  <Rimverse_V_Tug.components.4.label>suporte da torreta</Rimverse_V_Tug.components.4.label>
+  <Rimverse_V_VtolSkimmer.properties.roles.0.label>piloto</Rimverse_V_VtolSkimmer.properties.roles.0.label>
+  <Rimverse_V_VtolSkimmer.properties.roles.1.label>passageiro</Rimverse_V_VtolSkimmer.properties.roles.1.label>
+  <Rimverse_V_VtolSkimmer.components.0.label>casco</Rimverse_V_VtolSkimmer.components.0.label>
+  <Rimverse_V_VtolSkimmer.components.1.label>motor</Rimverse_V_VtolSkimmer.components.1.label>
+  <Rimverse_V_VtolSkimmer.components.2.label>propulsores</Rimverse_V_VtolSkimmer.components.2.label>
+  <Rimverse_V_VtolSkimmer.components.3.label>porão de carga</Rimverse_V_VtolSkimmer.components.3.label>
+</LanguageData>

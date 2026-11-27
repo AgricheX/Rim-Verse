@@ -44,7 +44,7 @@
   <Rimverse_IonWeapons.description>Canhões de íons que só afetam escudos e energia, para capturar naves inteiras.</Rimverse_IonWeapons.description>
   <Rimverse_ShipPlasma.label>plasma de nave</Rimverse_ShipPlasma.label>
   <Rimverse_ShipPlasma.description>Canhões de plasma que atingem uma área do casco inimigo com plasma superaquecido.</Rimverse_ShipPlasma.description>
-  <Rimverse_Railguns.label>canhões de ferrovia</Rimverse_Railguns.label>
+  <Rimverse_Railguns.label>canhões de trilho</Rimverse_Railguns.label>
   <Rimverse_Railguns.description>Canhões magnéticos que lançam projéteis de plasteel a longa distância.</Rimverse_Railguns.description>
   <Rimverse_ArtificialGravity.label>gravidade artificial</Rimverse_ArtificialGravity.label>
   <Rimverse_ArtificialGravity.description>Placas de grávitons que dão à nave 1 g constante, acabando com o enjoo de gravidade zero e a perda óssea.</Rimverse_ArtificialGravity.description>

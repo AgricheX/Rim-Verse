@@ -87,8 +87,8 @@ namespace Rimverse
 
         private void Seed(Civilization c)
         {
-            seeded.Add(c.id);
             if (!Allows(c)) return;
+            seeded.Add(c.id);
             UniverseRand r = new UniverseRand(UniverseRand.Hash(GameComponent_Universe.Instance?.universeSeed ?? 0, c.id, 4411, 17));
             float corp = c.economy?.defName == "Rimverse_Policy_Corporatist" || (c.government?.defName ?? "").Contains("Corporat") ? 2f : 0f;
             int n = Mathf.Clamp(1 + (c.stage - 8) / 2 + (int)corp + (r.Range(0f, 1f) < 0.4f ? 1 : 0), 1, 5);
@@ -291,9 +291,9 @@ namespace Rimverse
                 {
                     if (Widgets.ButtonText(new Rect(row.xMax - 170f, row.y + 12f, 80f, 30f), "Rimverse_CompanyBuy".Translate(GameComponent_Companies.Lot)))
                     {
-                        if (!gc.Buy(co, home)) Messages.Message("Rimverse_CompanyBuyFail".Translate(home.ShownName), MessageTypeDefOf.RejectInput, false);
+                        if (!gc.Buy(co, civ)) Messages.Message("Rimverse_CompanyBuyFail".Translate(civ.ShownName), MessageTypeDefOf.RejectInput, false);
                     }
-                    if (co.playerShares > 0 && Widgets.ButtonText(new Rect(row.xMax - 86f, row.y + 12f, 80f, 30f), "Rimverse_CompanySell".Translate(GameComponent_Companies.Lot))) gc.Sell(co, home);
+                    if (co.playerShares > 0 && Widgets.ButtonText(new Rect(row.xMax - 86f, row.y + 12f, 80f, 30f), "Rimverse_CompanySell".Translate(GameComponent_Companies.Lot))) gc.Sell(co, civ);
                 }
                 y += 58f;
             }

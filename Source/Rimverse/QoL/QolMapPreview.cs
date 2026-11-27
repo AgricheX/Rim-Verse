@@ -91,7 +91,7 @@ namespace Rimverse
             SurfaceTile s = Find.WorldGrid[tile.tileId];
             string rocks = string.Join(", ", Find.World.NaturalRockTypesIn(tile).Select(d => d.label));
             Text.Font = GameFont.Tiny;
-            Widgets.Label(new Rect(r.x, r.yMax + 4f, r.width + 160f, 40f), "Rimverse_MapPreviewInfo".Translate(s.PrimaryBiome?.label ?? "?", s.hilliness.GetLabel(), rocks));
+            Widgets.Label(new Rect(r.x, r.yMax + 4f, r.width, 48f), "Rimverse_MapPreviewInfo".Translate(s.PrimaryBiome?.label ?? "?", s.hilliness.GetLabel(), rocks));
             Text.Font = GameFont.Small;
         }
     }

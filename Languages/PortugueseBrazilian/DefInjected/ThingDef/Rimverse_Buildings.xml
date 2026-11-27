@@ -85,7 +85,7 @@
   <Rimverse_PlasmaMortar.label>morteiro de plasma</Rimverse_PlasmaMortar.label>
   <Rimverse_PlasmaMortar.description>Lança granadas de plasma que incendeiam cômodos. 120 de dano em área.</Rimverse_PlasmaMortar.description>
   <Rimverse_SpinalCannon.label>canhão espinhal</Rimverse_SpinalCannon.label>
-  <Rimverse_SpinalCannon.description>Um canhão de ferrovia ao longo do eixo da nave. 1.000 de dano perfurante. Só em naves capitais.</Rimverse_SpinalCannon.description>
+  <Rimverse_SpinalCannon.description>Um canhão de trilho ao longo do eixo da nave. 1.000 de dano perfurante. Só em naves capitais.</Rimverse_SpinalCannon.description>
   <Rimverse_TorpedoTube.label>tubo de torpedo pesado</Rimverse_TorpedoTube.label>
   <Rimverse_TorpedoTube.description>Torpedos lentos com uma ogiva enorme. 400 de dano.</Rimverse_TorpedoTube.description>
   <Rimverse_PulseMissileLauncher.label>lançador de mísseis de pulso</Rimverse_PulseMissileLauncher.label>
@@ -98,8 +98,8 @@
   <Rimverse_MineLayer.description>Solta minas de proximidade atrás da nave. 60 de dano por mina.</Rimverse_MineLayer.description>
   <Rimverse_TowHarpoon.label>arpão de reboque</Rimverse_TowHarpoon.label>
   <Rimverse_TowHarpoon.description>Prende a nave inimiga para que não fuja.</Rimverse_TowHarpoon.description>
-  <Rimverse_RailBattery.label>bateria de ferrovia</Rimverse_RailBattery.label>
-  <Rimverse_RailBattery.description>Trilhos duplos que disparam projéteis densos de plasteel. 3 × 70 de dano perfurante a longa distância. Usa projéteis de ferrovia.</Rimverse_RailBattery.description>
+  <Rimverse_RailBattery.label>bateria de canhões de trilho</Rimverse_RailBattery.label>
+  <Rimverse_RailBattery.description>Trilhos duplos que disparam projéteis densos de plasteel. 3 × 70 de dano perfurante a longa distância. Usa projéteis de trilho.</Rimverse_RailBattery.description>
   <Rimverse_RuinWeapon.label>arma de ruína</Rimverse_RuinWeapon.label>
   <Rimverse_RuinWeapon.description>Uma arma precursora restaurada de um naufrágio antigo. 600 de dano que ignora escudos metade das vezes.</Rimverse_RuinWeapon.description>
   <Rimverse_TurretBullet_CorridorTurret.label>disparo de torre de corredor</Rimverse_TurretBullet_CorridorTurret.label>

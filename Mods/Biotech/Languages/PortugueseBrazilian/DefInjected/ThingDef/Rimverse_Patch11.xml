@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Rimverse_Mech_AsteroidMiner.tools.0.label>punho esquerdo</Rimverse_Mech_AsteroidMiner.tools.0.label>
+  <Rimverse_Mech_AsteroidMiner.tools.0.labelNoLocation>punho</Rimverse_Mech_AsteroidMiner.tools.0.labelNoLocation>
+  <Rimverse_Mech_AsteroidMiner.tools.1.label>punho direito</Rimverse_Mech_AsteroidMiner.tools.1.label>
+  <Rimverse_Mech_AsteroidMiner.tools.1.labelNoLocation>punho</Rimverse_Mech_AsteroidMiner.tools.1.labelNoLocation>
+  <Rimverse_Mech_AsteroidMiner.tools.2.label>cabeça</Rimverse_Mech_AsteroidMiner.tools.2.label>
+  <Rimverse_Mech_Boarder.tools.0.labelNoLocation>lâmina</Rimverse_Mech_Boarder.tools.0.labelNoLocation>
+  <Rimverse_Mech_Boarder.tools.1.labelNoLocation>lâmina</Rimverse_Mech_Boarder.tools.1.labelNoLocation>
+  <Rimverse_Mech_CargoHauler.tools.0.label>punho esquerdo</Rimverse_Mech_CargoHauler.tools.0.label>
+  <Rimverse_Mech_CargoHauler.tools.0.labelNoLocation>punho</Rimverse_Mech_CargoHauler.tools.0.labelNoLocation>
+  <Rimverse_Mech_CargoHauler.tools.1.label>punho direito</Rimverse_Mech_CargoHauler.tools.1.label>
+  <Rimverse_Mech_CargoHauler.tools.1.labelNoLocation>punho</Rimverse_Mech_CargoHauler.tools.1.labelNoLocation>
+  <Rimverse_Mech_CargoHauler.tools.2.label>cabeça</Rimverse_Mech_CargoHauler.tools.2.label>
+  <Rimverse_Mech_CorridorSentry.tools.0.label>punho esquerdo</Rimverse_Mech_CorridorSentry.tools.0.label>
+  <Rimverse_Mech_CorridorSentry.tools.0.labelNoLocation>punho</Rimverse_Mech_CorridorSentry.tools.0.labelNoLocation>
+  <Rimverse_Mech_CorridorSentry.tools.1.label>punho direito</Rimverse_Mech_CorridorSentry.tools.1.label>
+  <Rimverse_Mech_CorridorSentry.tools.1.labelNoLocation>punho</Rimverse_Mech_CorridorSentry.tools.1.labelNoLocation>
+  <Rimverse_Mech_CorridorSentry.tools.2.label>cabeça</Rimverse_Mech_CorridorSentry.tools.2.label>
+  <Rimverse_Mech_HullRepairer.tools.0.label>punho esquerdo</Rimverse_Mech_HullRepairer.tools.0.label>
+  <Rimverse_Mech_HullRepairer.tools.0.labelNoLocation>punho</Rimverse_Mech_HullRepairer.tools.0.labelNoLocation>
+  <Rimverse_Mech_HullRepairer.tools.1.label>punho direito</Rimverse_Mech_HullRepairer.tools.1.label>
+  <Rimverse_Mech_HullRepairer.tools.1.labelNoLocation>punho</Rimverse_Mech_HullRepairer.tools.1.labelNoLocation>
+  <Rimverse_Mech_HullRepairer.tools.2.label>cabeça</Rimverse_Mech_HullRepairer.tools.2.label>
+  <Rimverse_Mech_MechFighter.tools.0.label>punho esquerdo</Rimverse_Mech_MechFighter.tools.0.label>
+  <Rimverse_Mech_MechFighter.tools.0.labelNoLocation>punho</Rimverse_Mech_MechFighter.tools.0.labelNoLocation>
+  <Rimverse_Mech_MechFighter.tools.1.label>punho direito</Rimverse_Mech_MechFighter.tools.1.label>
+  <Rimverse_Mech_MechFighter.tools.1.labelNoLocation>punho</Rimverse_Mech_MechFighter.tools.1.labelNoLocation>
+  <Rimverse_Mech_MechFighter.tools.2.label>cabeça</Rimverse_Mech_MechFighter.tools.2.label>
+</LanguageData>

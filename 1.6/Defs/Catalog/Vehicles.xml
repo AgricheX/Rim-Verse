@@ -702,7 +702,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -860,7 +860,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -1018,7 +1018,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -1177,7 +1177,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -1330,7 +1330,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -1492,7 +1492,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -1677,7 +1677,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -2357,7 +2357,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -2676,7 +2676,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -2875,7 +2875,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -3090,7 +3090,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -3284,7 +3284,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -3689,7 +3689,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -3888,7 +3888,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -4304,7 +4304,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -4940,7 +4940,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>
@@ -5170,7 +5170,7 @@
             <indicator>VF_Explosive</indicator>
             <chance>0.2</chance>
             <maxHealth>0.25</maxHealth>
-            <radius>2.5</radius>
+            <radius>2</radius>
             <damageDef>Flame</damageDef>
           </li>
         </reactors>

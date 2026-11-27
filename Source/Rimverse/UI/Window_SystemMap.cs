@@ -13,7 +13,6 @@ namespace Rimverse
 
         private readonly Map shipMap;
         private int selected = -1;
-        private Vector2 infoScroll;
         private float zoom = 1f;
         private Vector2 pan;
         private int hovered = -1;

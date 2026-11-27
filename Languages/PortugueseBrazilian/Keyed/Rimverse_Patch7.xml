@@ -277,7 +277,7 @@
   <Rimverse_WarGoalDesc_Plunder>cobrar reparações em prata</Rimverse_WarGoalDesc_Plunder>
   <Rimverse_YearsLeft>faltam {0} anos</Rimverse_YearsLeft>
   <Rimverse_LetterFlowAwakenLabel>O Fluxo desperta</Rimverse_LetterFlowAwakenLabel>
-  <Rimverse_LetterFlowAwaken>{PAWN_nameDef} agora sente o Grande Fluxo e segue o caminho da {1}.\n\nNovos poderes aparecem nas habilidades de {PAWN_objective}.</Rimverse_LetterFlowAwaken>
+  <Rimverse_LetterFlowAwaken>{PAWN_nameDef} agora sente o Grande Fluxo e segue o caminho da {1}.\n\nNovos poderes aparecem entre as habilidades de {PAWN_nameDef}.</Rimverse_LetterFlowAwaken>
   <Rimverse_FlowSide_None>nada</Rimverse_FlowSide_None>
   <Rimverse_FlowSide_Harmony>Harmonia</Rimverse_FlowSide_Harmony>
   <Rimverse_FlowSide_Rupture>Ruptura</Rimverse_FlowSide_Rupture>

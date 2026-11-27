@@ -76,4 +76,14 @@
     <li>memeLeaderNoun-&gt;capitão</li>
     <li>memeMoralist-&gt;navegador</li>
   </Rimverse_Frontier.generalRules.rulesStrings>
+  <Rimverse_GreatFlowMeme.generalRules.rulesStrings>
+    <li>memeCreed-&gt;corrente</li>
+    <li>memeCreed-&gt;fluxo</li>
+    <li>memeAdjective-&gt;ressonante</li>
+    <li>memeAdjective-&gt;fluente</li>
+    <li>memeHyphenPrefix-&gt;fluxo</li>
+    <li>memeConcept-&gt;fluxo</li>
+    <li>memeLeaderNoun-&gt;mestre</li>
+    <li>memeMoralist-&gt;guardião</li>
+  </Rimverse_GreatFlowMeme.generalRules.rulesStrings>
 </LanguageData>

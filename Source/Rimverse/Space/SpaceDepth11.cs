@@ -17,7 +17,6 @@ namespace Rimverse
             if (m == null || m == Find.CurrentMap || m.IsPlayerHome) return false;
             if (m.mapPawns.FreeColonistsSpawnedCount > 0) return false;
             if (m.mapPawns.SpawnedPawnsInFaction(Faction.OfPlayer).Count > 0) return false;
-            if (m.Parent is RimWorld.Planet.Caravan) return false;
             return true;
         }
 

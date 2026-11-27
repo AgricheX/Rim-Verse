@@ -425,7 +425,7 @@
     <minRefireDays>25</minRefireDays>
     <minThreatPoints>300</minThreatPoints>
     <pointsScaleable>true</pointsScaleable>
-    <tale>RaidArrived</tale>
+    <tale>Raid</tale>
   </IncidentDef>
   <ThingDef ParentName="BuildingBase">
     <defName>Rimverse_FlowShrine</defName>

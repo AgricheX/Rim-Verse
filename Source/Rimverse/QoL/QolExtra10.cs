@@ -28,13 +28,13 @@ namespace Rimverse
         }
     }
 
-    [HarmonyPatch(typeof(Building_CommsConsole), nameof(Building_CommsConsole.GetGizmos))]
+    [HarmonyPatch(typeof(Building), nameof(Building.GetGizmos))]
     public static class Patch_QolCallTrader
     {
-        public static IEnumerable<Gizmo> Postfix(IEnumerable<Gizmo> values, Building_CommsConsole __instance)
+        public static IEnumerable<Gizmo> Postfix(IEnumerable<Gizmo> values, Building __instance)
         {
             foreach (Gizmo g in values) yield return g;
-            if (__instance.Faction != Faction.OfPlayer || !QolFeatures.IsEnabled("Rimverse_Qol_CallTrader")) yield break;
+            if (!(__instance is Building_CommsConsole console) || __instance.Faction != Faction.OfPlayer || !QolFeatures.IsEnabled("Rimverse_Qol_CallTrader")) yield break;
             GameComponent_QolCallTrader c = GameComponent_QolCallTrader.Instance;
             if (c == null) yield break;
             Map map = __instance.Map;
@@ -55,7 +55,7 @@ namespace Rimverse
                     if (IncidentDefOf.OrbitalTraderArrival.Worker.TryExecute(parms)) c.lastCall = Find.TickManager.TicksGame;
                 }
             };
-            if (!__instance.CanUseCommsNow) cmd.Disable("Rimverse_QolCallTraderNoPower".Translate());
+            if (!console.CanUseCommsNow) cmd.Disable("Rimverse_QolCallTraderNoPower".Translate());
             else if (c.TicksLeft > 0) cmd.Disable("Rimverse_QolCallTraderWait".Translate(c.TicksLeft.ToStringTicksToPeriod()));
             else if (OrbitalSiege.Besieged(map)) cmd.Disable("Rimverse_QolCallTraderSiege".Translate());
             yield return cmd;
