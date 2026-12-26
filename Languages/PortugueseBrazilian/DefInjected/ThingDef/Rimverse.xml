@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RV_CrewBunk.label>beliche da tripulação</RV_CrewBunk.label>
+  <RV_CrewBunk.description>Um beliche estreito preso ao convés, com cintas para saltos bruscos.</RV_CrewBunk.description>
+
+  <RV_MessTable.label>mesa do refeitório</RV_MessTable.label>
+  <RV_MessTable.description>As pessoas comem na mesa quando há assentos virados para ela.</RV_MessTable.description>
+
+  <RV_MessBench.label>assento do refeitório</RV_MessBench.label>
+  <RV_MessBench.description>Um assento de metal simples preso ao convés.</RV_MessBench.description>
+
+  <RV_NavigationTable.label>mesa de navegação</RV_NavigationTable.label>
+  <RV_NavigationTable.description>Uma mesa com o mapa vivo das estrelas próximas. Abre o painel de navegação.</RV_NavigationTable.description>
+
+  <RV_StarMap.label>mapa estelar</RV_StarMap.label>
+  <RV_StarMap.description>Uma tela grande com os sistemas mapeados. Abre o painel de navegação.</RV_StarMap.description>
+
+  <RV_StatusPanel.label>painel de estado</RV_StatusPanel.label>
+  <RV_StatusPanel.description>Mostra onde a nave está e o que está fazendo. Abre o painel de navegação.</RV_StatusPanel.description>
+
+  <RV_HullWall.label>casco da nave</RV_HullWall.label>
+  <RV_HullWall.description>Uma parede grossa e hermética que leva energia por dentro.</RV_HullWall.description>
+
+  <RV_BulkheadDoor.label>porta de antepara</RV_BulkheadDoor.label>
+  <RV_BulkheadDoor.description>Uma porta hermética motorizada entre dois compartimentos.</RV_BulkheadDoor.description>
+
+  <RV_AirlockDoor.label>porta de eclusa</RV_AirlockDoor.label>
+  <RV_AirlockDoor.description>Uma porta hermética reforçada que dá para o convés externo.</RV_AirlockDoor.description>
+
+  <RV_CommandBridge.label>ponte de comando</RV_CommandBridge.label>
+  <RV_CommandBridge.description>O posto de comando. Daqui a tripulação escolhe o destino e ordena o salto.</RV_CommandBridge.description>
+
+  <RV_WarpDrive.label>motor de dobra</RV_WarpDrive.label>
+  <RV_WarpDrive.description>Dobra o espaço em volta do casco e leva a nave inteira para outra estrela. Precisa de energia para carregar e saltar.</RV_WarpDrive.description>
+
+  <RV_FissionReactor.label>reator de fissão</RV_FissionReactor.label>
+  <RV_FissionReactor.description>Um reator selado e compacto que alimenta a nave por décadas sem reabastecer.</RV_FissionReactor.description>
+
+  <RV_BatteryBank.label>banco de baterias</RV_BatteryBank.label>
+  <RV_BatteryBank.description>Um conjunto de baterias seladas que mantém a nave funcionando por um tempo se os reatores pararem.</RV_BatteryBank.description>
+
+  <RV_WarpTank.label>tanque de dobra</RV_WarpTank.label>
+  <RV_WarpTank.description>Um tanque pressurizado que resfria o motor de dobra.</RV_WarpTank.description>
+
+  <RV_ClimateUnit.label>unidade climática</RV_ClimateUnit.label>
+  <RV_ClimateUnit.description>Aquece ou resfria a sala em que está até chegar à temperatura escolhida.</RV_ClimateUnit.description>
+
+  <RV_FusionThruster.label>propulsor principal</RV_FusionThruster.label>
+  <RV_FusionThruster.description>Um dos motores principais da popa.</RV_FusionThruster.description>
+
+  <RV_IonThruster.label>propulsor iônico</RV_IonThruster.label>
+  <RV_IonThruster.description>Um propulsor pequeno que gira e estabiliza a nave.</RV_IonThruster.description>
+
+  <RV_ShuttleTakeoff.label>lançadeira decolando</RV_ShuttleTakeoff.label>
+</LanguageData>

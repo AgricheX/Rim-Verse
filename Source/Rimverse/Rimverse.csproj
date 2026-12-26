@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Rimverse</AssemblyName>
+    <RootNamespace>Rimverse</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>true</EnableDefaultCompileItems>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>../../1.7/Assemblies/</OutputPath>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <Version>0.1.0</Version>
+    <GameLibs Condition="'$(GameLibs)' == ''">../../Libs/Game</GameLibs>
+    <ModLibs Condition="'$(ModLibs)' == ''">../../Libs/Mods</ModLibs>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameLibs)/*.dll" Private="false" />
+    <Reference Include="$(ModLibs)/*.dll" Private="false" />
+  </ItemGroup>
+</Project>

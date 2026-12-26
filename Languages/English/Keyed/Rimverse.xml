@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Rimverse_FrameworkMissing>Rimverse can't talk to the installed version of Interstellar Framework. Missing: {0}</Rimverse_FrameworkMissing>
+  <Rimverse_NoShipMap>The ship has no map.</Rimverse_NoShipMap>
+  <Rimverse_NoBridge>The ship has no command bridge.</Rimverse_NoBridge>
+  <Rimverse_NoPoweredDrive>The warp drive has no power.</Rimverse_NoPoweredDrive>
+  <Rimverse_NobodyAboard>There is no colonist aboard.</Rimverse_NobodyAboard>
+  <Rimverse_ShuttleInFlight>A shuttle is still in flight.</Rimverse_ShuttleInFlight>
+  <Rimverse_AlreadyTravelling>The ship is already travelling.</Rimverse_AlreadyTravelling>
+  <Rimverse_AlreadyThere>The ship is already in that system.</Rimverse_AlreadyThere>
+  <Rimverse_ChargingStarted>Warp drive charging for {0}. Jump in {1}.</Rimverse_ChargingStarted>
+  <Rimverse_JumpDelayed>The jump is on hold: {0}</Rimverse_JumpDelayed>
+  <Rimverse_VoidLabel>the interstellar void</Rimverse_VoidLabel>
+  <Rimverse_JumpFailedLabel>Jump failed</Rimverse_JumpFailedLabel>
+  <Rimverse_JumpFailedText>The ship could not reach {0} and stayed where it was.\n\nReason: {1}</Rimverse_JumpFailedText>
+  <Rimverse_VoidEnteredLabel>In the void</Rimverse_VoidEnteredLabel>
+  <Rimverse_VoidEnteredText>The ship left the stars behind and is crossing the void to {0}. Arrival in {1}.</Rimverse_VoidEnteredText>
+  <Rimverse_ArrivedLabel>Arrived: {0}</Rimverse_ArrivedLabel>
+  <Rimverse_ArrivedText>The ship came out of the jump and is now in orbit of {0}.</Rimverse_ArrivedText>
+  <Rimverse_StatusCharging>Charging the jump to {0}: {1} left</Rimverse_StatusCharging>
+  <Rimverse_StatusVoid>Crossing the void to {0}: {1} left</Rimverse_StatusVoid>
+  <Rimverse_StatusOrbit>In orbit of {0}</Rimverse_StatusOrbit>
+  <Rimverse_CommandNavigation>Navigation</Rimverse_CommandNavigation>
+  <Rimverse_CommandNavigationDesc>Open the navigation panel and choose where the ship goes.</Rimverse_CommandNavigationDesc>
+  <Rimverse_CommandCancelJump>Cancel jump</Rimverse_CommandCancelJump>
+  <Rimverse_CommandCancelJumpDesc>Stop charging the warp drive.</Rimverse_CommandCancelJumpDesc>
+  <Rimverse_NoWorld>There is no world loaded.</Rimverse_NoWorld>
+  <Rimverse_Jumping>Jumping between stars</Rimverse_Jumping>
+  <Rimverse_NoOrbit>{0} has no free orbit for the ship.</Rimverse_NoOrbit>
+  <Rimverse_ShuttleWaiting>{0} found no place to land and is circling. It will try again every hour.</Rimverse_ShuttleWaiting>
+  <Rimverse_ShuttleArriving>{0} is landing at {1}.</Rimverse_ShuttleArriving>
+  <Rimverse_ShuttleEnRoute>Heading to {0}. Arrives in {1}.</Rimverse_ShuttleEnRoute>
+  <Rimverse_CommandFly>Fly</Rimverse_CommandFly>
+  <Rimverse_CommandFlyDesc>Choose where the shuttle goes. Each flight uses {0} chemfuel and takes one hour.</Rimverse_CommandFlyDesc>
+  <Rimverse_NotEnoughFuel>Needs {0} chemfuel.</Rimverse_NotEnoughFuel>
+  <Rimverse_NoFlightInVoid>There is nowhere to fly to in the void.</Rimverse_NoFlightInVoid>
+  <Rimverse_FlyTo>{0}</Rimverse_FlyTo>
+  <Rimverse_FlyToNewPlace>Land somewhere new on the planet below</Rimverse_FlyToNewPlace>
+  <Rimverse_FlyToChosenPlace>Choose the place on the world map</Rimverse_FlyToChosenPlace>
+  <Rimverse_NoLandingPlace>No good landing place was found.</Rimverse_NoLandingPlace>
+  <Rimverse_CannotLandThere>The shuttle can't land there.</Rimverse_CannotLandThere>
+  <Rimverse_CannotTakeOff>The shuttle can't take off right now.</Rimverse_CannotTakeOff>
+  <Rimverse_ShipName>Pioneer</Rimverse_ShipName>
+  <Rimverse_NeedColonyMap>Open the map of your colony on the planet first.</Rimverse_NeedColonyMap>
+  <Rimverse_ShipReady>The ship is in orbit above the colony.</Rimverse_ShipReady>
+  <Rimverse_SelectColonists>Select the colonists that will board first.</Rimverse_SelectColonists>
+  <Rimverse_SystemRefused>The system could not be created: {0}</Rimverse_SystemRefused>
+  <Rimverse_NeedMap>Open a map first.</Rimverse_NeedMap>
+  <Rimverse_NoSpaceForVehicle>There is no free open space for the vehicle here.</Rimverse_NoSpaceForVehicle>
+  <Rimverse_TestsTitle>Rimverse: stage 0 tests</Rimverse_TestsTitle>
+  <Rimverse_CreateShipInfo>There is no ship yet. This puts a ready ship in orbit above the colony you are looking at.</Rimverse_CreateShipInfo>
+  <Rimverse_CreateShip>Create the test ship</Rimverse_CreateShip>
+  <Rimverse_LookAtShip>Go to the ship</Rimverse_LookAtShip>
+  <Rimverse_BoardSelected>Send selected colonists aboard</Rimverse_BoardSelected>
+  <Rimverse_HeaderSeed>New system from a seed</Rimverse_HeaderSeed>
+  <Rimverse_SeedLabel>Seed </Rimverse_SeedLabel>
+  <Rimverse_RandomSeed>Random seed</Rimverse_RandomSeed>
+  <Rimverse_SeedInvalid>Type a whole number, zero or higher.</Rimverse_SeedInvalid>
+  <Rimverse_WarpToSeed>Warp to this system</Rimverse_WarpToSeed>
+  <Rimverse_VoidToSeed>Travel there through the void ({0} days)</Rimverse_VoidToSeed>
+  <Rimverse_FreezeProblem>The last system left behind did not freeze: {0}</Rimverse_FreezeProblem>
+  <Rimverse_HeaderKnown>Known places</Rimverse_HeaderKnown>
+  <Rimverse_KnownHere>{0}: the ship is here</Rimverse_KnownHere>
+  <Rimverse_StateFrozen>frozen</Rimverse_StateFrozen>
+  <Rimverse_StateActive>not frozen</Rimverse_StateActive>
+  <Rimverse_ReturnHome>Return home: {0} ({1})</Rimverse_ReturnHome>
+  <Rimverse_ReturnTo>Warp to {0} ({1})</Rimverse_ReturnTo>
+  <Rimverse_HeaderVehicles>Vehicles on the current map</Rimverse_HeaderVehicles>
+  <Rimverse_SpawnRover>Create a fuelled rover</Rimverse_SpawnRover>
+  <Rimverse_SpawnShuttle>Create a fuelled shuttle</Rimverse_SpawnShuttle>
+  <Rimverse_SystemSummary>{0}: class {1} star, {2} K, {3} planets</Rimverse_SystemSummary>
+  <Rimverse_WorldLine>{0}: {1}, {2} AU</Rimverse_WorldLine>
+  <Rimverse_WorldLanding>(arrival)</Rimverse_WorldLanding>
+  <Rimverse_WorldRocky>rocky</Rimverse_WorldRocky>
+  <Rimverse_WorldIcy>icy</Rimverse_WorldIcy>
+  <Rimverse_WorldLava>molten</Rimverse_WorldLava>
+  <Rimverse_WorldGasGiant>gas giant</Rimverse_WorldGasGiant>
+  <Rimverse_WorldIceGiant>ice giant</Rimverse_WorldIceGiant>
+</LanguageData>

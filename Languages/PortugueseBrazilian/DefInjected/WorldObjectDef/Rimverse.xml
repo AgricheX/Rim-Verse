@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RV_ShipInOrbit.label>nave</RV_ShipInOrbit.label>
+  <RV_ShipInOrbit.description>A sua nave, mantendo a órbita.</RV_ShipInOrbit.description>
+
+  <RV_LandingSite.label>local de pouso</RV_LandingSite.label>
+  <RV_LandingSite.description>Um lugar onde uma das suas lançadeiras desceu.</RV_LandingSite.description>
+
+  <RV_ShuttleFlight.label>lançadeira em voo</RV_ShuttleFlight.label>
+  <RV_ShuttleFlight.description>Uma das suas lançadeiras, voando entre o solo e a órbita.</RV_ShuttleFlight.description>
+</LanguageData>

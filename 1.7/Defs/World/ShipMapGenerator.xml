@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <GenStepDef>
+    <defName>RV_BuildShip</defName>
+    <order>300</order>
+    <genStep Class="Rimverse.GenStep_ShipPlan">
+      <plan>RV_Pioneer</plan>
+    </genStep>
+  </GenStepDef>
+
+  <MapGeneratorDef ParentName="SpaceMapGenerator">
+    <defName>RV_ShipMap</defName>
+    <label>ship</label>
+    <genSteps>
+      <li>RV_BuildShip</li>
+    </genSteps>
+  </MapGeneratorDef>
+</Defs>

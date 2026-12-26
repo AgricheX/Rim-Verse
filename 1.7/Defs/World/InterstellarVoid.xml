@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <InterstellarFramework.SystemView.SystemDef>
+    <defName>RV_InterstellarVoid</defName>
+    <label>interstellar void</label>
+    <description>The dark between the stars. Nothing here but a dying ember and a lone frozen rock.</description>
+    <targetIsfVersion>1</targetIsfVersion>
+    <defaultName>Interstellar void</defaultName>
+    <seedSalt>rimversevoid</seedSalt>
+    <rootMass>0.08</rootMass>
+    <startsOn>RV_VoidRock</startsOn>
+    <notADestination>true</notADestination>
+  </InterstellarFramework.SystemView.SystemDef>
+
+  <InterstellarFramework.SystemView.StarDef>
+    <defName>RV_VoidEmber</defName>
+    <label>distant ember</label>
+    <description>A star so small and faint that it barely shows against the dark.</description>
+    <system>RV_InterstellarVoid</system>
+    <fixedAt>(0, 0)</fixedAt>
+    <spectralType>M</spectralType>
+    <solarRadii>0.1</solarRadii>
+    <temperatureK>2500</temperatureK>
+    <luminosity>0.00035</luminosity>
+    <mass>0.08</mass>
+    <color>(0.6, 0.25, 0.15)</color>
+  </InterstellarFramework.SystemView.StarDef>
+
+  <InterstellarFramework.Planets.PlanetDef>
+    <defName>RV_VoidRock</defName>
+    <label>rogue rock</label>
+    <description>A frozen rock drifting far from any sun.</description>
+    <system>RV_InterstellarVoid</system>
+    <parent>RV_VoidEmber</parent>
+    <targetIsfVersion>1</targetIsfVersion>
+    <startsAt>Detected</startsAt>
+    <order>1</order>
+    <distanceAu>40</distanceAu>
+    <config>
+      <composition>ISF_Icy</composition>
+      <radius>0.3</radius>
+      <atmosphere>0</atmosphere>
+      <axialTiltDegrees>0</axialTiltDegrees>
+      <dayLengthHours>60</dayLengthHours>
+      <planetCoverage>0.05</planetCoverage>
+    </config>
+    <layers>
+      <li>
+        <layerDef>ISF_PlanetSurface</layerDef>
+        <subdivisions>10</subdivisions>
+      </li>
+      <li>
+        <layerDef>ISF_PlanetOrbit</layerDef>
+      </li>
+    </layers>
+  </InterstellarFramework.Planets.PlanetDef>
+</Defs>

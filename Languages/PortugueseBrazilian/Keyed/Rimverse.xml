@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Rimverse_FrameworkMissing>O Rimverse não consegue conversar com a versão instalada do Interstellar Framework. Faltando: {0}</Rimverse_FrameworkMissing>
+  <Rimverse_NoShipMap>A nave não tem mapa.</Rimverse_NoShipMap>
+  <Rimverse_NoBridge>A nave não tem ponte de comando.</Rimverse_NoBridge>
+  <Rimverse_NoPoweredDrive>O motor de dobra está sem energia.</Rimverse_NoPoweredDrive>
+  <Rimverse_NobodyAboard>Não há nenhum colono a bordo.</Rimverse_NobodyAboard>
+  <Rimverse_ShuttleInFlight>Ainda há uma lançadeira em voo.</Rimverse_ShuttleInFlight>
+  <Rimverse_AlreadyTravelling>A nave já está viajando.</Rimverse_AlreadyTravelling>
+  <Rimverse_AlreadyThere>A nave já está nesse sistema.</Rimverse_AlreadyThere>
+  <Rimverse_ChargingStarted>Motor de dobra carregando para {0}. Salto em {1}.</Rimverse_ChargingStarted>
+  <Rimverse_JumpDelayed>O salto está em espera: {0}</Rimverse_JumpDelayed>
+  <Rimverse_VoidLabel>o vazio interestelar</Rimverse_VoidLabel>
+  <Rimverse_JumpFailedLabel>Salto falhou</Rimverse_JumpFailedLabel>
+  <Rimverse_JumpFailedText>A nave não conseguiu chegar em {0} e ficou onde estava.\n\nMotivo: {1}</Rimverse_JumpFailedText>
+  <Rimverse_VoidEnteredLabel>No vazio</Rimverse_VoidEnteredLabel>
+  <Rimverse_VoidEnteredText>A nave deixou as estrelas para trás e cruza o vazio até {0}. Chegada em {1}.</Rimverse_VoidEnteredText>
+  <Rimverse_ArrivedLabel>Chegada: {0}</Rimverse_ArrivedLabel>
+  <Rimverse_ArrivedText>A nave saiu do salto e agora está na órbita de {0}.</Rimverse_ArrivedText>
+  <Rimverse_StatusCharging>Carregando o salto para {0}: faltam {1}</Rimverse_StatusCharging>
+  <Rimverse_StatusVoid>Cruzando o vazio até {0}: faltam {1}</Rimverse_StatusVoid>
+  <Rimverse_StatusOrbit>Na órbita de {0}</Rimverse_StatusOrbit>
+  <Rimverse_CommandNavigation>Navegação</Rimverse_CommandNavigation>
+  <Rimverse_CommandNavigationDesc>Abre o painel de navegação para escolher o destino da nave.</Rimverse_CommandNavigationDesc>
+  <Rimverse_CommandCancelJump>Cancelar salto</Rimverse_CommandCancelJump>
+  <Rimverse_CommandCancelJumpDesc>Para de carregar o motor de dobra.</Rimverse_CommandCancelJumpDesc>
+  <Rimverse_NoWorld>Não há nenhum mundo carregado.</Rimverse_NoWorld>
+  <Rimverse_Jumping>Saltando entre as estrelas</Rimverse_Jumping>
+  <Rimverse_NoOrbit>{0} não tem órbita livre para a nave.</Rimverse_NoOrbit>
+  <Rimverse_ShuttleWaiting>{0} não achou lugar para pousar e está circulando. Vai tentar de novo a cada hora.</Rimverse_ShuttleWaiting>
+  <Rimverse_ShuttleArriving>{0} está pousando em {1}.</Rimverse_ShuttleArriving>
+  <Rimverse_ShuttleEnRoute>Indo para {0}. Chega em {1}.</Rimverse_ShuttleEnRoute>
+  <Rimverse_CommandFly>Voar</Rimverse_CommandFly>
+  <Rimverse_CommandFlyDesc>Escolha para onde a lançadeira vai. Cada voo gasta {0} de quimicombustível e leva uma hora.</Rimverse_CommandFlyDesc>
+  <Rimverse_NotEnoughFuel>Precisa de {0} de quimicombustível.</Rimverse_NotEnoughFuel>
+  <Rimverse_NoFlightInVoid>Não há para onde voar no vazio.</Rimverse_NoFlightInVoid>
+  <Rimverse_FlyTo>{0}</Rimverse_FlyTo>
+  <Rimverse_FlyToNewPlace>Pousar em um lugar novo do planeta abaixo</Rimverse_FlyToNewPlace>
+  <Rimverse_FlyToChosenPlace>Escolher o lugar no mapa do mundo</Rimverse_FlyToChosenPlace>
+  <Rimverse_NoLandingPlace>Nenhum bom lugar de pouso foi encontrado.</Rimverse_NoLandingPlace>
+  <Rimverse_CannotLandThere>A lançadeira não pode pousar ali.</Rimverse_CannotLandThere>
+  <Rimverse_CannotTakeOff>A lançadeira não pode decolar agora.</Rimverse_CannotTakeOff>
+  <Rimverse_ShipName>Pioneira</Rimverse_ShipName>
+  <Rimverse_NeedColonyMap>Abra primeiro o mapa da sua colônia no planeta.</Rimverse_NeedColonyMap>
+  <Rimverse_ShipReady>A nave está na órbita acima da colônia.</Rimverse_ShipReady>
+  <Rimverse_SelectColonists>Selecione primeiro os colonos que vão embarcar.</Rimverse_SelectColonists>
+  <Rimverse_SystemRefused>O sistema não pôde ser criado: {0}</Rimverse_SystemRefused>
+  <Rimverse_NeedMap>Abra um mapa primeiro.</Rimverse_NeedMap>
+  <Rimverse_NoSpaceForVehicle>Não há espaço livre e aberto para o veículo aqui.</Rimverse_NoSpaceForVehicle>
+  <Rimverse_TestsTitle>Rimverse: testes da etapa 0</Rimverse_TestsTitle>
+  <Rimverse_CreateShipInfo>Ainda não há nave. Isto coloca uma nave pronta na órbita acima da colônia que você está olhando.</Rimverse_CreateShipInfo>
+  <Rimverse_CreateShip>Criar a nave de teste</Rimverse_CreateShip>
+  <Rimverse_LookAtShip>Ir para a nave</Rimverse_LookAtShip>
+  <Rimverse_BoardSelected>Levar os colonos selecionados para a nave</Rimverse_BoardSelected>
+  <Rimverse_HeaderSeed>Sistema novo por seed</Rimverse_HeaderSeed>
+  <Rimverse_SeedLabel>Seed </Rimverse_SeedLabel>
+  <Rimverse_RandomSeed>Sortear seed</Rimverse_RandomSeed>
+  <Rimverse_SeedInvalid>Digite um número inteiro, de zero para cima.</Rimverse_SeedInvalid>
+  <Rimverse_WarpToSeed>Dobrar até este sistema</Rimverse_WarpToSeed>
+  <Rimverse_VoidToSeed>Viajar até lá pelo vazio ({0} dias)</Rimverse_VoidToSeed>
+  <Rimverse_FreezeProblem>O último sistema deixado para trás não congelou: {0}</Rimverse_FreezeProblem>
+  <Rimverse_HeaderKnown>Lugares conhecidos</Rimverse_HeaderKnown>
+  <Rimverse_KnownHere>{0}: a nave está aqui</Rimverse_KnownHere>
+  <Rimverse_StateFrozen>congelado</Rimverse_StateFrozen>
+  <Rimverse_StateActive>não congelado</Rimverse_StateActive>
+  <Rimverse_ReturnHome>Voltar para casa: {0} ({1})</Rimverse_ReturnHome>
+  <Rimverse_ReturnTo>Dobrar até {0} ({1})</Rimverse_ReturnTo>
+  <Rimverse_HeaderVehicles>Veículos no mapa atual</Rimverse_HeaderVehicles>
+  <Rimverse_SpawnRover>Criar um rover abastecido</Rimverse_SpawnRover>
+  <Rimverse_SpawnShuttle>Criar uma lançadeira abastecida</Rimverse_SpawnShuttle>
+  <Rimverse_SystemSummary>{0}: estrela classe {1}, {2} K, {3} planetas</Rimverse_SystemSummary>
+  <Rimverse_WorldLine>{0}: {1}, {2} UA</Rimverse_WorldLine>
+  <Rimverse_WorldLanding>(chegada)</Rimverse_WorldLanding>
+  <Rimverse_WorldRocky>rochoso</Rimverse_WorldRocky>
+  <Rimverse_WorldIcy>gelado</Rimverse_WorldIcy>
+  <Rimverse_WorldLava>derretido</Rimverse_WorldLava>
+  <Rimverse_WorldGasGiant>gigante gasoso</Rimverse_WorldGasGiant>
+  <Rimverse_WorldIceGiant>gigante de gelo</Rimverse_WorldIceGiant>
+</LanguageData>

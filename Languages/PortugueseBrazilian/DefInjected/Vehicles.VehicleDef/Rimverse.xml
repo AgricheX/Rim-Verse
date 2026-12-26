@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RV_ExplorerRover.label>rover de exploração</RV_ExplorerRover.label>
+  <RV_ExplorerRover.description>Um rover selado de seis rodas. Leva quatro pessoas e os suprimentos delas pelo planeta.</RV_ExplorerRover.description>
+  <RV_ExplorerRover.properties.roles.0.label>motorista</RV_ExplorerRover.properties.roles.0.label>
+  <RV_ExplorerRover.properties.roles.1.label>passageiro</RV_ExplorerRover.properties.roles.1.label>
+  <RV_ExplorerRover.components.0.label>casco</RV_ExplorerRover.components.0.label>
+  <RV_ExplorerRover.components.1.label>motor</RV_ExplorerRover.components.1.label>
+  <RV_ExplorerRover.components.2.label>rodas dianteiras</RV_ExplorerRover.components.2.label>
+  <RV_ExplorerRover.components.3.label>rodas traseiras</RV_ExplorerRover.components.3.label>
+  <RV_ExplorerRover.components.4.label>compartimento de carga</RV_ExplorerRover.components.4.label>
+
+  <RV_LandingShuttle.label>lançadeira de pouso</RV_LandingShuttle.label>
+  <RV_LandingShuttle.description>Leva um piloto, seis passageiros e carga entre a superfície e a órbita.</RV_LandingShuttle.description>
+  <RV_LandingShuttle.properties.roles.0.label>piloto</RV_LandingShuttle.properties.roles.0.label>
+  <RV_LandingShuttle.properties.roles.1.label>passageiro</RV_LandingShuttle.properties.roles.1.label>
+  <RV_LandingShuttle.components.0.label>casco</RV_LandingShuttle.components.0.label>
+  <RV_LandingShuttle.components.1.label>motor</RV_LandingShuttle.components.1.label>
+  <RV_LandingShuttle.components.2.label>propulsores</RV_LandingShuttle.components.2.label>
+  <RV_LandingShuttle.components.3.label>compartimento de carga</RV_LandingShuttle.components.3.label>
+</LanguageData>

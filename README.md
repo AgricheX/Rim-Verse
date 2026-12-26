@@ -2,7 +2,7 @@
 
 ![Rimverse](About/Preview.png)
 
-> **Status:** Rimverse is being rebuilt from scratch for RimWorld 1.7. There is no playable version of the new Rimverse yet.
+> **Status:** Rimverse is being rebuilt from scratch for RimWorld 1.7. The code here is stage 0, a technical test build: a ready ship, star systems made from a seed, warp, slow travel through the void and a shuttle. It is not a playable release yet.
 
 The new Rimverse turns RimWorld into a whole living universe: your own ships, star systems, galaxies, civilizations with real fleets, and a crew that can live its entire life in space.
 
@@ -20,6 +20,10 @@ Royalty, Ideology, Biotech and Anomaly are optional.
 ## The previous version
 
 The old Rimverse (0.0.1) is kept in the [`arquivo/rimverse-antigo`](https://github.com/AgricheX/Rim-Verse/tree/arquivo/rimverse-antigo) branch, and its last published build is still on the [releases page](https://github.com/AgricheX/Rim-Verse/releases). Saves from it will not open in the new version.
+
+## Building
+
+The project targets .NET 10. Put the RimWorld 1.7 assemblies in `Libs/Game` and the assemblies of Harmony, Interstellar Framework and Vehicle Framework in `Libs/Mods` (neither folder is part of the repository), then run `dotnet build -c Release` in `Source/Rimverse`.
 
 ## Author
 
