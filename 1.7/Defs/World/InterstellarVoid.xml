@@ -1,9 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+  <PlanetLayerDef ParentName="ISF_SurfaceBase">
+    <defName>RV_VoidSurface</defName>
+    <label>deep space</label>
+    <canFormCaravans>false</canFormCaravans>
+    <onlyAllowWhitelistedBiomes>true</onlyAllowWhitelistedBiomes>
+    <defaultBiome>ISF_Regolith</defaultBiome>
+    <backgroundBiome>ISF_Regolith</backgroundBiome>
+    <worldGenSteps Inherit="False">
+      <li>Terrain</li>
+    </worldGenSteps>
+    <worldDrawLayers Inherit="False" />
+  </PlanetLayerDef>
+
+  <PlanetLayerDef ParentName="ISF_OrbitBase">
+    <defName>RV_VoidOrbit</defName>
+    <label>deep space</label>
+    <elevationString>deep space</elevationString>
+    <worldDrawLayers Inherit="False">
+      <li>WorldDrawLayer_ClosestTile</li>
+    </worldDrawLayers>
+  </PlanetLayerDef>
+
   <InterstellarFramework.SystemView.SystemDef>
     <defName>RV_InterstellarVoid</defName>
     <label>interstellar void</label>
-    <description>The dark between the stars. Nothing here but a dying ember and a lone frozen rock.</description>
+    <description>The dark between the stars. Nothing here but the faint light of a distant ember.</description>
     <targetIsfVersion>1</targetIsfVersion>
     <defaultName>Interstellar void</defaultName>
     <seedSalt>rimversevoid</seedSalt>
@@ -28,14 +50,15 @@
 
   <InterstellarFramework.Planets.PlanetDef>
     <defName>RV_VoidRock</defName>
-    <label>rogue rock</label>
-    <description>A frozen rock drifting far from any sun.</description>
+    <label>deep space</label>
+    <description>Empty space, far from any world.</description>
     <system>RV_InterstellarVoid</system>
     <parent>RV_VoidEmber</parent>
     <targetIsfVersion>1</targetIsfVersion>
     <startsAt>Detected</startsAt>
     <order>1</order>
     <distanceAu>40</distanceAu>
+    <drawRing>false</drawRing>
     <config>
       <composition>ISF_Icy</composition>
       <radius>0.3</radius>
@@ -46,11 +69,11 @@
     </config>
     <layers>
       <li>
-        <layerDef>ISF_PlanetSurface</layerDef>
+        <layerDef>RV_VoidSurface</layerDef>
         <subdivisions>10</subdivisions>
       </li>
       <li>
-        <layerDef>ISF_PlanetOrbit</layerDef>
+        <layerDef>RV_VoidOrbit</layerDef>
       </li>
     </layers>
   </InterstellarFramework.Planets.PlanetDef>
