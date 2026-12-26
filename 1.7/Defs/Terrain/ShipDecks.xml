@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TerrainDef ParentName="PlatformBase">
+    <defName>RV_OuterDeck</defName>
+    <label>outer deck</label>
+    <description>Armoured plating on the outside of the hull. Shuttles land here.</description>
+    <texturePath>Rimverse/Terrain/DeckPlating</texturePath>
+    <edgeType>Hard</edgeType>
+    <color>(120, 128, 140)</color>
+    <spaceEdgeGraphicData Inherit="False">
+      <OShapeTexPath>Terrain/Surfaces/OrbitalPlatform/BorderInside/OrbitalPlatformBorderInside_OShape</OShapeTexPath>
+      <UShapeTexPath>Terrain/Surfaces/OrbitalPlatform/BorderInside/OrbitalPlatformBorderInside_UShape</UShapeTexPath>
+      <CornerInnerTexPath>Terrain/Surfaces/OrbitalPlatform/BorderInside/OrbitalPlatformBorderInside_CornerInner</CornerInnerTexPath>
+      <CornerOuterTexPath>Terrain/Surfaces/OrbitalPlatform/BorderInside/OrbitalPlatformBorderInside_CornerOuter</CornerOuterTexPath>
+      <FlatTexPath>Terrain/Surfaces/OrbitalPlatform/BorderInside/OrbitalPlatformBorderInside_Flat</FlatTexPath>
+      <LoopLeftTexPath>Terrain/Surfaces/OrbitalPlatform/OrbitalPlatformEdge_Left</LoopLeftTexPath>
+      <LoopRightTexPath>Terrain/Surfaces/OrbitalPlatform/OrbitalPlatformEdge_Right</LoopRightTexPath>
+      <LoopSingleTexPath>Terrain/Surfaces/OrbitalPlatform/OrbitalPlatformEdge_Single</LoopSingleTexPath>
+      <LoopTexPaths>
+        <li>Terrain/Surfaces/OrbitalPlatform/Loop/OrbitalPlatformEdge_Loop1</li>
+        <li>Terrain/Surfaces/OrbitalPlatform/Loop/OrbitalPlatformEdge_Loop2</li>
+        <li>Terrain/Surfaces/OrbitalPlatform/Loop/OrbitalPlatformEdge_Loop3</li>
+        <li>Terrain/Surfaces/OrbitalPlatform/Loop/OrbitalPlatformEdge_Loop4</li>
+        <li>Terrain/Surfaces/OrbitalPlatform/Loop/OrbitalPlatformEdge_Loop5</li>
+      </LoopTexPaths>
+    </spaceEdgeGraphicData>
+  </TerrainDef>
+
+  <TerrainDef ParentName="PlatformBase">
+    <defName>RV_DeckPlating</defName>
+    <label>deck plating</label>
+    <description>Plain metal deck used through most of the ship.</description>
+    <texturePath>Rimverse/Terrain/DeckPlating</texturePath>
+    <edgeType>Hard</edgeType>
+    <statBases>
+      <Beauty>0</Beauty>
+      <Cleanliness>0</Cleanliness>
+    </statBases>
+  </TerrainDef>
+
+  <TerrainDef ParentName="PlatformBase">
+    <defName>RV_DeckGrating</defName>
+    <label>deck grating</label>
+    <description>Open metal grating over the machinery of the engineering deck.</description>
+    <texturePath>Rimverse/Terrain/DeckGrating</texturePath>
+    <edgeType>Hard</edgeType>
+    <statBases>
+      <Beauty>-1</Beauty>
+      <Cleanliness>0</Cleanliness>
+    </statBases>
+  </TerrainDef>
+
+  <TerrainDef ParentName="PlatformBase">
+    <defName>RV_DeckSterile</defName>
+    <label>sterile deck</label>
+    <description>Sealed white tiles for the medical bay.</description>
+    <texturePath>Rimverse/Terrain/DeckSterileTile</texturePath>
+    <edgeType>Hard</edgeType>
+    <statBases>
+      <Beauty>0</Beauty>
+      <Cleanliness>0.6</Cleanliness>
+    </statBases>
+  </TerrainDef>
+
+  <TerrainDef ParentName="PlatformBase">
+    <defName>RV_DeckCarpet</defName>
+    <label>deck carpet</label>
+    <description>Fire-resistant carpet for the bridge and the crew quarters.</description>
+    <texturePath>Rimverse/Terrain/DeckCarpet</texturePath>
+    <edgeType>Hard</edgeType>
+    <statBases>
+      <Beauty>2</Beauty>
+      <Cleanliness>0</Cleanliness>
+    </statBases>
+  </TerrainDef>
+</Defs>

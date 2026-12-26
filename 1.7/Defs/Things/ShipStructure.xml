@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="Wall">
+    <defName>RV_HullWall</defName>
+    <label>ship hull</label>
+    <description>A thick airtight wall that carries power through its core.</description>
+    <designationCategory IsNull="True" />
+    <uiIconPath>Things/Building/Linked/GravshipHull/GravshipHull_MenuIcon</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/Linked/GravshipHull/GravshipHull_Atlas</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>600</MaxHitPoints>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costStuffCount>8</costStuffCount>
+    <building>
+      <isAirtight>true</isAirtight>
+    </building>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+
+  <ThingDef ParentName="DoorBase">
+    <defName>RV_BulkheadDoor</defName>
+    <label>bulkhead door</label>
+    <description>A powered airtight door between two compartments.</description>
+    <designationCategory IsNull="True" />
+    <uiIconPath>Rimverse/Things/Building/Door/BulkheadDoor_Icon</uiIconPath>
+    <graphicData>
+      <texPath>Rimverse/Things/Building/Door/BulkheadDoor_Mover</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>320</MaxHitPoints>
+      <WorkToBuild>1200</WorkToBuild>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costStuffCount>30</costStuffCount>
+    <costList>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <building>
+      <isAirtight>true</isAirtight>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>25</basePowerConsumption>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DoorBase">
+    <defName>RV_AirlockDoor</defName>
+    <label>airlock door</label>
+    <description>A reinforced airtight door that leads to the outer deck.</description>
+    <designationCategory IsNull="True" />
+    <uiIconPath>Rimverse/Things/Building/Door/Airlock_Icon</uiIconPath>
+    <graphicData>
+      <texPath>Rimverse/Things/Building/Door/Airlock_Mover</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>450</MaxHitPoints>
+      <WorkToBuild>1200</WorkToBuild>
+      <Flammability>0</Flammability>
+    </statBases>
+    <costStuffCount>30</costStuffCount>
+    <costList>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <building>
+      <isAirtight>true</isAirtight>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>25</basePowerConsumption>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

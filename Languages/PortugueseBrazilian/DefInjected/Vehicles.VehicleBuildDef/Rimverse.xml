@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RV_ExplorerRover_Blueprint.label>rover de exploração</RV_ExplorerRover_Blueprint.label>
+  <RV_ExplorerRover_Blueprint.description>Um rover selado de seis rodas. Leva quatro pessoas e os suprimentos delas pelo planeta.</RV_ExplorerRover_Blueprint.description>
+
+  <RV_LandingShuttle_Blueprint.label>lançadeira de pouso</RV_LandingShuttle_Blueprint.label>
+  <RV_LandingShuttle_Blueprint.description>Leva um piloto, seis passageiros e carga entre a superfície e a órbita.</RV_LandingShuttle_Blueprint.description>
+</LanguageData>

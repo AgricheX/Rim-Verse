@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef>
+    <defName>RV_StageTests</defName>
+    <label>rimverse</label>
+    <description>Navigation and test tools of this Rimverse build.</description>
+    <tabWindowClass>Rimverse.Testing.MainTabWindow_StageTests</tabWindowClass>
+    <order>95</order>
+    <validWithoutMap>true</validWithoutMap>
+  </MainButtonDef>
+</Defs>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RV_OuterDeck.label>convés externo</RV_OuterDeck.label>
+  <RV_OuterDeck.description>Blindagem do lado de fora do casco. As lançadeiras pousam aqui.</RV_OuterDeck.description>
+
+  <RV_DeckPlating.label>piso de convés</RV_DeckPlating.label>
+  <RV_DeckPlating.description>Piso de metal simples usado em quase toda a nave.</RV_DeckPlating.description>
+
+  <RV_DeckGrating.label>grade de convés</RV_DeckGrating.label>
+  <RV_DeckGrating.description>Grade de metal aberta sobre as máquinas da engenharia.</RV_DeckGrating.description>
+
+  <RV_DeckSterile.label>convés estéril</RV_DeckSterile.label>
+  <RV_DeckSterile.description>Placas brancas seladas para a enfermaria.</RV_DeckSterile.description>
+
+  <RV_DeckCarpet.label>carpete de convés</RV_DeckCarpet.label>
+  <RV_DeckCarpet.description>Carpete resistente ao fogo para a ponte e os alojamentos.</RV_DeckCarpet.description>
+</LanguageData>

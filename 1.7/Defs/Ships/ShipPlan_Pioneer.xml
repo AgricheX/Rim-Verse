@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Rimverse.ShipPlanDef>
+    <defName>RV_Pioneer</defName>
+    <label>Pioneer</label>
+    <conduitDef>HiddenConduit</conduitDef>
+    <startTemperature>21</startTemperature>
+    <boardingCell>(22, 43)</boardingCell>
+    <pads>
+      <li>(6, 12)</li>
+      <li>(38, 12)</li>
+      <li>(6, 19)</li>
+      <li>(38, 19)</li>
+    </pads>
+    <symbols>
+      <li>
+        <symbol>g</symbol>
+        <terrain>RV_DeckGrating</terrain>
+        <roofed>true</roofed>
+      </li>
+      <li>
+        <symbol>k</symbol>
+        <terrain>RV_DeckGrating</terrain>
+        <roofed>true</roofed>
+        <conduit>true</conduit>
+      </li>
+      <li>
+        <symbol>p</symbol>
+        <terrain>RV_DeckPlating</terrain>
+        <roofed>true</roofed>
+      </li>
+      <li>
+        <symbol>c</symbol>
+        <terrain>RV_DeckCarpet</terrain>
+        <roofed>true</roofed>
+      </li>
+      <li>
+        <symbol>s</symbol>
+        <terrain>RV_DeckSterile</terrain>
+        <roofed>true</roofed>
+      </li>
+      <li>
+        <symbol>o</symbol>
+        <terrain>RV_OuterDeck</terrain>
+      </li>
+      <li>
+        <symbol>W</symbol>
+        <terrain>RV_DeckPlating</terrain>
+        <building>RV_HullWall</building>
+        <stuff>Steel</stuff>
+        <roofed>true</roofed>
+        <conduit>true</conduit>
+      </li>
+      <li>
+        <symbol>D</symbol>
+        <terrain>RV_DeckPlating</terrain>
+        <building>RV_BulkheadDoor</building>
+        <stuff>Steel</stuff>
+        <roofed>true</roofed>
+        <conduit>true</conduit>
+      </li>
+      <li>
+        <symbol>A</symbol>
+        <terrain>RV_DeckPlating</terrain>
+        <building>RV_AirlockDoor</building>
+        <stuff>Steel</stuff>
+        <roofed>true</roofed>
+        <conduit>true</conduit>
+      </li>
+    </symbols>
+    <rows>
+      <li>~~~~~~~~~~~~~~~~~~ooooooooo~~~~~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~~~~~oWWWWWWWo~~~~~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~~~~ooWcccccWoo~~~~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~~~~oWWcccccWWo~~~~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~~~ooWcccccccWoo~~~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~~~oWWcccccccWWo~~~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~~~oWcccccccccWo~~~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~~ooWcccccccccWoo~~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~~oWWcccccccccWWo~~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~~oWcccccccccccWo~~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~ooWcccccccccccWoo~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~oWWcccccccccccWWo~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~oWcccccccccccccWo~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~oWcccccccccccccWo~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~oWcccccccccccccWo~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~oWcccccccccccccWo~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~oWWWWWWWDWWWWWWWo~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~oWpppppppppppppWo~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~oWpppppppppppppWo~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~ooWpppppppppppppWoo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~oWWpppppppppppppWWo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~oWpppppppppppppppWo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~oWpppppppppppppppWo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~oWpppppppppppppppWo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~oWpppppppppppppppWo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~oWWWWWWWWDWWWWWWWWo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~oWcccccWpppWcccccWo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~oWcccccWpppWcccccWo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~oWcccccWpppWcccccWo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~oWcccccWpppWcccccWo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~oWcccccDpppDcccccWo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~oWcccccWpppWcccccWo~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~ooWcccccWpppWcccccWoo~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~oooWcccccWpppWcccccWooo~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~ooooWWWWWWWWDWWWWWWWWoooo~~~~~~~~~~</li>
+      <li>~~~~~~~~~oooooWpppppWpppWsssssWooooo~~~~~~~~~</li>
+      <li>~~~~~~~~ooooooWpppppWpppWsssssWoooooo~~~~~~~~</li>
+      <li>~~~~~~~oooooooWpppppWpppWsssssWooooooo~~~~~~~</li>
+      <li>oo~~~~ooooooooWpppppWpppWsssssWoooooooo~~~~oo</li>
+      <li>oo~~~oooooooooWpppppDpppDsssssWooooooooo~~~oo</li>
+      <li>oo~~ooooooooooWpppppWpppWsssssWoooooooooo~~oo</li>
+      <li>oo~oooooooooooWpppppWpppWsssssWooooooooooo~oo</li>
+      <li>ooooooooooooooWpppppWpppWsssssWoooooooooooooo</li>
+      <li>oooooooooooooWWWWWWWWWDWWWWWWWWWooooooooooooo</li>
+      <li>oooooooooooooWppppppWpppWppppppWooooooooooooo</li>
+      <li>oooooooooooooAppppppDpppDppppppAooooooooooooo</li>
+      <li>oooooooooooooWppppppWpppWppppppWooooooooooooo</li>
+      <li>ooooooooooooWWppppppWpppWppppppWWoooooooooooo</li>
+      <li>ooooooooooooWWWWWWWWWWDWWWWWWWWWWoooooooooooo</li>
+      <li>ooooooooooooWgggggggggkgggggggggWoooooooooooo</li>
+      <li>ooooooooooooWgggggggggkgggggggggWoooooooooooo</li>
+      <li>ooooooooooooWgggggggggkgggggggggWoooooooooooo</li>
+      <li>ooooooooooooWgggggWgggkgggWgggggWoooooooooooo</li>
+      <li>ooooooooooooWgggggggggkgggggggggWoooooooooooo</li>
+      <li>ooooooooooooWgggggggggggggggggggWoooooooooooo</li>
+      <li>ooooooooooooWgggggggggggggggggggWoooooooooooo</li>
+      <li>ooooooooooooWgggggggggggggggggggWoooooooooooo</li>
+      <li>ooooooooooooWgggggggggggggggggggWoooooooooooo</li>
+      <li>ooooooooooooWgggggWgggggggWgggggWoooooooooooo</li>
+      <li>~oooooooooooWgggggggggggggggggggWooooooooooo~</li>
+      <li>ooooooooooooWgggggggggggggggggggWoooooooooooo</li>
+      <li>ooooooooooooWgggggggggggggggggggWoooooooooooo</li>
+      <li>oooo~~~~~~~oWWWWWWWWWWWWWWWWWWWWWo~~~~~~~oooo</li>
+      <li>oooo~~~~~~~ooooooooooooooooooooooo~~~~~~~oooo</li>
+      <li>~~~~~~~~~~~~~~ooooooooooooooooo~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~~ooooooooooooooo~~~~~~~~~~~~~~~</li>
+      <li>~~~~~~~~~~~~~~~ooooooooooooooo~~~~~~~~~~~~~~~</li>
+    </rows>
+    <things>
+      <li>
+        <def>RV_WarpDrive</def>
+        <at>(22, 11)</at>
+      </li>
+      <li>
+        <def>RV_FissionReactor</def>
+        <at>(14, 10)</at>
+      </li>
+      <li>
+        <def>RV_FissionReactor</def>
+        <at>(30, 10)</at>
+      </li>
+      <li>
+        <def>RV_BatteryBank</def>
+        <at>(13, 14)</at>
+      </li>
+      <li>
+        <def>RV_BatteryBank</def>
+        <at>(30, 14)</at>
+      </li>
+      <li>
+        <def>RV_WarpTank</def>
+        <at>(20, 6)</at>
+      </li>
+      <li>
+        <def>RV_WarpTank</def>
+        <at>(23, 6)</at>
+      </li>
+      <li>
+        <def>RV_ClimateUnit</def>
+        <at>(13, 6)</at>
+      </li>
+      <li>
+        <def>RV_ClimateUnit</def>
+        <at>(30, 6)</at>
+      </li>
+      <li>
+        <def>RV_IonThruster</def>
+        <at>(1, 4)</at>
+      </li>
+      <li>
+        <def>RV_IonThruster</def>
+        <at>(42, 4)</at>
+      </li>
+      <li>
+        <def>RV_FusionThruster</def>
+        <at>(17, 1)</at>
+      </li>
+      <li>
+        <def>RV_FusionThruster</def>
+        <at>(22, 1)</at>
+      </li>
+      <li>
+        <def>RV_FusionThruster</def>
+        <at>(27, 1)</at>
+      </li>
+      <li>
+        <def>Shelf</def>
+        <stuff>Steel</stuff>
+        <at>(16, 19)</at>
+      </li>
+      <li>
+        <def>Shelf</def>
+        <stuff>Steel</stuff>
+        <at>(27, 19)</at>
+      </li>
+      <li>
+        <def>Apparel_Vacsuit</def>
+        <at>(16, 19)</at>
+      </li>
+      <li>
+        <def>Apparel_VacsuitHelmet</def>
+        <at>(16, 19)</at>
+      </li>
+      <li>
+        <def>Apparel_Vacsuit</def>
+        <at>(17, 19)</at>
+      </li>
+      <li>
+        <def>Apparel_VacsuitHelmet</def>
+        <at>(17, 19)</at>
+      </li>
+      <li>
+        <def>Apparel_Vacsuit</def>
+        <at>(27, 19)</at>
+      </li>
+      <li>
+        <def>Apparel_VacsuitHelmet</def>
+        <at>(27, 19)</at>
+      </li>
+      <li>
+        <def>Apparel_Vacsuit</def>
+        <at>(28, 19)</at>
+      </li>
+      <li>
+        <def>Apparel_VacsuitHelmet</def>
+        <at>(28, 19)</at>
+      </li>
+      <li>
+        <def>Shelf</def>
+        <stuff>Steel</stuff>
+        <at>(16, 25)</at>
+      </li>
+      <li>
+        <def>Shelf</def>
+        <stuff>Steel</stuff>
+        <at>(16, 27)</at>
+      </li>
+      <li>
+        <def>Shelf</def>
+        <stuff>Steel</stuff>
+        <at>(16, 29)</at>
+      </li>
+      <li>
+        <def>MealSurvivalPack</def>
+        <at>(16, 25)</at>
+        <count>10</count>
+      </li>
+      <li>
+        <def>MealSurvivalPack</def>
+        <at>(16, 25)</at>
+        <count>10</count>
+      </li>
+      <li>
+        <def>MealSurvivalPack</def>
+        <at>(16, 25)</at>
+        <count>10</count>
+      </li>
+      <li>
+        <def>MealSurvivalPack</def>
+        <at>(17, 25)</at>
+        <count>10</count>
+      </li>
+      <li>
+        <def>MealSurvivalPack</def>
+        <at>(17, 25)</at>
+        <count>10</count>
+      </li>
+      <li>
+        <def>MealSurvivalPack</def>
+        <at>(17, 25)</at>
+        <count>10</count>
+      </li>
+      <li>
+        <def>Chemfuel</def>
+        <at>(16, 27)</at>
+        <count>150</count>
+      </li>
+      <li>
+        <def>Chemfuel</def>
+        <at>(16, 27)</at>
+        <count>150</count>
+      </li>
+      <li>
+        <def>Chemfuel</def>
+        <at>(16, 27)</at>
+        <count>150</count>
+      </li>
+      <li>
+        <def>Chemfuel</def>
+        <at>(17, 27)</at>
+        <count>150</count>
+      </li>
+      <li>
+        <def>Chemfuel</def>
+        <at>(17, 27)</at>
+        <count>150</count>
+      </li>
+      <li>
+        <def>Chemfuel</def>
+        <at>(17, 27)</at>
+        <count>150</count>
+      </li>
+      <li>
+        <def>Steel</def>
+        <at>(16, 29)</at>
+        <count>75</count>
+      </li>
+      <li>
+        <def>Steel</def>
+        <at>(16, 29)</at>
+        <count>75</count>
+      </li>
+      <li>
+        <def>ComponentIndustrial</def>
+        <at>(16, 29)</at>
+        <count>20</count>
+      </li>
+      <li>
+        <def>MedicineIndustrial</def>
+        <at>(17, 29)</at>
+        <count>20</count>
+      </li>
+      <li>
+        <def>RawPotatoes</def>
+        <at>(17, 29)</at>
+        <count>75</count>
+      </li>
+      <li>
+        <def>RawPotatoes</def>
+        <at>(17, 29)</at>
+        <count>75</count>
+      </li>
+      <li>
+        <def>HospitalBed</def>
+        <stuff>Steel</stuff>
+        <at>(26, 29)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>HospitalBed</def>
+        <stuff>Steel</stuff>
+        <at>(28, 29)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>RV_ClimateUnit</def>
+        <at>(27, 24)</at>
+      </li>
+      <li>
+        <def>RV_CrewBunk</def>
+        <at>(18, 39)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>RV_CrewBunk</def>
+        <at>(18, 34)</at>
+      </li>
+      <li>
+        <def>RV_CrewBunk</def>
+        <at>(16, 39)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>RV_CrewBunk</def>
+        <at>(16, 34)</at>
+      </li>
+      <li>
+        <def>EndTable</def>
+        <stuff>Steel</stuff>
+        <at>(17, 40)</at>
+      </li>
+      <li>
+        <def>EndTable</def>
+        <stuff>Steel</stuff>
+        <at>(17, 35)</at>
+      </li>
+      <li>
+        <def>Dresser</def>
+        <stuff>Steel</stuff>
+        <at>(15, 36)</at>
+      </li>
+      <li>
+        <def>RV_CrewBunk</def>
+        <at>(26, 39)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>RV_CrewBunk</def>
+        <at>(26, 34)</at>
+      </li>
+      <li>
+        <def>RV_CrewBunk</def>
+        <at>(28, 39)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>RV_CrewBunk</def>
+        <at>(28, 34)</at>
+      </li>
+      <li>
+        <def>EndTable</def>
+        <stuff>Steel</stuff>
+        <at>(27, 40)</at>
+      </li>
+      <li>
+        <def>EndTable</def>
+        <stuff>Steel</stuff>
+        <at>(27, 35)</at>
+      </li>
+      <li>
+        <def>Dresser</def>
+        <stuff>Steel</stuff>
+        <at>(28, 36)</at>
+      </li>
+      <li>
+        <def>RV_MessTable</def>
+        <at>(19, 45)</at>
+      </li>
+      <li>
+        <def>RV_MessTable</def>
+        <at>(25, 45)</at>
+      </li>
+      <li>
+        <def>RV_MessBench</def>
+        <at>(18, 44)</at>
+      </li>
+      <li>
+        <def>RV_MessBench</def>
+        <at>(18, 47)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>RV_MessBench</def>
+        <at>(19, 44)</at>
+      </li>
+      <li>
+        <def>RV_MessBench</def>
+        <at>(19, 47)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>RV_MessBench</def>
+        <at>(20, 44)</at>
+      </li>
+      <li>
+        <def>RV_MessBench</def>
+        <at>(20, 47)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>RV_MessBench</def>
+        <at>(24, 44)</at>
+      </li>
+      <li>
+        <def>RV_MessBench</def>
+        <at>(24, 47)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>RV_MessBench</def>
+        <at>(25, 44)</at>
+      </li>
+      <li>
+        <def>RV_MessBench</def>
+        <at>(25, 47)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>RV_MessBench</def>
+        <at>(26, 44)</at>
+      </li>
+      <li>
+        <def>RV_MessBench</def>
+        <at>(26, 47)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>ElectricStove</def>
+        <at>(17, 49)</at>
+      </li>
+      <li>
+        <def>FlatscreenTelevision</def>
+        <at>(26, 49)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>RV_ClimateUnit</def>
+        <at>(15, 42)</at>
+      </li>
+      <li>
+        <def>RV_CommandBridge</def>
+        <at>(22, 58)</at>
+      </li>
+      <li>
+        <def>RV_NavigationTable</def>
+        <at>(17, 52)</at>
+      </li>
+      <li>
+        <def>RV_NavigationTable</def>
+        <at>(26, 52)</at>
+      </li>
+      <li>
+        <def>RV_StarMap</def>
+        <at>(21, 63)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>RV_StatusPanel</def>
+        <at>(26, 56)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(13, 12)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(31, 12)</at>
+        <rot>East</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(13, 8)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(31, 8)</at>
+        <rot>East</rot>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(18, 5)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(26, 5)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(27, 17)</at>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(17, 17)</at>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(18, 22)</at>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(26, 22)</at>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(19, 19)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(25, 19)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(21, 20)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(23, 20)</at>
+        <rot>East</rot>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(21, 25)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(23, 25)</at>
+        <rot>East</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(21, 30)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(21, 34)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(23, 34)</at>
+        <rot>East</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(21, 39)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(19, 30)</at>
+        <rot>East</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(18, 31)</at>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(25, 30)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(27, 31)</at>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(19, 38)</at>
+        <rot>East</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(19, 34)</at>
+        <rot>East</rot>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(25, 38)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(25, 34)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(16, 46)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(28, 46)</at>
+        <rot>East</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(20, 42)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(24, 42)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(21, 49)</at>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(23, 49)</at>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(20, 51)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>OxygenPump</def>
+        <at>(24, 51)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(19, 61)</at>
+        <rot>West</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(25, 61)</at>
+        <rot>East</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(21, 51)</at>
+        <rot>South</rot>
+      </li>
+      <li>
+        <def>WallLamp</def>
+        <at>(23, 51)</at>
+        <rot>South</rot>
+      </li>
+    </things>
+  </Rimverse.ShipPlanDef>
+</Defs>

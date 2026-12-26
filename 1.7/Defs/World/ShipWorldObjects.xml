@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldObjectDef ParentName="SpaceBase">
+    <defName>RV_ShipInOrbit</defName>
+    <label>ship</label>
+    <description>Your ship, holding its orbit.</description>
+    <worldObjectClass>Rimverse.RimverseShip</worldObjectClass>
+    <mapGenerator>RV_ShipMap</mapGenerator>
+    <overrideMapSize>(150, 1, 150)</overrideMapSize>
+    <texture>Rimverse/World/ShipInOrbit</texture>
+    <expandingIconTexture>Rimverse/World/ShipInOrbit</expandingIconTexture>
+    <expandingIconPriority>90</expandingIconPriority>
+    <treatAsPlayerHome>true</treatAsPlayerHome>
+    <validLaunchTarget>false</validLaunchTarget>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>RV_LandingSite</defName>
+    <label>landing site</label>
+    <description>A place where one of your shuttles came down.</description>
+    <worldObjectClass>Rimverse.LandingSite</worldObjectClass>
+    <texture>World/WorldObjects/Camp</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>Rimverse/UI/MapIcons/Outpost</expandingIconTexture>
+    <expandingIconPriority>80</expandingIconPriority>
+    <expandMore>true</expandMore>
+    <overrideMapSize>(200, 1, 200)</overrideMapSize>
+    <comps>
+      <li Class="WorldObjectCompProperties_FormCaravan" />
+    </comps>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="ShuttleWorldObjectBase">
+    <defName>RV_ShuttleFlight</defName>
+    <label>shuttle in flight</label>
+    <description>One of your shuttles, flying between the ground and orbit.</description>
+    <worldObjectClass>Rimverse.ShuttleFlight</worldObjectClass>
+    <canHaveMap>false</canHaveMap>
+    <allowCaravanIncidentsWhichGenerateMap>false</allowCaravanIncidentsWhichGenerateMap>
+  </WorldObjectDef>
+</Defs>

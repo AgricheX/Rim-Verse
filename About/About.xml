@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Rimverse</name>
+  <author>Agriche</author>
+  <packageId>agrichex.rimverse</packageId>
+  <modVersion>0.1.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Rimverse is being rebuilt from scratch. This is the stage 0 test build: a ready ship, star systems made from a seed, warp travel, slow travel through the void and a shuttle between the ship and the ground.
+
+O Rimverse está sendo refeito do zero. Esta é a versão de teste da etapa 0: uma nave pronta, sistemas estelares feitos por seed, viagem de dobra, viagem lenta pelo vazio e uma lançadeira entre a nave e o solo.
+
+Requires / Requer: Odyssey, Harmony, Interstellar Framework, Concord, RimLogging, Vehicle Framework.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>CryptikLemur.InterstellarFramework</packageId>
+      <displayName>Interstellar Framework</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3807072789</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>concordlib.concord</packageId>
+      <displayName>Concord</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3758333473</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>RimWorks.RimLogging</packageId>
+      <displayName>RimLogging</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3733484696</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>SmashPhil.VehicleFramework</packageId>
+      <displayName>Vehicle Framework</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3014915404</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Odyssey</packageId>
+      <displayName>Odyssey</displayName>
+      <steamWorkshopUrl>https://store.steampowered.com/app/3022790/RimWorld__Odyssey/</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>concordlib.concord</li>
+    <li>brrainz.harmony</li>
+    <li>RimWorks.RimLogging</li>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>CryptikLemur.InterstellarFramework</li>
+    <li>SmashPhil.VehicleFramework</li>
+  </loadAfter>
+</ModMetaData>
